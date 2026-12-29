@@ -46,3 +46,6 @@ export const passagesOf = (u: Unit): Passage[] => [
 export const plain = (p: Passage) =>
   p.tokens.map(t => t.text.normalize('NFD').replace(/[^\p{L}\s]/gu, '').toLowerCase()).join(' ')
 export const complete = (c: Check) => c.lexicon && c.data && c.second !== null
+
+/** Link zur CSV-Bibel. Bleibt aus, bis Linkaufbau und Nutzungsregeln von Hand geprüft sind. */
+export const csvUrl = (_ref: string): string | null => null

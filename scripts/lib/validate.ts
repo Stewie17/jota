@@ -3,7 +3,7 @@ import { complete, isName, passagesOf, plain, wordsOf } from '../../src/lib/cour
 import { describeMorph } from './morph.ts'
 
 /** Ab welcher Einheit eine Form ohne Hilfe vorkommen darf; null = in diesem Kurs nie. */
-function introducedIn(t: PassageToken): number | null {
+export function introducedIn(t: PassageToken): number | null {
   const [kind, a = ''] = t.morph.split('-')
   if (kind === 'V') {
     if (t.lemma === 'εἰμί') return t.morph === 'V-PAI-3S' || t.morph === 'V-PAI-3P' ? 8 : t.morph.startsWith('V-PAI') ? 10 : null

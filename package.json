@@ -11,7 +11,7 @@
     "build": "npm run course && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "e2e": "playwright test",
+    "e2e": "node e2e/fixtures/make.ts && playwright test",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "sources": "node scripts/fetch-sources.ts",
     "course": "node scripts/build-course.ts",
@@ -25,6 +25,7 @@
   "devDependencies": {
     "@fontsource/fira-sans": "^6.0.1",
     "@playwright/test": "^1.66.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
     "fake-indexeddb": "^6.2.9",

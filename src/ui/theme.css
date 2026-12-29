@@ -15,6 +15,7 @@
 * { box-sizing: border-box; }
 html { font-size: calc(17px * var(--scale)); }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.5 'Fira Sans', system-ui, sans-serif; overflow-wrap: break-word; }
+a { color: inherit; }
 h1 { font-weight: 600; font-size: 1.65rem; line-height: 1.15; margin: 0 0 .5rem; }
 h2 { font-weight: 600; font-size: 1.35rem; line-height: 1.25; margin: 0 0 1rem; }
 p { margin: 0 0 1rem; }
@@ -29,6 +30,18 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .second { display: block; width: 100%; min-height: 52px; margin-top: .7rem; padding: .7rem 1.2rem; border-radius: 26px; border: 2px solid var(--edge); text-align: center; }
 .options { display: grid; gap: .65rem; margin: 1.4rem 0; }
 .option { min-height: 54px; padding: .7rem 1.2rem; border: 2px solid var(--edge); border-radius: 27px; text-align: left; }
-.option.right { background: var(--nom); border-color: var(--nom); color: var(--mark-ink); font-weight: 600; }
+.option.right { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
 .option.wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
 @media (prefers-reduced-motion: no-preference) { .word { transition: color .5s; } }
+[data-case] { color: var(--mark-ink); }
+[data-case='nom'] { background: var(--nom); }
+[data-case='gen'] { background: var(--gen); }
+[data-case='dat'] { background: var(--dat); }
+[data-case='akk'] { background: var(--akk); }
+[data-case='verb'] { background: var(--verb); }
+/* Richtige Antwort auf eine Frage nach dem Fall trägt die Farbe des Falls */
+.option.right[data-case] { color: var(--mark-ink); border-color: transparent; }
+.option.right[data-case='nom'] { background: var(--nom); }
+.option.right[data-case='gen'] { background: var(--gen); }
+.option.right[data-case='dat'] { background: var(--dat); }
+.option.right[data-case='akk'] { background: var(--akk); }
