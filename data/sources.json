@@ -1,0 +1,32 @@
+[
+  {
+    "id": "nestle",
+    "file": "Nestle1904.csv",
+    "sha256": "3beee6abb6302f691110fe0fc949fc195593b999cf2d0e463c9b573c1bb67150",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Nestle1904/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph/Nestle1904.csv",
+    "title": "Nestle 1904, griechisches Neues Testament",
+    "credit": "Text: Eberhard Nestle 1904, Transkription Diego Renato dos Santos. Formbestimmung: Ulrik Sandborg-Petersen nach Maurice A. Robinson, biblicalhumanities.org.",
+    "license": "Text gemeinfrei, Formbestimmung CC0 1.0",
+    "home": "https://github.com/biblicalhumanities/Nestle1904"
+  },
+  {
+    "id": "tbesg",
+    "file": "tbesg.txt",
+    "sha256": "734a5b64a1152f67604bf09d32f15c0ba537151961752fcf168087b41b4d93ea",
+    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+    "title": "STEP Bible, Translators Brief lexicon of Extended Strongs for Greek",
+    "credit": "STEP Bible, www.STEPBible.org. Zum Gegenprüfen der deutschen Bedeutungen verwendet.",
+    "license": "CC BY 4.0",
+    "home": "https://www.STEPBible.org"
+  },
+  {
+    "id": "elberfelder",
+    "file": "deuelo_vpl.zip",
+    "sha256": "884e08bf1e26a2f5bee6033153cf8a7d059a33b47d11fe6fe26c64601989e618",
+    "url": "https://ebible.org/Scriptures/deuelo_vpl.zip",
+    "title": "Unrevidierte Elberfelder Bibel 1905",
+    "credit": "Bereitgestellt von eBible.org.",
+    "license": "gemeinfrei (laut eBible.org)",
+    "home": "https://ebible.org/bible/details.php?id=deuelo"
+  }
+]
