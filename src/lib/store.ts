@@ -25,9 +25,11 @@ export async function openStore(): Promise<Store> {
       db.createObjectStore('notes')
     },
   })
+  let asked = false
   return {
     all: () => db.getAll('events'),
     async add(e) {
+      if (!asked) { asked = true; void globalThis.navigator?.storage?.persist?.() } // schützt vor dem Aufräumen durch den Browser
       const full = { ...e, id: crypto.randomUUID(), at: new Date().toISOString() } as LearnEvent
       await db.add('events', full)
       return full
