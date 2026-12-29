@@ -17,10 +17,13 @@
     exercise.kind === 'letterSound' ? 'Wie klingt das?'
     : exercise.kind === 'recall' ? 'Was heißt das?'
     : exercise.kind === 'understand' ? 'Was heißt dieser Versteil?'
+    : exercise.kind === 'refersTo' && exercise.passage.tokens.find(t => t.index === exercise.token)?.morph.startsWith('V-') ? 'Wer oder was tut das? Das Verb ist unterstrichen, tippe das passende Wort an.'
     : exercise.kind === 'refersTo' ? 'Welches Wort gehört zum unterstrichenen Wort? Tippe es an.'
     : exercise.options.every(o => CASES.includes(o)) ? 'In welchem Fall steht das unterstrichene Wort?'
     : 'Welche Form hat das unterstrichene Wort?')
   const solution = $derived(exercise.kind === 'refersTo' ? exercise.answerToken : 'answer' in exercise ? exercise.answer : undefined)
+
+  const right = (v: string | number | null) => v === solution || (exercise.kind === 'refersTo' && typeof v === 'number' && !!exercise.also?.includes(v))
 
   const focus = (el: HTMLElement) => el.focus()
   async function rate(r: Rating) {
@@ -32,7 +35,7 @@
   async function choose(value: string | number) {
     if (chosen !== null || value === (exercise.kind === 'refersTo' ? exercise.token : null)) return
     chosen = value // Erst sperren, dann speichern: Doppeltes Tippen zählt nicht doppelt.
-    await answer(value === solution ? 'good' : 'again')
+    await answer(right(value) ? 'good' : 'again')
   }
 </script>
 
@@ -73,8 +76,8 @@
     {/if}
   {:else if chosen !== null}
     <div aria-live="polite">
-      <p><strong>{chosen === solution ? 'Richtig.' : exercise.kind === 'refersTo' ? 'Nicht ganz. Das richtige Wort ist jetzt auch unterstrichen.' : 'Nicht ganz.'}</strong></p>
-      {#if 'why' in exercise}<p>{exercise.why}</p>
+      <p><strong>{right(chosen) ? 'Richtig.' : exercise.kind === 'refersTo' ? 'Nicht ganz. Das richtige Wort ist jetzt auch unterstrichen.' : 'Nicht ganz.'}</strong></p>
+      {#if 'why' in exercise}<p>{exercise.why}</p><p class="soft">{exercise.passage.de}</p>
       {:else if letter}<p>{letter.name}, wie in <em>{letter.example}</em>.</p>{/if}
     </div>
     <button class="main" use:focus onclick={next}>Weiter</button>

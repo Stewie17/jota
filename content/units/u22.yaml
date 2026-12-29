@@ -28,7 +28,7 @@ exercises:
     answer: "Dativ"
     why: "παρά mit Dativ heißt „bei“."
   - refersTo: { ref: "1Cor 8:5", from: 13, to: 19, de: "wie es ja viele Götter und viele Herren gibt", help: { 13: "wie ja" } }
-    token: 19
+    token: 16
     answerToken: 15
     why: "Das Adjektiv steht hier nach dem Nomen: θεοὶ πολλοί, viele Götter."
   - understand: { ref: "Matt 22:38", from: 1, to: 7, de: "Dies ist das große und erste Gebot.", help: { 7: "Gebot" } }

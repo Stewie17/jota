@@ -89,3 +89,10 @@ test('Reihenfolge der Ereignisse in der Liste ändert das Ergebnis nicht', () =>
 test('Einträge zu nicht mehr vorhandenen Inhalten werden ignoriert', () => {
   expect(planDay([answer('word:weg', d('2027-01-05T18:00'))], units, d('2027-06-01T10:00')).reviews).toEqual([])
 })
+test('nach mehreren Erfolgen vergessen → trotzdem am nächsten Tag wieder fällig', () => {
+  const ev: LearnEvent[] = []
+  let now = d('2027-01-05T18:00')
+  for (let i = 0; i < 5; i++) { ev.push(answer('word:w0', now)); now = new Date(+now + gap(ev, now) * DAY) }
+  ev.push(answer('word:w0', now, 'again'))
+  expect(gap(ev, now)).toBe(1)
+})

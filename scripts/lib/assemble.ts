@@ -28,7 +28,7 @@ export const unitS = z.strictObject({
   example: passageS.nullable().default(null),
   exercises: z.array(z.union([
     z.strictObject({ form: passageS, token: z.int(), options, answer: nfc, why: nfc, item: nfc.optional() }),
-    z.strictObject({ refersTo: passageS, token: z.int(), answerToken: z.int(), why: nfc, item: nfc.optional() }),
+    z.strictObject({ refersTo: passageS, token: z.int(), answerToken: z.int(), also: z.array(z.int()).optional(), why: nfc, item: nfc.optional() }),
     z.strictObject({ understand: passageS, item: nfc.optional() }),
   ])).default([]),
   reading: passageS.nullable().default(null),
@@ -87,7 +87,7 @@ export function assemble(raw: RawContent, tokens: Token[], elb: Map<string, stri
     ]
     const own = u.exercises.map((e): Exercise => {
       if ('form' in e) return { kind: 'form', item: itemOf(e.item), passage: pas(e.form), token: e.token, options: e.options, answer: e.answer, why: e.why }
-      if ('refersTo' in e) return { kind: 'refersTo', item: itemOf(e.item), passage: pas(e.refersTo), token: e.token, answerToken: e.answerToken, why: e.why }
+      if ('refersTo' in e) return { kind: 'refersTo', item: itemOf(e.item), passage: pas(e.refersTo), token: e.token, answerToken: e.answerToken, ...(e.also && { also: e.also }), why: e.why }
       return { kind: 'understand', item: itemOf(e.item), passage: pas(e.understand) }
     })
     return {

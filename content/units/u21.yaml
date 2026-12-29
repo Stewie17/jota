@@ -7,7 +7,7 @@ words: ["διά", "μετά", "κατά", "περί", "ὑπό"]
 intro: |
   Manche Präpositionen stehen mit Genitiv oder mit Akkusativ, und mit dem Fall wechselt die Bedeutung.
 
-  διά: mit Genitiv „durch“, mit Akkusativ „wegen“. μετά: mit Genitiv „mit“, mit Akkusativ „nach“. ὑπό: mit Genitiv „von“ (bei wem etwas ausgeht), mit Akkusativ „unter“.
+  διά: mit Genitiv „durch“, mit Akkusativ „wegen“. μετά: mit Genitiv „mit“, mit Akkusativ „nach“. ὑπό: mit Genitiv „von“ (von wem etwas ausgeht), mit Akkusativ „unter“.
 
   κατά: mit Genitiv oft „gegen“, mit Akkusativ „gemäß, nach“. περί: mit Genitiv „über, betreffend“, mit Akkusativ „um … herum“. Schau also immer zuerst auf den Fall. διὰ τοῦτο ist eine feste Wendung: „deshalb“.
 example: { ref: "1John 3:1", from: 14, to: 20, de: "Deshalb erkennt uns die Welt nicht" }
@@ -31,6 +31,7 @@ exercises:
     token: 6
     answerToken: 8
     why: "κατὰ τὸν νόμον: nach dem Gesetz. Der Artikel gehört mit dazu."
+    also: [7]
   - understand: { ref: "John 16:32", from: 19, to: 24, de: "denn der Vater ist mit mir" }
   - understand: { ref: "Gal 5:18", from: 5, to: 8, de: "ihr seid nicht unter dem Gesetz" }
 reading: { ref: "Gal 3:26", from: 1, to: 11, de: "Denn ihr alle seid Söhne Gottes durch den Glauben in Christus Jesus." }

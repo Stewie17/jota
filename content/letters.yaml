@@ -6,7 +6,7 @@
 - { id: "ζ", upper: "Ζ", name: "Zeta", sound: "z", example: "Zeit", word: "Ζεβεδαῖος", wordDe: "Zebedäus", options: ["s", "x", "z", "g"] }
 - { id: "η", upper: "Η", name: "Eta", sound: "langes ä", example: "Käse", word: "γῆ", wordDe: "Erde", options: ["n", "langes ä", "h", "kurzes e"] }
 - { id: "θ", upper: "Θ", name: "Theta", sound: "th", example: "Theater", word: "Θεός", wordDe: "Gott", options: ["o", "th", "f", "p"] }
-- { id: "ι", upper: "Ι", name: "Jota", sound: "i", example: "Igel", word: "Ἰακώβ", wordDe: "Jakob", options: ["l", "t", "i", "j"] }
+- { id: "ι", upper: "Ι", name: "Jota", sound: "i", example: "Igel", word: "Ἰακώβ", wordDe: "Jakob", options: ["l", "t", "i", "e"] }
 - { id: "κ", upper: "Κ", name: "Kappa", sound: "k", example: "Katze", word: "καί", wordDe: "und", options: ["x", "k", "ch", "h"] }
 - { id: "λ", upper: "Λ", name: "Lambda", sound: "l", example: "Licht", word: "λέγει", wordDe: "er sagt", options: ["a", "l", "v", "j"] }
 - { id: "μ", upper: "Μ", name: "My", sound: "m", example: "Mond", word: "Μαρία", wordDe: "Maria", options: ["u", "n", "m", "w"] }
@@ -17,7 +17,7 @@
 - { id: "ρ", upper: "Ρ", name: "Rho", sound: "r", example: "Rose", word: "πατήρ", wordDe: "Vater", options: ["p", "r", "b", "d"] }
 - { id: "σ", upper: "Σ", name: "Sigma, am Wortende ς", sound: "s", example: "Haus", word: "κόσμος", wordDe: "Welt", options: ["s", "o", "ch", "z"] }
 - { id: "τ", upper: "Τ", name: "Tau", sound: "t", example: "Tisch", word: "τότε", wordDe: "dann", options: ["r", "i", "t", "f"] }
-- { id: "υ", upper: "Υ", name: "Ypsilon", sound: "ü", example: "Tür", word: "κύριος", wordDe: "Herr", options: ["u", "v", "ü", "y"] }
+- { id: "υ", upper: "Υ", name: "Ypsilon", sound: "ü", example: "Tür", word: "κύριος", wordDe: "Herr", options: ["u", "v", "ü", "i"] }
 - { id: "φ", upper: "Φ", name: "Phi", sound: "f", example: "Feuer", word: "Φίλιππος", wordDe: "Philippus", options: ["f", "o", "ps", "p"] }
 - { id: "χ", upper: "Χ", name: "Chi", sound: "ch", example: "Bach", word: "Χριστός", wordDe: "Christus", options: ["x", "ch", "k", "sch"] }
 - { id: "ψ", upper: "Ψ", name: "Psi", sound: "ps", example: "Gips", word: "ψυχή", wordDe: "Seele", options: ["y", "ps", "sp", "f"] }
@@ -29,7 +29,7 @@
 - { id: "ευ", upper: "Ευ", name: "Epsilon-Ypsilon", sound: "eu", example: "Eule", word: "πνεῦμα", wordDe: "Geist", options: ["ei", "u", "eu", "au"] }
 - { id: "ου", upper: "Ου", name: "Omikron-Ypsilon", sound: "u", example: "Hut", word: "οὐ", wordDe: "nicht", options: ["au", "u", "o", "eu"] }
 - { id: "ἁ", upper: "Ἁ", name: "rauer Hauch", sound: "ha", example: "Hase", word: "ἅγιος", wordDe: "heilig", options: ["a", "ha", "cha", "ah"] }
-- { id: "ἀ", upper: "Ἀ", name: "weicher Hauch", sound: "a", example: "Ast", word: "ἀδελφός", wordDe: "Bruder", options: ["a", "ha", "ah", "an"] }
+- { id: "ἀ", upper: "Ἀ", name: "weicher Hauch", sound: "a", example: "Ast", word: "ἀδελφός", wordDe: "Bruder", options: ["o", "ha", "a", "ch"] }
 - { id: "Γ", upper: "Γ", name: "großes Gamma", sound: "g", example: "Garten", word: "Γαλιλαία", wordDe: "Galiläa", options: ["r", "g", "t", "l"] }
 - { id: "Δ", upper: "Δ", name: "großes Delta", sound: "d", example: "Dach", word: "Δαμασκός", wordDe: "Damaskus", options: ["a", "d", "l", "o"] }
 - { id: "Λ", upper: "Λ", name: "großes Lambda", sound: "l", example: "Licht", word: "Λουκᾶς", wordDe: "Lukas", options: ["a", "v", "l", "d"] }

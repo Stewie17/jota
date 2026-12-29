@@ -15,7 +15,8 @@ exercises:
   - refersTo: { ref: "1Cor 9:8", from: 6, to: 12, de: "oder sagt das nicht auch das Gesetz?" }
     token: 12
     answerToken: 9
-    why: "Wer oder was sagt es? ὁ νόμος steht im Nominativ und ist das Subjekt."
+    why: "Wer oder was sagt es? ὁ νόμος steht im Nominativ. So heißt das Wort, das sagt, wer etwas tut: Subjekt."
+    also: [8]
   - form: { ref: "Luke 10:16", from: 1, to: 5, de: "Wer euch hört, hört mich", help: { 2: "der Hörende" } }
     token: 5
     options: ["3. Person Einzahl", "3. Person Mehrzahl"]
@@ -30,6 +31,7 @@ exercises:
     token: 3
     answerToken: 2
     why: "David ist der, der spricht. αὐτόν steht im Akkusativ: ihn."
+    also: [1]
   - understand: { ref: "John 1:21", from: 9, to: 12, de: "und er sagt: Ich bin es nicht" }
   - understand: { ref: "1Cor 9:8", from: 6, to: 12, de: "oder sagt das nicht auch das Gesetz?" }
 reading: { ref: "Matt 7:24", from: 1, to: 11, de: "Jeder nun, der diese meine Worte hört und sie tut", help: { 3: "der, wer auch immer" } }

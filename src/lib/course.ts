@@ -19,7 +19,7 @@ export type Exercise =
   | { kind: 'letterSound'; item: ItemId; options: string[]; answer: string }
   | { kind: 'recall'; item: ItemId }
   | { kind: 'form'; item: ItemId; passage: Passage; token: number; options: string[]; answer: string; why: string }
-  | { kind: 'refersTo'; item: ItemId; passage: Passage; token: number; answerToken: number; why: string }
+  | { kind: 'refersTo'; item: ItemId; passage: Passage; token: number; answerToken: number; also?: number[]; why: string } // also: weitere richtige Wörter, etwa der Artikel dazu
   | { kind: 'understand'; item: ItemId; passage: Passage }
 
 export type Question =

@@ -6,13 +6,13 @@
   import PassageView from './PassageView.svelte'
   import { count, verseName } from './format.ts'
 
-  let { course, events }: { course: Course; events: LearnEvent[] } = $props()
-  const now = new Date()
+  let { course, events, now }: { course: Course; events: LearnEvent[]; now: Date } = $props()
   const plan = $derived(planDay(events, course.units, now))
   const extra = $derived(extraUnit(events, course.units))
   const unit = $derived(course.units.find(u => u.id === (plan.nextUnit ?? extra)))
   const known = $derived(knownWords(events, course))
-  const tested = $derived(course.finalTest.length > 0 && new Set(events.flatMap(e => (e.type === 'finalTest' ? [e.ref] : []))).size > 0)
+  const tried = $derived(events.filter(e => e.type === 'finalTest').length)
+  const tested = $derived(course.finalTest.length > 0 && tried >= course.finalTest.length)
   const signs = $derived(unit?.newItems.filter(i => i.startsWith('letter:')).map(i => i.slice(7)) ?? [])
   const fresh = $derived(unit ? wordsOf(unit).length : 0)
   const go = (h: string) => () => { location.hash = h }
@@ -45,10 +45,10 @@
     {#if plan.mode === 'normal'}<button class="second" onclick={go('#/einheit')}>Noch eine Einheit</button>{/if}
   {:else}
     <h1>Alle Einheiten geschafft</h1>
-    <p class="soft">{tested ? 'Mit den Wiederholungen bleibt das Gelernte frisch.' : 'Zum Abschluss warten 10 Versteile, die du noch nie gesehen hast.'}</p>
+    <p class="soft">{tested ? 'Mit den Wiederholungen bleibt das Gelernte frisch.' : tried ? `Im Abschlusstest warten noch ${count(course.finalTest.length - tried, 'Versteil', 'Versteile')}.` : 'Zum Abschluss warten 10 Versteile, die du noch nie gesehen hast.'}</p>
   {/if}
   {#if !extra && course.finalTest.length}
-    <button class={tested ? 'second' : 'main'} onclick={go('#/test')}>{tested ? 'Ergebnis des Abschlusstests' : 'Abschlusstest starten'}</button>
+    <button class={tested ? 'second' : 'main'} onclick={go('#/test')}>{tested ? 'Ergebnis des Abschlusstests' : tried ? 'Abschlusstest fortsetzen' : 'Abschlusstest starten'}</button>
   {/if}
 </main>
 

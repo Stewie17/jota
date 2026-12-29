@@ -1,8 +1,11 @@
 <script lang="ts">
   import type { Course } from '../lib/course.ts'
   import { isUnitDone, type LearnEvent } from '../lib/scheduler.ts'
+  import type { Store } from '../lib/store.ts'
   import Discover from './Discover.svelte'
-  let { course, events }: { course: Course; events: LearnEvent[] } = $props()
+  import PassageView from './PassageView.svelte'
+  import QuestionView from './QuestionView.svelte'
+  let { course, events, store }: { course: Course; events: LearnEvent[]; store: Store } = $props()
   let q = $state('')
   let open: string | null = $state(null)
   const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
@@ -24,7 +27,9 @@
     <h2>Themen</h2>
     {#each units as u (u.id)}
       <button class="topic" aria-expanded={open === u.id} onclick={() => (open = open === u.id ? null : u.id)}>{u.title}</button>
-      {#if open === u.id}<div class="body"><Discover unit={u} {course} /></div>{/if}
+      {#if open === u.id}<div class="body"><Discover unit={u} {course} />
+        {#if u.reading}<PassageView passage={u.reading} {course} colors tappable /><p>{u.reading.de}</p>{/if}
+        {#if u.question}<QuestionView question={u.question} noteKey={u.reading?.ref ?? u.id} {store} />{/if}</div>{/if}
     {/each}
   {/if}
   {#if !words.length && !units.length}<p>{q ? 'Dazu ist unter dem Gelernten nichts zu finden.' : 'Hier findest du alles, was du schon gelernt hast. Starte dafür deine erste Einheit.'}</p>{/if}

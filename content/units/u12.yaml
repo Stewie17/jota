@@ -9,7 +9,7 @@ intro: |
 
   Sächliche Wörter machen es dir leicht: Nominativ und Akkusativ sehen immer gleich aus. τὸ ὄνομα kann also „der Name“ oder „den Namen“ sein. Dann entscheidet der Satz.
 
-  Vor einem Vokal verliert ἀλλά seinen letzten Buchstaben und wird zu ἀλλ’.
+  Vor einem Vokal verliert ἀλλά oft seinen letzten Buchstaben und wird zu ἀλλ’.
 example: { ref: "Acts 27:39", from: 5, to: 8, de: "das Land erkannten sie nicht", help: { 8: "sie erkannten" } }
 exercises:
   - form: { ref: "Matt 5:5", from: 4, to: 8, de: "denn sie werden das Land erben", help: { 5: "sie (betont)", 6: "sie werden erben" } }

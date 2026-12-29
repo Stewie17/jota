@@ -16,7 +16,7 @@ exercises:
     token: 8
     options: ["Einzahl", "Mehrzahl"]
     answer: "Mehrzahl"
-    why: "τῶν und -ων stehen immer für den Genitiv der Mehrzahl."
+    why: "τῶν zeigt immer den Genitiv der Mehrzahl, die Endung -ων meistens."
   - form: { ref: "Acts 10:36", from: 13, to: 16, de: "dieser ist Herr über alle" }
     token: 15
     options: ["Nominativ", "Genitiv", "Akkusativ"]

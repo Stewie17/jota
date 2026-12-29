@@ -22,9 +22,10 @@ const GRADE = { again: Grade.Again, hard: Grade.Hard, good: Grade.Good } as cons
 export const localDay = (d: Date) => d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate()
 
 /** Fälligkeit in Kalendertagen, damit Tage mit 23 oder 25 Stunden nichts verschieben. */
-function dueDay(c: Card): number {
+function dueDay(c: Card, last: Rating): number {
   const d = new Date(c.last_review ?? c.due)
-  d.setDate(d.getDate() + c.scheduled_days)
+  // Nicht Gewusstes kommt immer am nächsten Tag wieder, auch wenn das Wort vorher lange saß.
+  d.setDate(d.getDate() + (last === 'again' ? Math.min(1, c.scheduled_days) : c.scheduled_days))
   return localDay(d)
 }
 
@@ -42,6 +43,7 @@ export function planDay(events: LearnEvent[], units: Unit[], now: Date): DayPlan
   const today = localDay(now)
   const known = new Set(units.flatMap(u => u.newItems))
   const cards = new Map<ItemId, Card>()
+  const last = new Map<ItemId, Rating>()
   const firstDay = new Map<ItemId, number>()
   const reviewedToday = new Set<ItemId>()
 
@@ -49,12 +51,13 @@ export function planDay(events: LearnEvent[], units: Unit[], now: Date): DayPlan
     if (e.type !== 'answer' || !known.has(e.item)) continue
     const at = new Date(e.at)
     cards.set(e.item, engine.next(cards.get(e.item) ?? createEmptyCard(at), at, GRADE[e.rating]).card)
+    last.set(e.item, e.rating)
     if (!firstDay.has(e.item)) firstDay.set(e.item, localDay(at))
     if (localDay(at) === today && firstDay.get(e.item) !== today) reviewedToday.add(e.item)
   }
 
   const due = [...cards]
-    .filter(([, c]) => dueDay(c) <= today)
+    .filter(([i, c]) => dueDay(c, last.get(i)!) <= today)
     .sort(([a, x], [b, y]) => +x.due - +y.due || (a < b ? -1 : 1))
     .map(([i]) => i)
   const catchup = due.length + reviewedToday.size > DAILY_REVIEWS

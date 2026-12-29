@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Course } from '../lib/course.ts'
-  import { extraUnit, planDay, type LearnEvent } from '../lib/scheduler.ts'
+  import { extraUnit, localDay, planDay, type LearnEvent } from '../lib/scheduler.ts'
   import type { NewEvent, Store } from '../lib/store.ts'
   import FinalTest from './FinalTest.svelte'
   import Lookup from './Lookup.svelte'
@@ -26,11 +26,20 @@
   // Beim Öffnen festgelegt, damit die Einheit nach dem Abschluss nicht zur nächsten springt.
   const unitNow = () => course.units.find(u => u.id === (planDay(events, course.units, new Date()).nextUnit ?? extraUnit(events, course.units))) ?? null
   let current = $state.raw(unitNow())
-  const change = async () => { await reload(); current = unitNow(); route = location.hash.slice(2); scrollTo(0, 0) }
+  // Als installierte App bleibt Jota oft über Nacht offen. Am neuen Tag wird neu geplant, aber nie mitten in einer Einheit.
+  let now = $state.raw(new Date())
+  const learning = () => ['einheit', 'wiederholen', 'test'].includes(route)
+  function newDay() {
+    if (document.hidden || learning() || localDay(new Date()) === localDay(now)) return
+    now = new Date(); current = unitNow()
+  }
+  $effect(() => { const t = setInterval(newDay, 60_000); return () => clearInterval(t) })
+  const change = async () => { await reload(); now = new Date(); current = unitNow(); route = location.hash.slice(2); scrollTo(0, 0) }
   const links = [['', 'Heute'], ['fortschritt', 'Fortschritt'], ['nachschlagen', 'Nachschlagen'], ['einstellungen', 'Einstellungen']]
 </script>
 
-<svelte:window onhashchange={change} />
+<svelte:window onhashchange={change} onfocus={newDay} onpageshow={newDay} />
+<svelte:document onvisibilitychange={newDay} />
 <div class="app" class:tabs={links.some(l => l[0] === route)}>
   {#if error}<p class="error" role="alert">{error}</p>{/if}
   {#if route === 'einheit'}<UnitView unit={current} {course} {store} {events} {add} />
@@ -39,9 +48,9 @@
   {:else}
     {#if update}<p class="update" role="status">Neue Version verfügbar <button onclick={update}>Jetzt laden</button></p>{/if}
     {#if route === 'fortschritt'}<Progress {course} {events} />
-    {:else if route === 'nachschlagen'}<Lookup {course} {events} />
+    {:else if route === 'nachschlagen'}<Lookup {course} {events} {store} />
     {:else if route === 'einstellungen'}<Settings {store} {events} {add} {reload} />
-    {:else}<Today {course} {events} />{/if}
+    {:else}<Today {course} {events} {now} />{/if}
     <nav aria-label="Hauptmenü">{#each links as [to, name] (to)}<a href="#/{to}" aria-current={route === to ? 'page' : undefined}>{name}</a>{/each}</nav>
   {/if}
 </div>

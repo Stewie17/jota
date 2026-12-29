@@ -149,7 +149,7 @@ Anmerkungen:
 
 ## Einheit 7: Der Artikel verrät den Satz
 
-Im Griechischen zeigt nicht die Reihenfolge, wer etwas tut, sondern die Form der Wörter. Die Grundform, in der das Subjekt steht, heißt Nominativ. Du fragst danach mit „Wer oder was?“.
+Im Griechischen zeigt nicht die Reihenfolge, wer etwas tut, sondern die Form der Wörter. Die Grundform, in der das Subjekt steht, heißt Nominativ. Du fragst danach mit „Wer oder was?“. Solche Formen heißen Fälle, wie im Deutschen. Zwei weitere, Genitiv („Wessen?“) und Akkusativ („Wen oder was?“), lernst du bald.
 
 Der männliche Artikel im Nominativ heißt ὁ (der), in der Mehrzahl οἱ (die). Viele männliche Wörter enden dann auf -ος, in der Mehrzahl auf -οι: ὁ κύριος, οἱ κύριοι.
 
@@ -200,7 +200,7 @@ Anmerkungen:
 
 ## Einheit 8: Ist und sind
 
-Von „sein“ brauchst du zuerst zwei Formen: ἐστίν heißt „er, sie, es ist“, εἰσίν heißt „sie sind“.
+Von „sein“ brauchst du zuerst zwei Formen: ἐστίν heißt „er, sie, es ist“, εἰσίν heißt „sie sind“. Das nennt man die 3. Person: Es geht um andere, einen (Einzahl) oder mehrere (Mehrzahl). Bei „ich“ und „wir“ ist es die 1. Person, bei „du“ und „ihr“ die 2.
 
 Bei „sein“ stehen beide Seiten im Nominativ: οὗτός ἐστιν ὁ Χριστός, „dieser ist der Christus“.
 
@@ -398,7 +398,7 @@ Weiblich heißt der Artikel im Akkusativ τήν, in der Mehrzahl τάς: τὴν
 
 Sächliche Wörter machen es dir leicht: Nominativ und Akkusativ sehen immer gleich aus. τὸ ὄνομα kann also „der Name“ oder „den Namen“ sein. Dann entscheidet der Satz.
 
-Vor einem Vokal verliert ἀλλά seinen letzten Buchstaben und wird zu ἀλλ’.
+Vor einem Vokal verliert ἀλλά oft seinen letzten Buchstaben und wird zu ἀλλ’.
 
 **Beispiel:** τὴν γῆν οὐκ ἐπεγίνωσκον, (Apostelgeschichte 27,39)
   Übersetzung: das Land erkannten sie nicht (Hilfe: ἐπεγίνωσκον = sie erkannten)
@@ -514,7 +514,7 @@ Eine Besonderheit: Ist das Subjekt sächlich und steht in der Mehrzahl, folgt da
 
 - Ἰούδας ὁ Ἰσκαριώτης εἷς τῶν μαθητῶν αὐτοῦ, (Johannes 12,4)
   Übersetzung: Judas, der Iskariot, einer seiner Jünger
-  Welche Form hat μαθητῶν? Auswahl: Einzahl, Mehrzahl. Lösung: Mehrzahl. τῶν und -ων stehen immer für den Genitiv der Mehrzahl.
+  Welche Form hat μαθητῶν? Auswahl: Einzahl, Mehrzahl. Lösung: Mehrzahl. τῶν zeigt immer den Genitiv der Mehrzahl, die Endung -ων meistens.
 - οὗτός ἐστιν πάντων Κύριος. (Apostelgeschichte 10,36)
   Übersetzung: dieser ist Herr über alle
   Welche Form hat πάντων? Auswahl: Nominativ, Genitiv, Akkusativ. Lösung: Genitiv. Die Endung -ων zeigt den Genitiv: Herr über wen? Über alle.
@@ -564,7 +564,7 @@ Wer handelt, steckt im Verb. λέγει allein kann „er sagt“, „sie sagt�
 
 - ἢ καὶ ὁ νόμος ταῦτα οὐ λέγει; (1. Korinther 9,8)
   Übersetzung: oder sagt das nicht auch das Gesetz?
-  Wozu gehört λέγει? Lösung: νόμος. Wer oder was sagt es? ὁ νόμος steht im Nominativ und ist das Subjekt.
+  Wozu gehört λέγει? Lösung: νόμος. Wer oder was sagt es? ὁ νόμος steht im Nominativ. So heißt das Wort, das sagt, wer etwas tut: Subjekt.
 - Ὁ ἀκούων ὑμῶν ἐμοῦ ἀκούει, (Lukas 10,16)
   Übersetzung: Wer euch hört, hört mich (Hilfe: ἀκούων = der Hörende)
   Welche Form hat ἀκούει? Auswahl: 3. Person Einzahl, 3. Person Mehrzahl. Lösung: 3. Person Einzahl. Die Endung -ει heißt „er, sie, es“.
@@ -768,7 +768,7 @@ Nach ἐκ (aus) und ἀπό (von) steht immer der Genitiv: ἐκ τοῦ κόσ
   Welche Form hat πόλεως? Auswahl: Dativ, Genitiv, Nominativ. Lösung: Genitiv. Nach ἐκ steht der Genitiv: τῆς πόλεως.
 - ἐξ οὐρανοῦ ἢ ἐξ ἀνθρώπων; (Matthäus 21,25)
   Übersetzung: vom Himmel oder von Menschen?
-  Welche Form hat ἀνθρώπων? Auswahl: Einzahl, Mehrzahl. Lösung: Mehrzahl. -ων ist immer Genitiv der Mehrzahl.
+  Welche Form hat ἀνθρώπων? Auswahl: Einzahl, Mehrzahl. Lösung: Mehrzahl. -ων ist hier Genitiv der Mehrzahl, passend zu ἐξ (aus).
 - Ἰησοῦν υἱὸν τοῦ Ἰωσὴφ τὸν ἀπὸ Ναζαρέτ. (Johannes 1,45)
   Übersetzung: Jesus, den Sohn Josefs, den aus Nazaret
   Wozu gehört ἀπὸ? Lösung: Ναζαρέτ. ἀπὸ Ναζαρέτ: aus Nazaret. Der Name wird nicht verändert.
@@ -846,7 +846,7 @@ Anmerkungen:
 
 Manche Präpositionen stehen mit Genitiv oder mit Akkusativ, und mit dem Fall wechselt die Bedeutung.
 
-διά: mit Genitiv „durch“, mit Akkusativ „wegen“. μετά: mit Genitiv „mit“, mit Akkusativ „nach“. ὑπό: mit Genitiv „von“ (bei wem etwas ausgeht), mit Akkusativ „unter“.
+διά: mit Genitiv „durch“, mit Akkusativ „wegen“. μετά: mit Genitiv „mit“, mit Akkusativ „nach“. ὑπό: mit Genitiv „von“ (von wem etwas ausgeht), mit Akkusativ „unter“.
 
 κατά: mit Genitiv oft „gegen“, mit Akkusativ „gemäß, nach“. περί: mit Genitiv „über, betreffend“, mit Akkusativ „um … herum“. Schau also immer zuerst auf den Fall. διὰ τοῦτο ist eine feste Wendung: „deshalb“.
 
@@ -927,7 +927,7 @@ Anmerkungen:
   Welche Form hat Θεῷ? Auswahl: Genitiv, Dativ, Akkusativ. Lösung: Dativ. παρά mit Dativ heißt „bei“.
 - ὥσπερ εἰσὶν θεοὶ πολλοὶ καὶ κύριοι πολλοί, (1. Korinther 8,5)
   Übersetzung: wie es ja viele Götter und viele Herren gibt (Hilfe: ὥσπερ = wie ja)
-  Wozu gehört πολλοί? Lösung: θεοὶ. Das Adjektiv steht hier nach dem Nomen: θεοὶ πολλοί, viele Götter.
+  Wozu gehört πολλοὶ? Lösung: θεοὶ. Das Adjektiv steht hier nach dem Nomen: θεοὶ πολλοί, viele Götter.
 - αὕτη ἐστὶν ἡ μεγάλη καὶ πρώτη ἐντολή. (Matthäus 22,38)
   Übersetzung: Dies ist das große und erste Gebot. (Hilfe: ἐντολή = Gebot)
 - καὶ ἐπίστευσαν πολλοὶ ἐπὶ τὸν Κύριον. (Apostelgeschichte 9,42)
@@ -1112,7 +1112,7 @@ Einige kleine Wörter ordnen Sätze: μέν … δέ stellt zwei Dinge gegenübe
 **Neue Wörter**
 
 - γίνομαι: werden, geschehen, entstehen
-- οὕτω: so. Vor Vokalen meist οὕτως
+- οὕτω: so. Im Neuen Testament fast immer οὕτως
 - τέ: und. Steht hinter seinem Wort
 - μέν: zwar. Oft mit δέ: zwar … aber, die einen … die anderen
 - ἄλλος: anderer

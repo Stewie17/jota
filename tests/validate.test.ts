@@ -69,3 +69,7 @@ test('Versteil des Abschlusstests ist wortgleich mit einem in einer Einheit', ()
   course.finalTest = [p('Matt 5:10', end - 6, end)]
   expect(validate(course, tokens).some(m => m.includes('wortgleich'))).toBe(true)
 })
+test('Zuordnung zeigt auf das falsche von zwei gleich geformten Nomen (1 Kor 8,5)', () => {
+  unit.exercises.push({ kind: 'refersTo', item: 'form:sein', passage: p('1Cor 8:5', 15, 19, { 15: 'x', 16: 'x', 17: 'x', 18: 'x', 19: 'x' }), token: 19, answerToken: 15, why: 'weil' })
+  expect(validate(course, tokens).filter(m => m.includes('gehört zu'))).toEqual([expect.stringContaining('κύριοι')])
+})

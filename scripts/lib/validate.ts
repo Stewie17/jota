@@ -18,6 +18,16 @@ export function introducedIn(t: PassageToken): number | null {
   return 0
 }
 
+/** Nomen, zu dem ein Artikel oder Adjektiv gehört: das nächste mit gleichem Fall, gleicher Zahl und gleichem Geschlecht, bei Artikeln nur dahinter. */
+function nearestNoun(p: Passage, token: number): PassageToken | null {
+  const t = p.tokens.find(x => x.index === token)
+  const m = /^([TA])-([NGDA][SP][MFN])/.exec(t?.morph ?? '')
+  if (!t || !m) return null
+  return p.tokens
+    .filter(n => /^N-/.test(n.morph) && (n.morph === 'N-PRI' || n.morph.slice(2, 5) === m[2]) && (m[1] === 'A' || n.index > token))
+    .sort((a, b) => Math.abs(a.index - token) - Math.abs(b.index - token))[0] ?? null
+}
+
 export function validate(course: Course, tokens: Token[]): string[] {
   const msgs = new Set<string>()
   const byRef = new Map<string, Token[]>()
@@ -66,7 +76,11 @@ export function validate(course: Course, tokens: Token[]): string[] {
         if (!holds(e.answer)) { msgs.add(`${at}: Lösung "${e.answer}" widerspricht ${t.form}`); return }
         for (const o of e.options) if (o !== e.answer && holds(o)) msgs.add(`${at}: Auswahl "${o}" trifft auch zu`)
       }
-      if (e.kind === 'refersTo' && ![e.token, e.answerToken].every(n => e.passage.tokens.some(t => t.index === n))) msgs.add(`${at}: Wort liegt nicht im Versteil`)
+      if (e.kind === 'refersTo') {
+        const near = nearestNoun(e.passage, e.token)
+        if (near && near.index !== e.answerToken) msgs.add(`${at}: Wort ${e.token} gehört zu ${near.text}, nicht zu Wort ${e.answerToken}`)
+      }
+      if (e.kind === 'refersTo' && ![e.token, e.answerToken, ...(e.also ?? [])].every(n => e.passage.tokens.some(t => t.index === n))) msgs.add(`${at}: Wort liegt nicht im Versteil`)
     })
     if (u.question?.kind === 'observe' && !u.question.options.includes(u.question.answer)) msgs.add(`${u.id}, Frage: Lösung fehlt in der Auswahl`)
   }

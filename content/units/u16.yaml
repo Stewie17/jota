@@ -21,6 +21,7 @@ exercises:
     token: 10
     answerToken: 12
     why: "Wer redet? οὗτος ὁ ἄνθρωπος, dieser Mensch."
+    also: [9, 11]
   - form: { ref: "Matt 23:3", from: 17, to: 21, de: "denn sie sagen es und tun es nicht" }
     token: 21
     options: ["3. Person Mehrzahl", "3. Person Einzahl"]

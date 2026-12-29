@@ -21,7 +21,7 @@ exercises:
     token: 11
     options: ["Einzahl", "Mehrzahl"]
     answer: "Mehrzahl"
-    why: "-ων ist immer Genitiv der Mehrzahl."
+    why: "-ων ist hier Genitiv der Mehrzahl, passend zu ἐξ (aus)."
   - refersTo: { ref: "John 1:45", from: 18, to: 24, de: "Jesus, den Sohn Josefs, den aus Nazaret" }
     token: 23
     answerToken: 24

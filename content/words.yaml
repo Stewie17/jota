@@ -97,7 +97,7 @@ words:
   - { lemma: "ἄν", de: ["unübersetzt: macht eine Aussage allgemein oder nur gedacht"] }
   - { lemma: "ὁράω", de: ["sehen"] }
   - { lemma: "γίνομαι", de: ["werden", "geschehen", "entstehen"] }
-  - { lemma: "οὕτω", de: ["so"], hint: "Vor Vokalen meist οὕτως" }
+  - { lemma: "οὕτω", de: ["so"], hint: "Im Neuen Testament fast immer οὕτως" }
   - { lemma: "τέ", de: ["und"], hint: "Steht hinter seinem Wort" }
   - { lemma: "μέν", de: ["zwar"], hint: "Oft mit δέ: zwar … aber, die einen … die anderen" }
   - { lemma: "ἄλλος", de: ["anderer"] }
