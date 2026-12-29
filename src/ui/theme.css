@@ -1,0 +1,34 @@
+/* Entwurf B (Textmarker) mit dem Startbildschirm aus A, vom Nutzer gewählt am 29.12.2026 */
+:root {
+  --bg: #fff; --ink: #12324a; --soft: #4d6879; --line: #c8d8e2; --pale: #8299a8; --edge: #6f8b9c;
+  --fill: #0b5c8a; --on: #fff; --mark-ink: #12324a; --bad: #a3263b; --bad-bg: #fde4e8;
+  --nom: #ffe14d; --gen: #a5e6b4; --dat: #d9c4ff; --akk: #ffc0cf; --verb: #a9dcff;
+  --scale: 1; --wide: 620px; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e2a3d; --ink: #eaf4fa; --soft: #a5bfce; --line: #2b4d63; --pale: #7f9bab; --edge: #7f9bab;
+    --fill: #ffe14d; --on: #12324a; --bad: #ffb3c0; --bad-bg: #4a2333;
+    --gen: #8fdca2; --dat: #c9adff; --akk: #ffabc0; --verb: #8fd0fb; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: calc(17px * var(--scale)); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.5 'Fira Sans', system-ui, sans-serif; overflow-wrap: break-word; }
+h1 { font-weight: 600; font-size: 1.65rem; line-height: 1.15; margin: 0 0 .5rem; }
+h2 { font-weight: 600; font-size: 1.35rem; line-height: 1.25; margin: 0 0 1rem; }
+p { margin: 0 0 1rem; }
+.soft { color: var(--soft); }
+.small { font-size: .88rem; }
+.g { font-family: 'Gentium Plus', serif; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+:focus-visible { outline: 3px solid var(--fill); outline-offset: 3px; }
+.main { display: block; width: 100%; min-height: 58px; margin-top: 1.3rem; padding: .85rem 1.3rem; border-radius: 29px;
+  background: var(--fill); color: var(--on); font-weight: 600; font-size: 1.1rem; text-align: center; text-decoration: none; }
+.second { display: block; width: 100%; min-height: 52px; margin-top: .7rem; padding: .7rem 1.2rem; border-radius: 26px; border: 2px solid var(--edge); text-align: center; }
+.options { display: grid; gap: .65rem; margin: 1.4rem 0; }
+.option { min-height: 54px; padding: .7rem 1.2rem; border: 2px solid var(--edge); border-radius: 27px; text-align: left; }
+.option.right { background: var(--nom); border-color: var(--nom); color: var(--mark-ink); font-weight: 600; }
+.option.wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+@media (prefers-reduced-motion: no-preference) { .word { transition: color .5s; } }
