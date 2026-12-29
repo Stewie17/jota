@@ -1,0 +1,43 @@
+id: "u25"
+stage: 2
+title: "Damit und wenn"
+bookLesson: [17, 55]
+topic: "nebensätze"
+words: ["μή", "ἵνα", "ἐάν", "ἄν", "ὁράω"]
+intro: |
+  ἵνα heißt meist „damit“ und zeigt ein Ziel. ἐάν heißt „wenn, falls“. Danach steht eine eigene Verbform, der Konjunktiv. Seine Formen lernst du später, die kleinen Wörter davor verraten ihn schon jetzt.
+
+  Verneint wird dort mit μή statt mit οὐ: ἵνα μή, „damit nicht“. Eine Frage mit μή rechnet mit der Antwort „nein“: „etwa …?“
+
+  ἄν lässt sich allein nicht übersetzen. Es macht eine Aussage allgemein oder nur gedacht: ὃς ἄν, „wer auch immer“. ὁράω (sehen) wechselt den Stamm: ὄψονται, „sie werden sehen“, gehört auch dazu.
+example: { ref: "Titus 2:5", from: 9, to: 15, de: "damit das Wort Gottes nicht verlästert wird", help: { 15: "verlästert werde" } }
+exercises:
+  - form: { ref: "John 3:20", from: 15, to: 20, de: "damit seine Werke nicht aufgedeckt werden", help: { 17: "aufgedeckt werde" } }
+    token: 19
+    options: ["Einzahl", "Mehrzahl"]
+    answer: "Mehrzahl"
+    why: "τὰ ἔργα: die Werke. Das Verb dazu steht wie oft bei sächlichen Wörtern in der Einzahl."
+  - form: { ref: "John 15:6", from: 1, to: 6, de: "Wenn jemand nicht in mir bleibt", help: { 4: "bleibt" } }
+    token: 6
+    options: ["Genitiv", "Dativ", "Akkusativ"]
+    answer: "Dativ"
+    why: "Nach ἐν steht der Dativ: in mir."
+  - form: { ref: "John 6:46", from: 1, to: 6, de: "nicht dass jemand den Vater gesehen hat", help: { 5: "hat gesehen" } }
+    token: 4
+    options: ["Akkusativ", "Nominativ"]
+    answer: "Akkusativ"
+    why: "τὸν Πατέρα: Wen hat niemand gesehen? Den Vater."
+  - refersTo: { ref: "Titus 2:5", from: 9, to: 15, de: "damit das Wort Gottes nicht verlästert wird", help: { 15: "verlästert werde" } }
+    token: 13
+    answerToken: 14
+    why: "τοῦ Θεοῦ gehört zusammen: das Wort Gottes."
+  - understand: { ref: "John 8:24", from: 10, to: 16, de: "denn wenn ihr nicht glaubt, dass ich es bin", help: { 13: "ihr glaubt" } }
+  - understand: { ref: "Matt 5:8", from: 6, to: 10, de: "denn sie werden Gott sehen", help: { 10: "sie werden sehen" } }
+reading: { ref: "John 4:12", from: 1, to: 8, de: "Bist du etwa größer als unser Vater Jakob?" }
+question:
+  observe: "Die Frage beginnt mit μή. Welche Antwort erwartet die Frau?"
+  options: ["Nein, bestimmt nicht", "Ja, natürlich"]
+  answer: "Nein, bestimmt nicht"
+  why: "μή in einer Frage rechnet mit „nein“, οὐ mit „ja“. Gerade deshalb ist der Satz im Zusammenhang spannend: Der Leser weiß schon mehr als sie."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 2651, 2708", date: "2026-12-29" }

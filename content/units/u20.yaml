@@ -1,0 +1,43 @@
+id: "u20"
+stage: 2
+title: "Wohin? εἰς und πρός"
+bookLesson: [4, 7]
+topic: "eis-pros-akkusativ"
+words: ["εἰς", "πρός", "ἔρχομαι", "εἰσέρχομαι", "ἐξέρχομαι"]
+intro: |
+  Nach εἰς (in … hinein, nach) steht immer der Akkusativ, nach πρός (zu, hin zu) fast immer. Beide zeigen eine Richtung: εἰς τὴν πόλιν, πρὸς τὸν Ἰησοῦν.
+
+  ἔρχομαι (kommen, gehen) hat andere Endungen, als du sie kennst: ἔρχεται (er kommt), ἔρχονται (sie kommen). Die Endungen -εται und -ονται stehen sonst oft für „wird getan“, hier heißt es aber einfach „kommen“.
+
+  Zusammengesetzte Verben kannst du oft erschließen: εἰς + ἔρχομαι heißt hineingehen, ἐξ + ἔρχομαι hinausgehen.
+example: { ref: "Mark 10:46", from: 1, to: 4, de: "Und sie kommen nach Jericho." }
+exercises:
+  - form: { ref: "Mark 12:18", from: 1, to: 5, de: "Und Sadduzäer kommen zu ihm" }
+    token: 2
+    options: ["3. Person Einzahl", "3. Person Mehrzahl"]
+    answer: "3. Person Mehrzahl"
+    why: "-ονται heißt „sie“. Die Einzahl wäre ἔρχεται."
+  - form: { ref: "John 13:6", from: 1, to: 5, de: "Er kommt nun zu Simon Petrus" }
+    token: 5
+    options: ["Nominativ", "Akkusativ", "Dativ"]
+    answer: "Akkusativ"
+    why: "Nach πρός steht der Akkusativ."
+  - refersTo: { ref: "Mark 12:18", from: 1, to: 5, de: "Und Sadduzäer kommen zu ihm" }
+    token: 2
+    answerToken: 3
+    why: "Wer kommt? Σαδδουκαῖοι steht im Nominativ."
+  - form: { ref: "John 4:5", from: 1, to: 6, de: "Er kommt nun in eine Stadt Samariens" }
+    token: 1
+    options: ["3. Person Mehrzahl", "3. Person Einzahl"]
+    answer: "3. Person Einzahl"
+    why: "-εται heißt „er, sie, es“."
+  - understand: { ref: "John 4:5", from: 1, to: 6, de: "Er kommt nun in eine Stadt Samariens" }
+  - understand: { ref: "Matt 26:40", from: 1, to: 9, de: "Und er kommt zu den Jüngern und findet sie schlafend", help: { 9: "schlafend" } }
+reading: { ref: "John 12:22", from: 8, to: 15, de: "Andreas und Philippus kommen und sagen es Jesus." }
+question:
+  observe: "Das erste Verb, ἔρχεται, steht in der Einzahl, das zweite, λέγουσιν, in der Mehrzahl. Woran liegt das?"
+  options: ["Das erste Verb richtet sich nach dem ersten Namen, das zweite nach beiden", "Nur Andreas kommt, Philippus bleibt zurück"]
+  answer: "Das erste Verb richtet sich nach dem ersten Namen, das zweite nach beiden"
+  why: "Steht das Verb vor mehreren Personen, kann es sich nach der ersten richten. Danach fasst λέγουσιν beide zusammen."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 968", date: "2026-12-29" }

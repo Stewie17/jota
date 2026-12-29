@@ -1,0 +1,42 @@
+id: "u11"
+stage: 2
+title: "Wen oder was? Der Akkusativ"
+bookLesson: [3]
+topic: "akkusativ-männlich"
+words: ["νόμος", "κόσμος", "ἄγγελος", "ἔχω", "γάρ"]
+intro: |
+  Der Akkusativ zeigt, wen oder was die Handlung trifft. Der männliche Artikel heißt dann τόν, in der Mehrzahl τούς. Wörter auf -ος enden auf -ον und -ους: τὸν κόσμον, τοὺς ἀγγέλους.
+
+  Deshalb darf die Reihenfolge wechseln. In ἠγάπησεν ὁ Θεὸς τὸν κόσμον steht das Verb vorn. An ὁ und τόν siehst du trotzdem sicher, wer wen liebt.
+
+  γάρ (denn) steht wie δέ nie an erster Stelle.
+example: { ref: "John 3:16", from: 1, to: 7, de: "Denn so hat Gott die Welt geliebt", help: { 1: "so", 3: "er liebte" } }
+exercises:
+  - form: { ref: "John 8:41", from: 15, to: 19, de: "wir haben einen Vater, Gott", help: { 17: "wir haben" } }
+    token: 16
+    options: ["Nominativ", "Akkusativ"]
+    answer: "Akkusativ"
+    why: "Wen haben wir? Einen Vater. Der Nominativ wäre πατήρ."
+  - refersTo: { ref: "Mark 6:20", from: 1, to: 6, de: "Denn Herodes fürchtete Johannes", help: { 4: "fürchtete" } }
+    token: 5
+    answerToken: 6
+    why: "τόν gehört zum Namen danach. Johannes ist der, der gefürchtet wird."
+  - form: { ref: "Mark 6:20", from: 1, to: 6, de: "Denn Herodes fürchtete Johannes", help: { 4: "fürchtete" } }
+    token: 3
+    options: ["Akkusativ", "Nominativ"]
+    answer: "Nominativ"
+    why: "ὁ steht im Nominativ: Herodes ist der, der sich fürchtet."
+  - form: { ref: "Matt 7:12", from: 16, to: 20, de: "denn dies ist das Gesetz" }
+    token: 20
+    options: ["Nominativ", "Akkusativ"]
+    answer: "Nominativ"
+    why: "Nach „ist“ steht der Nominativ: ὁ νόμος. Der Akkusativ wäre τὸν νόμον."
+  - understand: { ref: "Matt 13:39", from: 16, to: 20, de: "die Erntearbeiter aber sind Engel", help: { 18: "Erntearbeiter" } }
+reading: { ref: "2John 1:9", from: 20, to: 27, de: "dieser hat sowohl den Vater als auch den Sohn", help: { 27: "er hat" } }
+question:
+  observe: "Hier steht zweimal καί: καὶ τὸν Πατέρα καὶ τὸν Υἱόν. Was bewirkt das?"
+  options: ["sowohl … als auch: Beide gehören zusammen", "entweder … oder: Eines von beiden"]
+  answer: "sowohl … als auch: Beide gehören zusammen"
+  why: "καί … καί heißt „sowohl … als auch“. Beide Artikel stehen im Akkusativ, beide hängen an „er hat“."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Formangaben gegen Nestle 1904", date: "2026-12-29" }

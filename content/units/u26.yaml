@@ -1,0 +1,48 @@
+id: "u26"
+stage: 2
+title: "Rückblick auf Etappe 2"
+bookLesson: []
+topic: "rückblick"
+words: ["γίνομαι", "οὕτω", "τέ", "μέν", "ἄλλος"]
+intro: |
+  Den Anfang dieses Verses kennst du aus Einheit 11. Jetzt verstehst du auch, wie er gebaut ist: ἵνα nennt das Ziel, πᾶς das Subjekt, εἰς steht mit Akkusativ, μή verneint, ἀλλά stellt gegenüber.
+
+  Einige kleine Wörter ordnen Sätze: μέν … δέ stellt zwei Dinge gegenüber (zwar … aber, die einen … die anderen). τέ heißt „und“ und steht hinter seinem Wort. οὕτω oder οὕτως heißt „so“.
+
+  γίνομαι (werden, geschehen) endet wie ἔρχομαι: γίνεται, „es geschieht“.
+example: { ref: "John 3:16", from: 14, to: 25, de: "damit jeder, der an ihn glaubt, nicht verloren geht, sondern ewiges Leben hat", help: { 17: "der Glaubende", 21: "verloren gehe", 23: "habe", 24: "Leben", 25: "ewig" } }
+exercises:
+  - form: { ref: "Luke 12:54", from: 17, to: 19, de: "und es geschieht so" }
+    token: 18
+    options: ["3. Person Einzahl", "3. Person Mehrzahl"]
+    answer: "3. Person Einzahl"
+    why: "-εται heißt „er, sie, es“: es geschieht."
+  - form: { ref: "Mark 10:43", from: 1, to: 6, de: "So aber ist es unter euch nicht" }
+    token: 6
+    options: ["Genitiv", "Dativ", "Akkusativ"]
+    answer: "Dativ"
+    why: "Nach ἐν steht der Dativ: unter euch."
+  - form: { ref: "Mark 4:26", from: 3, to: 8, de: "So ist das Reich Gottes" }
+    token: 6
+    options: ["Nominativ", "Akkusativ", "Dativ"]
+    answer: "Nominativ"
+    why: "ἡ βασιλεία ist das Subjekt: Was ist so? Das Reich."
+  - refersTo: { ref: "Mark 4:26", from: 3, to: 8, de: "So ist das Reich Gottes" }
+    token: 7
+    answerToken: 8
+    why: "τοῦ Θεοῦ: das Reich Gottes."
+  - form: { ref: "Gal 1:7", from: 1, to: 4, de: "das kein anderes ist" }
+    token: 4
+    options: ["männlich", "sächlich", "weiblich"]
+    answer: "sächlich"
+    why: "ἄλλο endet wie τό und ist sächlich."
+  - understand: { ref: "Mark 2:7", from: 1, to: 4, de: "Was redet dieser so?" }
+  - understand: { ref: "Acts 19:32", from: 1, to: 6, de: "Die einen nun schrien dies, die anderen das", help: { 6: "sie schrien" } }
+reading: { ref: "Matt 6:9", from: 5, to: 10, de: "Unser Vater, der in den Himmeln" }
+question:
+  observe: "Πάτερ ist weder Nominativ noch einer der anderen Fälle, die du kennst. Wozu dient diese Form?"
+  options: ["Sie redet jemanden an", "Sie zeigt den Besitz an"]
+  answer: "Sie redet jemanden an"
+  why: "Das ist der Vokativ, der Fall der Anrede. Du hast ihn schon gesehen: Κύριε, „Herr!“. So beginnt das Vaterunser mit genau dem Wort πατήρ aus Einheit 10."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1285", date: "2026-12-29" }

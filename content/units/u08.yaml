@@ -1,0 +1,42 @@
+id: "u08"
+stage: 2
+title: "Ist und sind"
+bookLesson: [9]
+topic: "ist-sind"
+words: ["εἰμί", "οὗτος", "υἱός", "ἄνθρωπος", "οὐ"]
+intro: |
+  Von „sein“ brauchst du zuerst zwei Formen: ἐστίν heißt „er, sie, es ist“, εἰσίν heißt „sie sind“.
+
+  Bei „sein“ stehen beide Seiten im Nominativ: οὗτός ἐστιν ὁ Χριστός, „dieser ist der Christus“.
+
+  „Nicht“ heißt οὐ. Vor einem Vokal wird daraus οὐκ, vor einem Vokal mit h-Laut οὐχ. Es ist immer dasselbe Wort.
+example: { ref: "John 6:42", from: 3, to: 9, de: "Ist dieser nicht Jesus, der Sohn Josefs?" }
+exercises:
+  - form: { ref: "Gal 3:7", from: 7, to: 10, de: "diese sind Söhne Abrahams" }
+    token: 9
+    options: ["3. Person Einzahl", "3. Person Mehrzahl"]
+    answer: "3. Person Mehrzahl"
+    why: "εἰσίν heißt „sie sind“. „Er ist“ wäre ἐστίν."
+  - refersTo: { ref: "Mark 6:3", from: 1, to: 5, de: "Ist dieser nicht der Zimmermann?", help: { 5: "Zimmermann, Bauhandwerker" } }
+    token: 4
+    answerToken: 5
+    why: "ὁ gehört zu dem Wort, das danach kommt: ὁ τέκτων."
+  - form: { ref: "Acts 17:3", from: 15, to: 18, de: "dieser ist der Christus" }
+    token: 16
+    options: ["3. Person Mehrzahl", "3. Person Einzahl"]
+    answer: "3. Person Einzahl"
+    why: "ἐστίν heißt „er ist“. Es geht um einen: οὗτος, dieser."
+  - form: { ref: "Gal 3:7", from: 7, to: 10, de: "diese sind Söhne Abrahams" }
+    token: 8
+    options: ["Einzahl", "Mehrzahl"]
+    answer: "Mehrzahl"
+    why: "Die Endung -οι zeigt die Mehrzahl, passend zu εἰσίν."
+  - understand: { ref: "John 4:29", from: 10, to: 14, de: "ob dieser wohl der Christus ist?", help: { 10: "etwa, ob wohl" } }
+reading: { ref: "Luke 4:22", from: 20, to: 24, de: "Ist dieser nicht Josefs Sohn?", help: { 20: "nicht (betontes οὐ)" } }
+question:
+  observe: "Eine Frage mit οὐ oder οὐχί rechnet mit einer bestimmten Antwort. Welche passt zu diesem Satz?"
+  options: ["Ja, das ist er", "Nein, das ist er nicht"]
+  answer: "Ja, das ist er"
+  why: "Wie bei „Ist er nicht …?“ im Deutschen erwartet der Fragende ein Ja. Die Leute kennen Josefs Familie."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 2651", date: "2026-12-29" }

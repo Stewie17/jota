@@ -1,0 +1,44 @@
+id: "u22"
+stage: 2
+title: "Auf und bei: drei Fälle"
+bookLesson: [9]
+topic: "präpositionen-drei-fälle"
+words: ["ἐπί", "παρά", "μέγας", "πολύς", "πρῶτος"]
+intro: |
+  ἐπί und παρά stehen mit drei Fällen. ἐπί heißt im Kern „auf“: mit Genitiv und Dativ meist „auf, an, bei“, mit Akkusativ oft „auf … hin, über, gegen“. Auch mit Dativ kann es „gegen“ heißen, wie im Vers oben.
+
+  παρά heißt im Kern „neben“: mit Genitiv „von … her“, mit Dativ „bei“, mit Akkusativ „neben, entlang“.
+
+  μέγας (groß) und πολύς (viel) haben zwei Stämme: μέγας und μεγάλη, πολύς und πολλοί. „Größer“ heißt μείζων. Wem gegenüber, steht dann oft im Genitiv: μείζων μου, „größer als ich“.
+example: { ref: "Luke 12:53", from: 2, to: 8, de: "Vater gegen Sohn und Sohn gegen Vater" }
+exercises:
+  - form: { ref: "Eph 1:10", from: 13, to: 21, de: "das in den Himmeln und das auf der Erde" }
+    token: 21
+    options: ["Akkusativ", "Genitiv", "Dativ"]
+    answer: "Genitiv"
+    why: "ἐπὶ τῆς γῆς: auf der Erde. Bei „in den Himmeln“ steht daneben der Dativ."
+  - form: { ref: "Luke 12:53", from: 2, to: 8, de: "Vater gegen Sohn und Sohn gegen Vater" }
+    token: 4
+    options: ["Dativ", "Akkusativ", "Genitiv"]
+    answer: "Dativ"
+    why: "Das kleine Jota unter dem Omega zeigt den Dativ."
+  - form: { ref: "Rom 2:11", from: 1, to: 7, de: "Denn es gibt kein Ansehen der Person bei Gott", help: { 4: "Ansehen der Person" } }
+    token: 7
+    options: ["Genitiv", "Dativ", "Akkusativ"]
+    answer: "Dativ"
+    why: "παρά mit Dativ heißt „bei“."
+  - refersTo: { ref: "1Cor 8:5", from: 13, to: 19, de: "wie es ja viele Götter und viele Herren gibt", help: { 13: "wie ja" } }
+    token: 19
+    answerToken: 15
+    why: "Das Adjektiv steht hier nach dem Nomen: θεοὶ πολλοί, viele Götter."
+  - understand: { ref: "Matt 22:38", from: 1, to: 7, de: "Dies ist das große und erste Gebot.", help: { 7: "Gebot" } }
+  - understand: { ref: "Acts 9:42", from: 8, to: 13, de: "und viele kamen zum Glauben an den Herrn", help: { 9: "sie kamen zum Glauben" } }
+reading: { ref: "John 14:28", from: 21, to: 26, de: "denn der Vater ist größer als ich" }
+question:
+  interpret: "In Johannes 10,30 hast du gelesen: „Ich und der Vater sind eins.“ Wie passt dieser Satz dazu?"
+  hints:
+    - "Beobachte zuerst: μου ist Genitiv des Vergleichs, „größer als ich“. Das Wort μείζων sagt nicht, in welcher Hinsicht."
+    - "Lies den ganzen Vers: Jesus spricht davon, dass er zum Vater geht. Manche beziehen „größer“ deshalb auf seinen Weg als Mensch, andere auf das Verhältnis des Sohnes zum Vater, von dem er kommt, wieder andere auf den Rang."
+    - "Eine gute Regel der Auslegung: Spiele zwei Verse desselben Buches nicht gegeneinander aus. Frage erst, was jeder in seinem Zusammenhang sagt."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1431, 1689 ff.", date: "2026-12-29" }

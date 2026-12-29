@@ -1,0 +1,43 @@
+id: "u13"
+stage: 2
+title: "Wessen? Der Genitiv"
+bookLesson: [3, 13]
+topic: "genitiv-einzahl"
+words: ["αὐτός", "οὐρανός", "ἀδελφός", "μαθητής", "ὡς"]
+intro: |
+  Der Genitiv zeigt meist, wozu oder zu wem etwas gehört: ὁ υἱὸς τοῦ θεοῦ, „der Sohn Gottes“. Der Artikel heißt τοῦ (männlich und sächlich) oder τῆς (weiblich).
+
+  Die häufigsten Endungen sind -ου und -ης oder -ας: τοῦ οὐρανοῦ, τῆς γῆς, τῆς βασιλείας.
+
+  αὐτοῦ heißt „von ihm“ und wird oft mit „sein“ übersetzt: ὁ ἀδελφὸς αὐτοῦ, „sein Bruder“. Ebenso μου (mein), σου (dein), ἡμῶν (unser), ὑμῶν (euer).
+example: { ref: "Acts 9:20", from: 10, to: 15, de: "dieser ist der Sohn Gottes" }
+exercises:
+  - form: { ref: "John 1:49", from: 5, to: 10, de: "du bist der Sohn Gottes" }
+    token: 10
+    options: ["Nominativ", "Genitiv", "Akkusativ"]
+    answer: "Genitiv"
+    why: "τοῦ und die Endung -οῦ zeigen den Genitiv: Wessen Sohn?"
+  - form: { ref: "Matt 11:25", from: 12, to: 17, de: "Herr des Himmels und der Erde" }
+    token: 17
+    options: ["Akkusativ", "Nominativ", "Genitiv"]
+    answer: "Genitiv"
+    why: "τῆς γῆς: Herr wessen? Der Erde."
+  - refersTo: { ref: "John 9:28", from: 10, to: 15, de: "wir aber sind Jünger des Mose" }
+    token: 12
+    answerToken: 13
+    why: "τοῦ gehört zu Mose: die Jünger des Mose. Den Artikel vor dem Namen übersetzt man nicht."
+  - form: { ref: "Matt 4:21", from: 8, to: 16, de: "Jakobus, den Sohn des Zebedäus, und Johannes, seinen Bruder" }
+    token: 15
+    options: ["Genitiv", "Akkusativ", "Nominativ"]
+    answer: "Akkusativ"
+    why: "τὸν ἀδελφόν ist Akkusativ. Erst αὐτοῦ danach ist der Genitiv."
+  - understand: { ref: "Matt 11:25", from: 12, to: 17, de: "Herr des Himmels und der Erde" }
+reading: { ref: "1Cor 3:23", from: 1, to: 6, de: "ihr aber gehört Christus, Christus aber gehört Gott" }
+question:
+  interpret: "In diesem Vers steht kein einziges Verb. Was verbindet die Wörter, und was heißt „jemandes sein“ hier?"
+  hints:
+    - "Die Genitive tragen den Satz: Χριστοῦ und Θεοῦ. Im Deutschen ergänzt man „ihr seid Christi“ oder „ihr gehört Christus“."
+    - "Lies Vers 21 und 22 mit: „Alles gehört euch.“ Paulus dreht die Zugehörigkeit dann um. Vorher hatten einige gesagt: „Ich gehöre zu Paulus, ich zu Apollos“ (Vers 4)."
+    - "„Christus gehört Gott“ wird verschieden verstanden: als Aussage über seinen Auftrag und Gehorsam oder über sein Verhältnis zum Vater überhaupt. Vergleiche 1. Korinther 11,3 und 15,28."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1136", date: "2026-12-29" }

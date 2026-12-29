@@ -1,0 +1,42 @@
+id: "u12"
+stage: 2
+title: "Akkusativ weiblich und sächlich"
+bookLesson: [8, 10]
+topic: "akkusativ-weiblich-sächlich"
+words: ["δόξα", "γῆ", "ὄνομα", "λαμβάνω", "ἀλλά"]
+intro: |
+  Weiblich heißt der Artikel im Akkusativ τήν, in der Mehrzahl τάς: τὴν γῆν, τὴν δόξαν. Das -ν am Ende kennst du schon von τόν.
+
+  Sächliche Wörter machen es dir leicht: Nominativ und Akkusativ sehen immer gleich aus. τὸ ὄνομα kann also „der Name“ oder „den Namen“ sein. Dann entscheidet der Satz.
+
+  Vor einem Vokal verliert ἀλλά seinen letzten Buchstaben und wird zu ἀλλ’.
+example: { ref: "Acts 27:39", from: 5, to: 8, de: "das Land erkannten sie nicht", help: { 8: "sie erkannten" } }
+exercises:
+  - form: { ref: "Matt 5:5", from: 4, to: 8, de: "denn sie werden das Land erben", help: { 5: "sie (betont)", 6: "sie werden erben" } }
+    token: 8
+    options: ["Nominativ", "Akkusativ"]
+    answer: "Akkusativ"
+    why: "τὴν γῆν: Artikel und Nomen enden auf -ν. Was werden sie erben? Das Land."
+  - refersTo: { ref: "Matt 1:25", from: 9, to: 14, de: "und er gab ihm den Namen Jesus", help: { 10: "er nannte", 13: "sein, von ihm" } }
+    token: 11
+    answerToken: 12
+    why: "τό und ὄνομα sind beide sächlich."
+  - form: { ref: "Rev 1:6", from: 1, to: 4, de: "und er machte uns zu einem Königreich", help: { 2: "er machte" } }
+    token: 4
+    options: ["Akkusativ", "Nominativ"]
+    answer: "Akkusativ"
+    why: "Das -ν am Ende zeigt den Akkusativ. Der Nominativ heißt βασιλεία."
+  - form: { ref: "Matt 1:25", from: 9, to: 14, de: "und er gab ihm den Namen Jesus", help: { 10: "er nannte", 13: "sein, von ihm" } }
+    token: 14
+    options: ["Nominativ", "Akkusativ"]
+    answer: "Akkusativ"
+    why: "Ἰησοῦν ist der Akkusativ zu Ἰησοῦς: Wie nannte er ihn?"
+  - understand: { ref: "1Cor 7:10", from: 5, to: 9, de: "nicht ich, sondern der Herr" }
+reading: { ref: "John 8:50", from: 1, to: 7, de: "Ich aber suche nicht meine Ehre", help: { 4: "ich suche", 7: "mein, von mir" } }
+question:
+  observe: "ζητῶ heißt schon „ich suche“. Warum steht wohl noch ἐγώ davor?"
+  options: ["Es betont das Ich: ich jedenfalls nicht", "Ohne ἐγώ wüsste man nicht, wer spricht"]
+  answer: "Es betont das Ich: ich jedenfalls nicht"
+  why: "Die Person steckt schon im Verb. Ein zusätzliches ἐγώ hebt hervor oder stellt gegenüber, hier: Ich suche nicht meine Ehre, ein anderer sucht sie."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Formangaben gegen Nestle 1904", date: "2026-12-29" }

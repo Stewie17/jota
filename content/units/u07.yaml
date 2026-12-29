@@ -1,0 +1,43 @@
+id: "u07"
+stage: 2
+title: "Der Artikel verrät den Satz"
+bookLesson: [3]
+topic: "nominativ-männlich"
+words: ["ὁ", "θεός", "λόγος", "κύριος", "καί"]
+intro: |
+  Im Griechischen zeigt nicht die Reihenfolge, wer etwas tut, sondern die Form der Wörter. Die Grundform, in der das Subjekt steht, heißt Nominativ. Du fragst danach mit „Wer oder was?“.
+
+  Der männliche Artikel im Nominativ heißt ὁ (der), in der Mehrzahl οἱ (die). Viele männliche Wörter enden dann auf -ος, in der Mehrzahl auf -οι: ὁ κύριος, οἱ κύριοι.
+
+  Vor Namen und vor θεός steht oft ein Artikel, den man im Deutschen weglässt: ὁ θεός heißt meist einfach „Gott“.
+example: { ref: "Acts 3:13", from: 1, to: 7, de: "der Gott Abrahams und Isaaks und Jakobs" }
+exercises:
+  - form: { ref: "Rev 1:8", from: 8, to: 11, de: "spricht der Herr, Gott", help: { 8: "spricht" } }
+    token: 9
+    options: ["Einzahl", "Mehrzahl"]
+    answer: "Einzahl"
+    why: "Die Endung -ος steht für die Einzahl, -οι wäre die Mehrzahl."
+  - refersTo: { ref: "Rev 4:11", from: 3, to: 8, de: "der Herr und unser Gott", help: { 8: "unser" } }
+    token: 6
+    answerToken: 7
+    why: "Der Artikel steht vor seinem Wort und hat dieselbe Form: ὁ Θεὸς."
+  - form: { ref: "Eph 6:9", from: 1, to: 3, de: "Und die Herren" }
+    token: 3
+    options: ["Einzahl", "Mehrzahl"]
+    answer: "Mehrzahl"
+    why: "Der Artikel οἱ und die Endung -οι zeigen die Mehrzahl."
+  - form: { ref: "Luke 12:24", from: 15, to: 19, de: "und Gott ernährt sie", help: { 18: "ernährt", 19: "sie" } }
+    token: 17
+    options: ["Akkusativ", "Nominativ", "Genitiv"]
+    answer: "Nominativ"
+    why: "Der Artikel ὁ steht nur im Nominativ. Gott ist also der, der etwas tut."
+  - understand: { ref: "Rev 4:11", from: 3, to: 8, de: "der Herr und unser Gott", help: { 8: "unser" } }
+reading: { ref: "John 1:1", from: 13, to: 17, de: "und Gott war das Wort", help: { 15: "war" } }
+question:
+  interpret: "Vor Λόγος steht der Artikel ὁ, vor Θεὸς steht keiner. Was könnte das bedeuten?"
+  hints:
+    - "Der Artikel hilft, das Subjekt zu finden: Über „das Wort“ wird hier etwas ausgesagt."
+    - "Ein Wort, das etwas über das Subjekt aussagt und vor dem Verb steht, hat im Neuen Testament häufig keinen Artikel. Das Fehlen allein beweist also nicht, dass „ein Gott“ gemeint ist."
+    - "Viele Ausleger verstehen es so: Das Wort ist seinem Wesen nach Gott, ohne dieselbe Person zu sein wie „der Gott“ kurz davor im Vers. Manche übersetzen „göttlich“, einzelne „ein Gott“. Prüfe solche Vorschläge immer am ganzen Zusammenhang."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1136, 1150", date: "2026-12-29" }

@@ -1,0 +1,44 @@
+id: "u21"
+stage: 2
+title: "Zwei Fälle, zwei Bedeutungen"
+bookLesson: [7]
+topic: "präpositionen-zwei-fälle"
+words: ["διά", "μετά", "κατά", "περί", "ὑπό"]
+intro: |
+  Manche Präpositionen stehen mit Genitiv oder mit Akkusativ, und mit dem Fall wechselt die Bedeutung.
+
+  διά: mit Genitiv „durch“, mit Akkusativ „wegen“. μετά: mit Genitiv „mit“, mit Akkusativ „nach“. ὑπό: mit Genitiv „von“ (bei wem etwas ausgeht), mit Akkusativ „unter“.
+
+  κατά: mit Genitiv oft „gegen“, mit Akkusativ „gemäß, nach“. περί: mit Genitiv „über, betreffend“, mit Akkusativ „um … herum“. Schau also immer zuerst auf den Fall. διὰ τοῦτο ist eine feste Wendung: „deshalb“.
+example: { ref: "1John 3:1", from: 14, to: 20, de: "Deshalb erkennt uns die Welt nicht" }
+exercises:
+  - form: { ref: "John 16:32", from: 19, to: 24, de: "denn der Vater ist mit mir" }
+    token: 23
+    options: ["Genitiv", "Akkusativ", "Dativ"]
+    answer: "Genitiv"
+    why: "ἐμοῦ ist Genitiv. Deshalb heißt μετά hier „mit“ und nicht „nach“."
+  - form: { ref: "Gal 5:18", from: 5, to: 8, de: "ihr seid nicht unter dem Gesetz" }
+    token: 8
+    options: ["Genitiv", "Akkusativ"]
+    answer: "Akkusativ"
+    why: "-ον zeigt den Akkusativ. Deshalb heißt ὑπό hier „unter“."
+  - form: { ref: "Luke 7:18", from: 1, to: 9, de: "Und seine Jünger berichteten Johannes über all dies.", help: { 2: "sie berichteten" } }
+    token: 8
+    options: ["Akkusativ", "Genitiv"]
+    answer: "Genitiv"
+    why: "-ων ist Genitiv. περί heißt hier „über, betreffend“."
+  - refersTo: { ref: "Luke 2:39", from: 1, to: 9, de: "Und als sie alles nach dem Gesetz des Herrn vollendet hatten", help: { 3: "sie vollendeten" } }
+    token: 6
+    answerToken: 8
+    why: "κατὰ τὸν νόμον: nach dem Gesetz. Der Artikel gehört mit dazu."
+  - understand: { ref: "John 16:32", from: 19, to: 24, de: "denn der Vater ist mit mir" }
+  - understand: { ref: "Gal 5:18", from: 5, to: 8, de: "ihr seid nicht unter dem Gesetz" }
+reading: { ref: "Gal 3:26", from: 1, to: 11, de: "Denn ihr alle seid Söhne Gottes durch den Glauben in Christus Jesus." }
+question:
+  interpret: "Wozu gehört ἐν Χριστῷ Ἰησοῦ: zu „Glauben“ oder zu „ihr seid Söhne Gottes“?"
+  hints:
+    - "Grammatisch geht beides: „durch den Glauben an Christus Jesus“ oder „in Christus Jesus seid ihr durch den Glauben Söhne Gottes“."
+    - "Paulus benutzt „in Christus“ sehr oft für die Zugehörigkeit zu Christus. Lies Vers 28: „denn ihr alle seid einer in Christus Jesus.“"
+    - "Vergleiche zwei oder drei Übersetzungen. An den Satzzeichen siehst du, wie sie sich entschieden haben. Die ältesten griechischen Handschriften haben kaum Satzzeichen."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1685 ff.", date: "2026-12-29" }

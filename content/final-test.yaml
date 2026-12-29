@@ -1,0 +1,13 @@
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen)", date: "2026-12-29" }
+passages:
+  - { ref: "Matt 22:30", from: 9, to: 15, de: "sondern sie sind wie Engel im Himmel" }
+  - { ref: "Mark 5:15", from: 1, to: 5, de: "und sie kommen zu Jesus" }
+  - { ref: "Luke 23:34", from: 8, to: 12, de: "denn sie wissen nicht, was sie tun" }
+  - { ref: "John 7:19", from: 7, to: 13, de: "und niemand von euch tut das Gesetz" }
+  - { ref: "John 12:34", from: 29, to: 35, de: "Wer ist dieser Menschensohn?" }
+  - { ref: "Gal 3:12", from: 1, to: 7, de: "Das Gesetz aber ist nicht aus Glauben" }
+  - { ref: "Matt 18:4", from: 9, to: 17, de: "dieser ist der Größte im Reich der Himmel" }
+  - { ref: "Rom 6:14", from: 6, to: 13, de: "denn ihr seid nicht unter dem Gesetz, sondern unter der Gnade" }
+  - { ref: "1John 4:5", from: 6, to: 11, de: "deshalb reden sie aus der Welt heraus" }
+  - { ref: "Rom 8:9", from: 16, to: 22, de: "Wenn aber jemand den Geist Christi nicht hat" }

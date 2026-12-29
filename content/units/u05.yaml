@@ -1,0 +1,13 @@
+id: "u05"
+stage: 1
+title: "Die letzten Buchstaben und die Doppellaute"
+bookLesson: [1, 2]
+letters: ["φ", "χ", "ψ", "ω", "αι", "ει", "οι", "αυ", "ευ", "ου"]
+intro: |
+  Mit φ, χ, ψ und ω ist das Alphabet vollständig: 24 Buchstaben. χ ist kein x, sondern ein ch. ω ist kein w, sondern ein langes o.
+
+  Zwei Vokale zusammen bilden oft einen Laut. Die meisten klingen fast wie im Deutschen. Merken musst du dir vor allem ου: Es klingt wie u.
+
+  Noch eine kleine Regel: Vor γ, κ, ξ und χ klingt γ wie ng. ἄγγελος spricht man „ang-gelos“, das Wort für Engel.
+check:
+  second: { source: "Schulaussprache, Beispielwörter gegen Nestle 1904", date: "2026-12-29" }

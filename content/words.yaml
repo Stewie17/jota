@@ -1,0 +1,103 @@
+check:
+  second: { source: "TBESG (STEPBible), Präpositionen: Smyth, Greek Grammar (grammars.alpheios.net) § 1685 ff.", date: "2026-12-29" }
+words:
+  - { lemma: "ὁ", de: ["der, die, das"], hint: "Artikel: ὁ männlich, ἡ weiblich, τό sächlich" }
+  - { lemma: "θεός", de: ["Gott"] }
+  - { lemma: "λόγος", de: ["Wort", "Rede", "Botschaft"] }
+  - { lemma: "κύριος", de: ["Herr"] }
+  - { lemma: "καί", de: ["und", "auch"], hint: "Doppelt gesetzt (καί … καί): sowohl … als auch" }
+  - { lemma: "εἰμί", de: ["sein"], hint: "ἐστίν: er ist, εἰσίν: sie sind" }
+  - { lemma: "οὗτος", de: ["dieser"], hint: "Weiblich αὕτη, sächlich τοῦτο" }
+  - { lemma: "υἱός", de: ["Sohn"] }
+  - { lemma: "ἄνθρωπος", de: ["Mensch"] }
+  - { lemma: "οὐ", de: ["nicht"], hint: "Vor Vokalen οὐκ, vor einem h-Laut οὐχ" }
+  - { lemma: "βασιλεία", de: ["Königreich", "Königsherrschaft"] }
+  - { lemma: "ἁμαρτία", de: ["Sünde"] }
+  - { lemma: "ἔργον", de: ["Werk", "Tat"] }
+  - { lemma: "πνεῦμα", de: ["Geist", "Wind", "Hauch"] }
+  - { lemma: "δέ", de: ["aber", "und"], hint: "Steht nie an erster Stelle" }
+  - { lemma: "ἐγώ", de: ["ich"], hint: "Mehrzahl ἡμεῖς: wir" }
+  - { lemma: "σύ", de: ["du"], hint: "Mehrzahl ὑμεῖς: ihr" }
+  - { lemma: "εἷς", de: ["ein", "einer"], hint: "Weiblich μία, sächlich ἕν" }
+  - { lemma: "πατήρ", de: ["Vater"] }
+  - { lemma: "ὅτι", de: ["dass", "weil", "denn"], hint: "Kann auch wörtliche Rede einleiten, dann unübersetzt" }
+  - { lemma: "νόμος", de: ["Gesetz"], hint: "Oft das Gesetz des Mose" }
+  - { lemma: "κόσμος", de: ["Welt"] }
+  - { lemma: "ἄγγελος", de: ["Engel", "Bote"] }
+  - { lemma: "ἔχω", de: ["haben"] }
+  - { lemma: "γάρ", de: ["denn"], hint: "Steht nie an erster Stelle" }
+  - { lemma: "δόξα", de: ["Herrlichkeit", "Ehre"] }
+  - { lemma: "γῆ", de: ["Erde", "Land"] }
+  - { lemma: "ὄνομα", de: ["Name"] }
+  - { lemma: "λαμβάνω", de: ["nehmen", "empfangen"] }
+  - { lemma: "ἀλλά", de: ["aber", "sondern"] }
+  - { lemma: "αὐτός", de: ["er", "selbst", "derselbe"], hint: "αὐτοῦ: von ihm, sein. Nach einem Artikel: derselbe" }
+  - { lemma: "οὐρανός", de: ["Himmel"] }
+  - { lemma: "ἀδελφός", de: ["Bruder"] }
+  - { lemma: "μαθητής", de: ["Jünger", "Schüler"] }
+  - { lemma: "ὡς", de: ["wie", "als"] }
+  - { lemma: "πᾶς", de: ["jeder", "ganz", "alle"], hint: "Mehrzahl πάντες: alle, πάντα: alles" }
+  - { lemma: "ἅγιος", de: ["heilig"], hint: "Mehrzahl οἱ ἅγιοι: die Heiligen" }
+  - { lemma: "ὄχλος", de: ["Volksmenge"] }
+  - { lemma: "ἔθνος", de: ["Volk", "Nation"], hint: "Mehrzahl τὰ ἔθνη oft: die Heiden, die nichtjüdischen Völker" }
+  - { lemma: "ἤ", de: ["oder", "als"], hint: "Nach einer Steigerung: als" }
+  - { lemma: "λέγω", de: ["sagen", "nennen"] }
+  - { lemma: "ποιέω", de: ["tun", "machen"] }
+  - { lemma: "ἀκούω", de: ["hören"] }
+  - { lemma: "πιστεύω", de: ["glauben", "vertrauen"] }
+  - { lemma: "οὖν", de: ["nun", "also"], hint: "Steht nie an erster Stelle" }
+  - { lemma: "λαλέω", de: ["reden", "sprechen"] }
+  - { lemma: "γινώσκω", de: ["erkennen", "kennen", "wissen"] }
+  - { lemma: "γράφω", de: ["schreiben"] }
+  - { lemma: "εὑρίσκω", de: ["finden"] }
+  - { lemma: "οἶδα", de: ["wissen", "kennen"], hint: "Form der Vergangenheit, Bedeutung Gegenwart" }
+  - { lemma: "δίδωμι", de: ["geben"] }
+  - { lemma: "ἀνήρ", de: ["Mann", "Ehemann"] }
+  - { lemma: "γυνή", de: ["Frau", "Ehefrau"] }
+  - { lemma: "χείρ", de: ["Hand"] }
+  - { lemma: "τότε", de: ["dann", "damals"] }
+  - { lemma: "ἐν", de: ["in", "an", "durch"], hint: "Immer mit Dativ" }
+  - { lemma: "καρδία", de: ["Herz"] }
+  - { lemma: "ἡμέρα", de: ["Tag"] }
+  - { lemma: "χάρις", de: ["Gnade", "Dank"] }
+  - { lemma: "καθώς", de: ["so wie", "gleichwie"] }
+  - { lemma: "ἐκ", de: ["aus", "von"], hint: "Immer mit Genitiv. Vor Vokalen ἐξ" }
+  - { lemma: "ἀπό", de: ["von", "von … weg"], hint: "Immer mit Genitiv. Vor Vokalen ἀπ’ oder ἀφ’" }
+  - { lemma: "πίστις", de: ["Glaube", "Vertrauen", "Treue"] }
+  - { lemma: "πόλις", de: ["Stadt"] }
+  - { lemma: "ἐκεῖνος", de: ["jener"] }
+  - { lemma: "εἰς", de: ["in … hinein", "nach", "zu"], hint: "Immer mit Akkusativ" }
+  - { lemma: "πρός", de: ["zu", "hin zu", "bei"], hint: "Fast immer mit Akkusativ" }
+  - { lemma: "ἔρχομαι", de: ["kommen", "gehen"] }
+  - { lemma: "εἰσέρχομαι", de: ["hineingehen", "hineinkommen"] }
+  - { lemma: "ἐξέρχομαι", de: ["hinausgehen", "herauskommen"] }
+  - { lemma: "διά", de: ["durch", "wegen"], hint: "Mit Genitiv: durch. Mit Akkusativ: wegen" }
+  - { lemma: "μετά", de: ["mit", "nach"], hint: "Mit Genitiv: mit. Mit Akkusativ: nach" }
+  - { lemma: "κατά", de: ["gemäß", "gegen"], hint: "Mit Akkusativ: gemäß, nach. Mit Genitiv: gegen" }
+  - { lemma: "περί", de: ["über", "betreffend", "um … herum"], hint: "Mit Genitiv: über, betreffend. Mit Akkusativ: um … herum" }
+  - { lemma: "ὑπό", de: ["von", "unter"], hint: "Mit Genitiv: von. Mit Akkusativ: unter" }
+  - { lemma: "ἐπί", de: ["auf", "an", "bei", "über"], hint: "Mit Genitiv und Dativ: auf, an, bei, mit Dativ auch gegen. Mit Akkusativ: auf … hin, über, gegen" }
+  - { lemma: "παρά", de: ["von … her", "bei", "neben"], hint: "Mit Genitiv: von … her. Mit Dativ: bei. Mit Akkusativ: neben, entlang" }
+  - { lemma: "μέγας", de: ["groß"], hint: "Steigerung μείζων: größer" }
+  - { lemma: "πολύς", de: ["viel"], hint: "Mehrzahl πολλοί: viele" }
+  - { lemma: "πρῶτος", de: ["erster"] }
+  - { lemma: "τίς", de: ["wer?", "was?", "welcher?"], hint: "Trägt immer einen Akzent auf dem Jota" }
+  - { lemma: "τὶς", de: ["jemand", "etwas", "ein gewisser"], hint: "Meist ohne eigenen Akzent" }
+  - { lemma: "εἰ", de: ["wenn", "ob"] }
+  - { lemma: "ἀποκρίνομαι", de: ["antworten"] }
+  - { lemma: "οὐδείς", de: ["niemand", "keiner"], hint: "Sächlich οὐδέν: nichts" }
+  - { lemma: "ὅς", de: ["der", "welcher", "wer"], hint: "Leitet einen Nebensatz ein" }
+  - { lemma: "ἑαυτοῦ", de: ["seiner selbst", "sich"], hint: "Hat keinen Nominativ" }
+  - { lemma: "θέλω", de: ["wollen"] }
+  - { lemma: "δύναμαι", de: ["können"] }
+  - { lemma: "ἐσθίω", de: ["essen"] }
+  - { lemma: "μή", de: ["nicht"], hint: "Vor allem außerhalb einfacher Aussagen, εἰ μή: außer" }
+  - { lemma: "ἵνα", de: ["damit", "dass"] }
+  - { lemma: "ἐάν", de: ["wenn", "falls"] }
+  - { lemma: "ἄν", de: ["unübersetzt: macht eine Aussage allgemein oder nur gedacht"] }
+  - { lemma: "ὁράω", de: ["sehen"] }
+  - { lemma: "γίνομαι", de: ["werden", "geschehen", "entstehen"] }
+  - { lemma: "οὕτω", de: ["so"], hint: "Vor Vokalen meist οὕτως" }
+  - { lemma: "τέ", de: ["und"], hint: "Steht hinter seinem Wort" }
+  - { lemma: "μέν", de: ["zwar"], hint: "Oft mit δέ: zwar … aber, die einen … die anderen" }
+  - { lemma: "ἄλλος", de: ["anderer"] }

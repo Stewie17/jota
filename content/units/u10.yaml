@@ -1,0 +1,40 @@
+id: "u10"
+stage: 2
+title: "Ich und du"
+bookLesson: [9, 15]
+topic: "sein-alle-personen"
+words: ["ἐγώ", "σύ", "εἷς", "πατήρ", "ὅτι"]
+intro: |
+  Jetzt kommen alle Formen von „sein“: εἰμί (ich bin), εἶ (du bist), ἐστίν (er ist), ἐσμέν (wir sind), ἐστέ (ihr seid), εἰσίν (sie sind).
+
+  Im Verb steckt schon, wer gemeint ist: εἰμί allein heißt „ich bin“. Steht zusätzlich ἐγώ (ich) oder σύ (du) dabei, liegt darauf oft ein Ton.
+
+  Die Mehrzahl heißt ἡμεῖς (wir) und ὑμεῖς (ihr). „Eins“ hat drei Formen: εἷς (männlich), μία (weiblich), ἕν (sächlich).
+example: { ref: "Acts 9:5", from: 8, to: 10, de: "Ich bin Jesus" }
+exercises:
+  - form: { ref: "Gal 4:6", from: 1, to: 4, de: "Weil ihr aber Söhne seid" }
+    token: 3
+    options: ["1. Person Mehrzahl", "2. Person Mehrzahl", "3. Person Mehrzahl"]
+    answer: "2. Person Mehrzahl"
+    why: "ἐστέ heißt „ihr seid“."
+  - form: { ref: "John 1:20", from: 8, to: 13, de: "Ich bin nicht der Christus" }
+    token: 11
+    options: ["1. Person Einzahl", "2. Person Einzahl", "3. Person Einzahl"]
+    answer: "1. Person Einzahl"
+    why: "εἰμί heißt „ich bin“."
+  - form: { ref: "Gal 3:20", from: 7, to: 11, de: "Gott aber ist einer" }
+    token: 10
+    options: ["sächlich", "männlich", "weiblich"]
+    answer: "männlich"
+    why: "εἷς ist männlich, passend zu ὁ Θεός. Sächlich wäre ἕν."
+  - understand: { ref: "John 1:20", from: 8, to: 13, de: "Ich bin nicht der Christus" }
+  - understand: { ref: "Gal 3:20", from: 7, to: 11, de: "Gott aber ist einer" }
+reading: { ref: "John 10:30", from: 1, to: 6, de: "Ich und der Vater sind eins." }
+question:
+  interpret: "ἕν ist sächlich: „eins“. Männlich wäre εἷς: „einer“. Was sagt der Satz damit, und was lässt er offen?"
+  hints:
+    - "Das Verb ἐσμέν steht in der Mehrzahl: „wir sind“. Ich und der Vater bleiben also zwei, von denen etwas Gemeinsames gesagt wird."
+    - "Die Form allein sagt nicht, worin das Einssein besteht. Vorgeschlagen werden vor allem: eins im Handeln und Bewahren (Vers 28 und 29) oder eins im Wesen."
+    - "Lies weiter bis Vers 33: Wie verstehen die Zuhörer den Satz? Und vergleiche Johannes 17,22, wo dasselbe Wort ἕν von den Jüngern gebraucht wird."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Formangaben gegen Nestle 1904", date: "2026-12-29" }

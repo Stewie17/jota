@@ -1,0 +1,15 @@
+id: "u06"
+stage: 1
+title: "Hauch, Akzente und große Buchstaben"
+bookLesson: [2]
+letters: ["ἁ", "ἀ", "Γ", "Δ", "Λ", "Ρ", "Σ", "Ω"]
+intro: |
+  Jedes Wort, das mit einem Vokal beginnt, trägt ein Hauchzeichen. Öffnet es sich nach rechts wie in ἁ, sprichst du ein h davor. In ἀ öffnet es sich nach links und bleibt stumm.
+
+  Bei zwei Vokalen wie in οὐ steht das Zeichen auf dem zweiten. Auch ein ρ am Wortanfang trägt es: Ῥώμη.
+
+  Die Akzente ´, ` und ῀ zeigen, welche Silbe du betonst. Mehr brauchst du davon zunächst nicht. Ein kleines Jota kann unter einem Vokal stehen, etwa ᾳ. Man spricht es nicht, es wird aber später beim Erkennen der Formen wichtig.
+
+  Punkt und Komma sind wie bei uns. Der Punkt in halber Höhe (·) entspricht unserem Strichpunkt oder Doppelpunkt. Das Zeichen, das aussieht wie unser Strichpunkt (;), ist das griechische Fragezeichen.
+check:
+  second: { source: "Schulaussprache, Beispielwörter gegen Nestle 1904", date: "2026-12-29" }

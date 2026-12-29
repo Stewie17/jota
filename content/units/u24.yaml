@@ -1,0 +1,43 @@
+id: "u24"
+stage: 2
+title: "Der, welcher"
+bookLesson: [38]
+topic: "relativpronomen"
+words: ["ὅς", "ἑαυτοῦ", "θέλω", "δύναμαι", "ἐσθίω"]
+intro: |
+  ὅς (der, welcher), ἥ (die), ὅ (das) leiten Nebensätze ein. Fast alle Formen sehen aus wie die Endungen des Artikels mit einem h-Laut davor: οὗ, ᾧ, ὅν, οἵ, οὕς.
+
+  Geschlecht und Zahl richten sich nach dem Wort, auf das sich der Nebensatz bezieht. Der Fall richtet sich meist danach, welche Aufgabe das Wort im Nebensatz hat.
+
+  ὅς ohne Bezugswort heißt „wer“: ὃς οὐκ ἔστιν, „wer nicht ist“. ἑαυτοῦ heißt „seiner selbst, sich“ und hat keinen Nominativ.
+example: { ref: "John 6:64", from: 1, to: 8, de: "Aber es sind einige unter euch, die nicht glauben." }
+exercises:
+  - refersTo: { ref: "John 6:64", from: 1, to: 8, de: "Aber es sind einige unter euch, die nicht glauben." }
+    token: 6
+    answerToken: 5
+    why: "οἵ steht in der Mehrzahl und bezieht sich auf τινες: einige, die …"
+  - form: { ref: "Mark 9:40", from: 1, to: 6, de: "Denn wer nicht gegen uns ist" }
+    token: 6
+    options: ["Genitiv", "Akkusativ"]
+    answer: "Genitiv"
+    why: "κατά mit Genitiv heißt „gegen“: gegen uns."
+  - form: { ref: "John 5:19", from: 12, to: 19, de: "der Sohn kann nichts von sich selbst aus tun", help: { 16: "tun" } }
+    token: 18
+    options: ["Dativ", "Genitiv", "Akkusativ"]
+    answer: "Genitiv"
+    why: "Nach ἀπό (hier ἀφ’) steht der Genitiv: von sich selbst aus."
+  - form: { ref: "Rom 14:6", from: 7, to: 11, de: "und wer isst, der isst für den Herrn", help: { 9: "der Essende" } }
+    token: 10
+    options: ["Akkusativ", "Dativ", "Genitiv"]
+    answer: "Dativ"
+    why: "Das kleine Jota zeigt den Dativ: für den Herrn."
+  - understand: { ref: "Luke 13:31", from: 14, to: 18, de: "denn Herodes will dich töten", help: { 18: "töten" } }
+  - understand: { ref: "1John 4:6", from: 12, to: 20, de: "wer nicht aus Gott ist, hört nicht auf uns" }
+reading: { ref: "1Cor 15:10", from: 1, to: 6, de: "Durch Gottes Gnade aber bin ich, was ich bin" }
+question:
+  observe: "χάριτι ist Dativ ohne Präposition. Was drückt er hier aus?"
+  options: ["wodurch etwas geschieht: durch Gnade", "wem etwas gegeben wird: der Gnade"]
+  answer: "wodurch etwas geschieht: durch Gnade"
+  why: "Der Dativ kann auch das Mittel oder den Grund nennen. χάριτι steht betont ganz vorn: Gnade ist der Grund, warum Paulus ist, was er ist."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1507", date: "2026-12-29" }

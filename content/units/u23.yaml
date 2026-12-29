@@ -1,0 +1,43 @@
+id: "u23"
+stage: 2
+title: "Wer? Was? Jemand"
+bookLesson: [26]
+topic: "fragewörter"
+words: ["τίς", "τὶς", "εἰ", "ἀποκρίνομαι", "οὐδείς"]
+intro: |
+  τίς mit Akzent fragt: „wer?“, sächlich τί „was?“ oder „warum?“. Dasselbe Wort ohne eigenen Akzent heißt „jemand, etwas“: εἴ τις, „wenn jemand“.
+
+  Das griechische Fragezeichen sieht aus wie unser Strichpunkt.
+
+  εἰ heißt „wenn, falls“. Verwechsle es nicht mit εἶ, „du bist“. οὐδείς heißt „niemand“, οὐδέν „nichts“. Folgt οὐδείς oder οὐδέν auf ein οὐ, verstärkt es die Verneinung, statt sie aufzuheben.
+example: { ref: "1Cor 3:5", from: 1, to: 4, de: "Was ist nun Apollos?" }
+exercises:
+  - form: { ref: "Matt 12:48", from: 13, to: 18, de: "und wer sind meine Brüder?" }
+    token: 14
+    options: ["Einzahl", "Mehrzahl"]
+    answer: "Mehrzahl"
+    why: "τίνες εἰσίν: Wer sind? Verb und Fragewort stehen in der Mehrzahl."
+  - form: { ref: "Matt 4:6", from: 1, to: 8, de: "und sagt zu ihm: Wenn du Gottes Sohn bist" }
+    token: 6
+    options: ["2. Person Einzahl", "3. Person Einzahl"]
+    answer: "2. Person Einzahl"
+    why: "εἶ mit Bogen heißt „du bist“. Das Εἰ davor heißt „wenn“."
+  - refersTo: { ref: "1Pet 4:11", from: 1, to: 3, de: "wenn jemand redet" }
+    token: 3
+    answerToken: 2
+    why: "Wer redet? τις: jemand."
+  - form: { ref: "1Cor 8:3", from: 1, to: 6, de: "wenn aber jemand Gott liebt", help: { 4: "liebt" } }
+    token: 6
+    options: ["Nominativ", "Akkusativ", "Dativ"]
+    answer: "Akkusativ"
+    why: "τὸν Θεόν: Wen liebt jemand? Gott."
+  - understand: { ref: "Mark 8:29", from: 11, to: 19, de: "Petrus antwortet und sagt zu ihm: Du bist der Christus.", help: { 11: "antwortend" } }
+  - understand: { ref: "Matt 12:48", from: 13, to: 18, de: "und wer sind meine Brüder?" }
+reading: { ref: "John 14:6", from: 14, to: 22, de: "Niemand kommt zum Vater außer durch mich.", help: { 20: "nicht; εἰ μή: außer" } }
+question:
+  observe: "εἰ μή heißt wörtlich „wenn nicht“, also „außer“. διά steht hier mit Genitiv. Was heißt δι’ ἐμοῦ?"
+  options: ["durch mich", "wegen mir"]
+  answer: "durch mich"
+  why: "ἐμοῦ ist Genitiv, also „durch“. Mit Akkusativ (δι’ ἐμέ) hieße es „meinetwegen“."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 2761", date: "2026-12-29" }

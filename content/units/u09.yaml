@@ -1,0 +1,41 @@
+id: "u09"
+stage: 2
+title: "Die und das"
+bookLesson: [8, 10]
+topic: "nominativ-weiblich-sächlich"
+words: ["βασιλεία", "ἁμαρτία", "ἔργον", "πνεῦμα", "δέ"]
+intro: |
+  Der weibliche Artikel im Nominativ heißt ἡ (die), in der Mehrzahl αἱ. Der sächliche heißt τό (das), in der Mehrzahl τά.
+
+  Das Geschlecht eines Wortes ist oft anders als im Deutschen: τὸ πνεῦμα ist sächlich, „der Geist“ ist männlich. Lerne ein Wort deshalb am besten mit seinem Artikel.
+
+  δέ steht nie an erster Stelle im Satz. Übersetzt wird es trotzdem oft zuerst: „aber“ oder „und“.
+example: { ref: "2Cor 3:17", from: 1, to: 6, de: "Der Herr aber ist der Geist" }
+exercises:
+  - form: { ref: "John 3:19", from: 1, to: 5, de: "Dies aber ist das Gericht", help: { 5: "Gericht, Urteil" } }
+    token: 5
+    options: ["männlich", "weiblich", "sächlich"]
+    answer: "weiblich"
+    why: "Der Artikel ἡ ist weiblich."
+  - form: { ref: "2Cor 3:6", from: 16, to: 19, de: "der Geist aber macht lebendig", help: { 19: "macht lebendig" } }
+    token: 18
+    options: ["sächlich", "männlich", "weiblich"]
+    answer: "sächlich"
+    why: "Der Artikel τό ist sächlich."
+  - refersTo: { ref: "John 3:19", from: 1, to: 5, de: "Dies aber ist das Gericht", help: { 5: "Gericht, Urteil" } }
+    token: 4
+    answerToken: 5
+    why: "Artikel und Nomen passen zusammen: ἡ κρίσις."
+  - refersTo: { ref: "John 6:63", from: 1, to: 5, de: "Der Geist ist es, der lebendig macht", help: { 5: "das Lebendigmachende" } }
+    token: 1
+    answerToken: 2
+    why: "Das erste τό gehört zu πνεῦμα."
+  - understand: { ref: "2Cor 3:6", from: 16, to: 19, de: "der Geist aber macht lebendig", help: { 19: "macht lebendig" } }
+reading: { ref: "1John 3:4", from: 10, to: 15, de: "und die Sünde ist die Gesetzlosigkeit", help: { 15: "Gesetzlosigkeit" } }
+question:
+  observe: "Beide Nomen haben hier einen Artikel: ἡ ἁμαρτία und ἡ ἀνομία. Was macht der Satz damit?"
+  options: ["Er setzt beides gleich", "Er zählt zwei verschiedene Dinge auf"]
+  answer: "Er setzt beides gleich"
+  why: "ἐστίν verbindet zwei Nominative. Haben beide den Artikel, werden sie meist als dasselbe hingestellt: Sünde ist Gesetzlosigkeit."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1150, 1152", date: "2026-12-29" }

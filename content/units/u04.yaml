@@ -1,0 +1,13 @@
+id: "u04"
+stage: 1
+title: "Rho bis Ypsilon"
+bookLesson: [1]
+letters: ["ρ", "σ", "τ", "υ"]
+intro: |
+  Der dritte falsche Freund: ρ sieht aus wie ein p, ist aber ein r.
+
+  σ hat zwei Formen. Am Wortende schreibt man ς, sonst σ. Beides siehst du in κόσμος.
+
+  υ sieht aus wie ein u oder v, klingt aber wie ü.
+check:
+  second: { source: "Schulaussprache, Beispielwörter gegen Nestle 1904", date: "2026-12-29" }

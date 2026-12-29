@@ -1,0 +1,43 @@
+id: "u14"
+stage: 2
+title: "Genitiv in der Mehrzahl"
+bookLesson: [3, 14]
+topic: "genitiv-mehrzahl"
+words: ["πᾶς", "ἅγιος", "ὄχλος", "ἔθνος", "ἤ"]
+intro: |
+  Im Genitiv der Mehrzahl ist es für alle Geschlechter gleich: Artikel τῶν, Endung -ων. τῶν οὐρανῶν, „der Himmel“ (Mehrzahl), τῶν μαθητῶν, „der Jünger“.
+
+  πᾶς heißt „jeder, ganz“, in der Mehrzahl πάντες „alle“ und πάντα „alles“.
+
+  Eine Besonderheit: Ist das Subjekt sächlich und steht in der Mehrzahl, folgt das Verb oft in der Einzahl: πάντα ὑμῶν ἐστιν, wörtlich „alles ist euer“.
+example: { ref: "Matt 5:3", from: 6, to: 12, de: "denn ihnen gehört das Reich der Himmel" }
+exercises:
+  - form: { ref: "John 12:4", from: 3, to: 9, de: "Judas, der Iskariot, einer seiner Jünger" }
+    token: 8
+    options: ["Einzahl", "Mehrzahl"]
+    answer: "Mehrzahl"
+    why: "τῶν und -ων stehen immer für den Genitiv der Mehrzahl."
+  - form: { ref: "Acts 10:36", from: 13, to: 16, de: "dieser ist Herr über alle" }
+    token: 15
+    options: ["Nominativ", "Genitiv", "Akkusativ"]
+    answer: "Genitiv"
+    why: "Die Endung -ων zeigt den Genitiv: Herr über wen? Über alle."
+  - form: { ref: "Phil 4:22", from: 1, to: 5, de: "Es grüßen euch alle Heiligen", help: { 1: "es grüßen" } }
+    token: 5
+    options: ["Genitiv", "Nominativ"]
+    answer: "Nominativ"
+    why: "οἱ ἅγιοι: Wer grüßt? Die Heiligen."
+  - refersTo: { ref: "John 12:4", from: 3, to: 9, de: "Judas, der Iskariot, einer seiner Jünger" }
+    token: 7
+    answerToken: 8
+    why: "τῶν μαθητῶν gehört zusammen: einer der Jünger."
+  - understand: { ref: "Matt 23:8", from: 12, to: 16, de: "ihr alle aber seid Brüder" }
+  - understand: { ref: "1Cor 3:21", from: 6, to: 9, de: "denn alles gehört euch" }
+reading: { ref: "Luke 12:30", from: 1, to: 8, de: "denn nach all dem streben die Völker der Welt", help: { 8: "sie streben nach" } }
+question:
+  observe: "Wozu gehört der Genitiv τοῦ κόσμου?"
+  options: ["zu τὰ ἔθνη: die Völker der Welt", "zu ταῦτα πάντα: all dies der Welt"]
+  answer: "zu τὰ ἔθνη: die Völker der Welt"
+  why: "Ein Genitiv steht meist direkt bei dem Wort, das er näher bestimmt. ταῦτα πάντα ist hier das, wonach sie streben."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 958", date: "2026-12-29" }

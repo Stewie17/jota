@@ -1,0 +1,43 @@
+id: "u17"
+stage: 2
+title: "Wem? Der Dativ"
+bookLesson: [4]
+topic: "dativ"
+words: ["δίδωμι", "ἀνήρ", "γυνή", "χείρ", "τότε"]
+intro: |
+  Der Dativ antwortet oft auf „Wem?“. Der Artikel heißt τῷ (männlich, sächlich) und τῇ (weiblich), in der Mehrzahl τοῖς und ταῖς.
+
+  Dein bestes Erkennungszeichen in der Einzahl ist das kleine Jota unter dem Vokal: τῷ ἀνθρώπῳ, τῇ γῇ. In der Mehrzahl ist es das -ις am Ende: τοῖς μαθηταῖς.
+
+  „Ihm“ heißt αὐτῷ, „ihr“ αὐτῇ, „ihnen“ αὐτοῖς. „Mir“ und „dir“ heißen μοι und σοι.
+example: { ref: "John 4:19", from: 1, to: 5, de: "Die Frau sagt zu ihm: Herr" }
+exercises:
+  - form: { ref: "Matt 12:13", from: 1, to: 8, de: "Dann sagt er zu dem Menschen: Strecke deine Hand aus!", help: { 5: "strecke aus!" } }
+    token: 4
+    options: ["Nominativ", "Genitiv", "Dativ", "Akkusativ"]
+    answer: "Dativ"
+    why: "Das kleine Jota unter dem Omega zeigt den Dativ: Wem sagt er es?"
+  - form: { ref: "Matt 14:19", from: 29, to: 33, de: "die Jünger aber den Volksmengen" }
+    token: 33
+    options: ["Akkusativ", "Genitiv", "Dativ"]
+    answer: "Dativ"
+    why: "τοῖς und -οις stehen für den Dativ der Mehrzahl."
+  - refersTo: { ref: "John 20:15", from: 1, to: 4, de: "Jesus sagt zu ihr: Frau" }
+    token: 1
+    answerToken: 3
+    why: "Jesus steht im Nominativ und spricht. αὐτῇ ist Dativ: zu ihr."
+  - form: { ref: "Matt 12:13", from: 1, to: 8, de: "Dann sagt er zu dem Menschen: Strecke deine Hand aus!", help: { 5: "strecke aus!" } }
+    token: 8
+    options: ["Dativ", "Akkusativ"]
+    answer: "Akkusativ"
+    why: "τὴν χεῖρα: Was soll er ausstrecken? Der Dativ wäre τῇ χειρί."
+  - understand: { ref: "John 4:19", from: 1, to: 5, de: "Die Frau sagt zu ihm: Herr" }
+  - understand: { ref: "Acts 3:6", from: 13, to: 15, de: "das gebe ich dir", help: { 15: "ich gebe" } }
+reading: { ref: "Eph 6:7", from: 4, to: 9, de: "wie für den Herrn und nicht für Menschen" }
+question:
+  observe: "Zwei Dative stehen sich gegenüber: τῷ Κυρίῳ und ἀνθρώποις. Was drückt der Vers aus?"
+  options: ["für wen der Dienst geschieht", "wer den Dienst befiehlt"]
+  answer: "für wen der Dienst geschieht"
+  why: "Der Dativ nennt hier den, dem der Dienst gilt. Der Vers beginnt mit „dient mit gutem Willen“."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Formangaben gegen Nestle 1904", date: "2026-12-29" }

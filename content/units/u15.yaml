@@ -1,0 +1,42 @@
+id: "u15"
+stage: 2
+title: "Er sagt, sie glaubt"
+bookLesson: [5, 6]
+topic: "gegenwart-einzahl"
+words: ["λέγω", "ποιέω", "ἀκούω", "πιστεύω", "οὖν"]
+intro: |
+  In der Gegenwart endet das Verb bei „er, sie, es“ auf -ει: λέγει (er sagt), ἀκούει (er hört), πιστεύει (er glaubt). Im Wörterbuch steht die Ich-Form: λέγω, ich sage.
+
+  Bei Verben wie ποιέω verschmelzen die Vokale. Du erkennst es am Akzentbogen: ποιεῖ.
+
+  Wer handelt, steckt im Verb. λέγει allein kann „er sagt“, „sie sagt“ oder „es sagt“ heißen. In Erzählungen steht oft diese Gegenwart, auch wenn Vergangenes erzählt wird.
+example: { ref: "Mark 12:37", from: 1, to: 5, de: "David selbst nennt ihn Herr" }
+exercises:
+  - refersTo: { ref: "1Cor 9:8", from: 6, to: 12, de: "oder sagt das nicht auch das Gesetz?" }
+    token: 12
+    answerToken: 9
+    why: "Wer oder was sagt es? ὁ νόμος steht im Nominativ und ist das Subjekt."
+  - form: { ref: "Luke 10:16", from: 1, to: 5, de: "Wer euch hört, hört mich", help: { 2: "der Hörende" } }
+    token: 5
+    options: ["3. Person Einzahl", "3. Person Mehrzahl"]
+    answer: "3. Person Einzahl"
+    why: "Die Endung -ει heißt „er, sie, es“."
+  - form: { ref: "Rev 13:16", from: 1, to: 3, de: "und es bewirkt, dass alle" }
+    token: 3
+    options: ["Nominativ", "Akkusativ", "Genitiv"]
+    answer: "Akkusativ"
+    why: "-ας zeigt hier den Akkusativ der Mehrzahl. Der Nominativ wäre πάντες."
+  - refersTo: { ref: "Mark 12:37", from: 1, to: 5, de: "David selbst nennt ihn Herr" }
+    token: 3
+    answerToken: 2
+    why: "David ist der, der spricht. αὐτόν steht im Akkusativ: ihn."
+  - understand: { ref: "John 1:21", from: 9, to: 12, de: "und er sagt: Ich bin es nicht" }
+  - understand: { ref: "1Cor 9:8", from: 6, to: 12, de: "oder sagt das nicht auch das Gesetz?" }
+reading: { ref: "Matt 7:24", from: 1, to: 11, de: "Jeder nun, der diese meine Worte hört und sie tut", help: { 3: "der, wer auch immer" } }
+question:
+  observe: "Welche zwei Verben beschreiben „jeden“ in diesem Vers?"
+  options: ["ἀκούει und ποιεῖ", "λόγους und αὐτούς"]
+  answer: "ἀκούει und ποιεῖ"
+  why: "Hören und Tun stehen gleich gebaut nebeneinander, verbunden mit καί. Im weiteren Gleichnis liegt genau darin der Unterschied zwischen den beiden Hausbauern (Vers 26)."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Formangaben gegen Nestle 1904", date: "2026-12-29" }

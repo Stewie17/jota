@@ -1,0 +1,44 @@
+id: "u18"
+stage: 2
+title: "In: ἐν mit Dativ"
+bookLesson: [4]
+topic: "en-mit-dativ"
+words: ["ἐν", "καρδία", "ἡμέρα", "χάρις", "καθώς"]
+intro: |
+  Präpositionen wie „in“ oder „aus“ verlangen im Griechischen einen bestimmten Fall. Nach ἐν steht immer der Dativ: ἐν τῇ καρδίᾳ, „in dem Herzen“.
+
+  ἐν ist sehr beweglich. Es kann den Ort meinen (in), die Zeit (an, während) oder das Mittel (durch, mit). Der Zusammenhang entscheidet.
+
+  Achte auf die Hauchzeichen: ἐν heißt „in“, ἕν heißt „eins“.
+example: { ref: "Eph 4:21", from: 9, to: 14, de: "so wie es Wahrheit ist in Jesus", help: { 11: "Wahrheit" } }
+exercises:
+  - form: { ref: "Rom 10:8", from: 9, to: 17, de: "in deinem Mund und in deinem Herzen", help: { 11: "Mund" } }
+    token: 16
+    options: ["Nominativ", "Genitiv", "Dativ", "Akkusativ"]
+    answer: "Dativ"
+    why: "Nach ἐν steht der Dativ. Das kleine Jota unter dem Alpha bestätigt es."
+  - refersTo: { ref: "1John 4:15", from: 11, to: 20, de: "Gott bleibt in ihm und er in Gott", help: { 15: "bleibt" } }
+    token: 13
+    answerToken: 14
+    why: "ἐν αὐτῷ gehört zusammen: in ihm."
+  - form: { ref: "Luke 16:15", from: 12, to: 18, de: "Gott aber kennt eure Herzen" }
+    token: 17
+    options: ["Genitiv", "Akkusativ", "Dativ"]
+    answer: "Akkusativ"
+    why: "τὰς καρδίας ist Akkusativ der Mehrzahl: Was kennt Gott? Eure Herzen."
+  - form: { ref: "Eph 4:21", from: 9, to: 14, de: "so wie es Wahrheit ist in Jesus", help: { 11: "Wahrheit" } }
+    token: 14
+    options: ["Nominativ", "Dativ", "Akkusativ"]
+    answer: "Dativ"
+    why: "Bei Ἰησοῦς sehen Genitiv und Dativ gleich aus. τῷ und ἐν zeigen hier den Dativ."
+  - understand: { ref: "1John 2:5", from: 16, to: 22, de: "Daran erkennen wir, dass wir in ihm sind", help: { 18: "wir erkennen" } }
+  - understand: { ref: "Rom 10:8", from: 9, to: 17, de: "in deinem Mund und in deinem Herzen", help: { 11: "Mund" } }
+reading: { ref: "John 17:23", from: 1, to: 7, de: "ich in ihnen und du in mir" }
+question:
+  interpret: "Zweimal steht hier ἐν: Eine Person ist „in“ einer anderen. Was könnte ἐν an dieser Stelle meinen?"
+  hints:
+    - "Ein Ort im wörtlichen Sinn passt nicht. ἐν beschreibt hier eine enge Verbindung zwischen Personen."
+    - "Der Satz geht weiter mit „damit sie vollendet seien in eins“. Das Ziel ist also Einheit. Vergleiche Johannes 15,4, wo Jesus das Bild vom Weinstock benutzt."
+    - "Betont wird mal die Lebensgemeinschaft, mal das gemeinsame Wollen und Handeln. Der Text nennt beides nicht ausdrücklich, halte also fest, was da steht und was du daraus schließt."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Formangaben gegen Nestle 1904", date: "2026-12-29" }

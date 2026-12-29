@@ -1,0 +1,42 @@
+id: "u16"
+stage: 2
+title: "Sie sagen, sie tun"
+bookLesson: [5, 6]
+topic: "gegenwart-mehrzahl"
+words: ["λαλέω", "γινώσκω", "γράφω", "εὑρίσκω", "οἶδα"]
+intro: |
+  Bei „sie“ in der Mehrzahl endet das Verb auf -ουσιν oder -ουσι: λέγουσιν (sie sagen), ἔχουσιν (sie haben), ποιοῦσιν (sie tun).
+
+  οἶδα (ich weiß) sieht aus wie eine Vergangenheitsform, bedeutet aber Gegenwart: οἶδεν (er weiß), οἴδασιν (sie wissen).
+
+  Griechisch hat zwei häufige Wörter für „wissen, kennen“: οἶδα und γινώσκω. γινώσκω kann stärker das Erkennen und Kennenlernen betonen. Oft lassen sich beide aber kaum unterscheiden, entscheidend ist der Zusammenhang.
+example: { ref: "Matt 23:3", from: 17, to: 21, de: "denn sie sagen es und tun es nicht" }
+exercises:
+  - form: { ref: "Matt 21:26", from: 9, to: 15, de: "denn alle halten Johannes für einen Propheten", help: { 12: "Prophet" } }
+    token: 13
+    options: ["3. Person Einzahl", "3. Person Mehrzahl"]
+    answer: "3. Person Mehrzahl"
+    why: "-ουσιν heißt „sie“ in der Mehrzahl: Alle halten."
+  - refersTo: { ref: "John 7:46", from: 8, to: 12, de: "wie dieser Mensch redet" }
+    token: 10
+    answerToken: 12
+    why: "Wer redet? οὗτος ὁ ἄνθρωπος, dieser Mensch."
+  - form: { ref: "Matt 23:3", from: 17, to: 21, de: "denn sie sagen es und tun es nicht" }
+    token: 21
+    options: ["3. Person Mehrzahl", "3. Person Einzahl"]
+    answer: "3. Person Mehrzahl"
+    why: "-οῦσιν ist aus ποιε- und -ουσιν verschmolzen: sie tun."
+  - form: { ref: "Matt 12:43", from: 16, to: 18, de: "und er findet sie nicht" }
+    token: 18
+    options: ["3. Person Mehrzahl", "3. Person Einzahl"]
+    answer: "3. Person Einzahl"
+    why: "-ει heißt „er, sie, es“."
+  - understand: { ref: "John 10:4", from: 14, to: 18, de: "denn sie kennen seine Stimme", help: { 17: "Stimme" } }
+reading: { ref: "1John 3:1", from: 16, to: 20, de: "die Welt erkennt uns nicht" }
+question:
+  observe: "Wer erkennt hier wen nicht?"
+  options: ["Die Welt erkennt uns nicht", "Wir erkennen die Welt nicht"]
+  answer: "Die Welt erkennt uns nicht"
+  why: "ὁ κόσμος steht im Nominativ und ist das Subjekt. ἡμᾶς ist Akkusativ: uns. Der Vers nennt als Grund: „weil sie ihn nicht erkannt hat“."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Formangaben gegen Nestle 1904", date: "2026-12-29" }

@@ -1,0 +1,43 @@
+id: "u19"
+stage: 2
+title: "Aus und von: ἐκ und ἀπό"
+bookLesson: [4]
+topic: "ek-apo-genitiv"
+words: ["ἐκ", "ἀπό", "πίστις", "πόλις", "ἐκεῖνος"]
+intro: |
+  Nach ἐκ (aus) und ἀπό (von) steht immer der Genitiv: ἐκ τοῦ κόσμου, ἀπὸ τῆς γῆς. Vor Vokalen heißt es ἐξ und ἀπ’, vor einem h-Laut ἀφ’.
+
+  ἐκ meint oft „aus etwas heraus“, ἀπό „von etwas weg“. Beide werden im Neuen Testament aber auch ohne deutlichen Unterschied gebraucht.
+
+  ἐκ kann auch die Herkunft oder den Grund angeben: ἐκ πίστεως, „aus Glauben“. Wörter wie πίστις und πόλις haben im Genitiv die Endung -εως.
+example: { ref: "Rom 9:32", from: 3, to: 10, de: "weil sie nicht aus Glauben, sondern wie aus Werken" }
+exercises:
+  - form: { ref: "John 1:44", from: 7, to: 12, de: "aus der Stadt des Andreas und Petrus" }
+    token: 9
+    options: ["Dativ", "Genitiv", "Nominativ"]
+    answer: "Genitiv"
+    why: "Nach ἐκ steht der Genitiv: τῆς πόλεως."
+  - form: { ref: "Matt 21:25", from: 7, to: 11, de: "vom Himmel oder von Menschen?" }
+    token: 11
+    options: ["Einzahl", "Mehrzahl"]
+    answer: "Mehrzahl"
+    why: "-ων ist immer Genitiv der Mehrzahl."
+  - refersTo: { ref: "John 1:45", from: 18, to: 24, de: "Jesus, den Sohn Josefs, den aus Nazaret" }
+    token: 23
+    answerToken: 24
+    why: "ἀπὸ Ναζαρέτ: aus Nazaret. Der Name wird nicht verändert."
+  - form: { ref: "2Thess 1:10", from: 21, to: 24, de: "an jenem Tag" }
+    token: 24
+    options: ["Genitiv", "Akkusativ", "Dativ"]
+    answer: "Dativ"
+    why: "Die Gruppe hängt an ἐν, also Dativ. Das kleine Jota zeigt es."
+  - understand: { ref: "John 6:8", from: 1, to: 7, de: "einer von seinen Jüngern sagt zu ihm" }
+  - understand: { ref: "Matt 21:25", from: 7, to: 11, de: "vom Himmel oder von Menschen?" }
+reading: { ref: "John 17:16", from: 1, to: 12, de: "Aus der Welt sind sie nicht, so wie ich nicht aus der Welt bin." }
+question:
+  observe: "ἐκ τοῦ κόσμου steht am Anfang und am Ende des Verses. Was bewirkt diese Anordnung?"
+  options: ["Sie rahmt und betont, worum es geht: die Herkunft", "Sie zeigt, dass zwei verschiedene Welten gemeint sind"]
+  answer: "Sie rahmt und betont, worum es geht: die Herkunft"
+  why: "Griechisch kann Wichtiges an den Anfang oder ans Ende stellen. Dieselben Wörter umschließen hier den Vergleich „so wie ich“."
+check:
+  second: { source: "Elberfelder 1905 (Übersetzungen), Smyth, Greek Grammar (grammars.alpheios.net) § 1636 ff.", date: "2026-12-29" }

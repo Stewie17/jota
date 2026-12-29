@@ -1,0 +1,13 @@
+id: "u03"
+stage: 1
+title: "Lambda bis Pi"
+bookLesson: [1]
+letters: ["λ", "μ", "ν", "ξ", "ο", "π"]
+intro: |
+  Der zweite falsche Freund: ν sieht aus wie ein v, ist aber ein n.
+
+  μ erkennst du am langen Strich links unten. ο ist immer ein kurzes o, das lange kommt später.
+
+  Mit diesen Buchstaben liest du schon λόγος, das Wort für „Wort“.
+check:
+  second: { source: "Schulaussprache, Beispielwörter gegen Nestle 1904", date: "2026-12-29" }
