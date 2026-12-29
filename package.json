@@ -23,6 +23,8 @@
     "ts-fsrs": "^6.0.1"
   },
   "devDependencies": {
+    "@fontsource/alegreya-sans": "^6.0.1",
+    "@fontsource/fira-sans": "^6.0.1",
     "@playwright/test": "^1.66.1",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
