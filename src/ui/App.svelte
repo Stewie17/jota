@@ -8,12 +8,15 @@
   import Settings from './Settings.svelte'
   import Today from './Today.svelte'
   import UnitView from './UnitView.svelte'
+  import { watchUpdates } from '../lib/update.ts'
 
   let { course, store, initial }: { course: Course; store: Store; initial: LearnEvent[] } = $props()
   // svelte-ignore state_referenced_locally
   let events: LearnEvent[] = $state.raw(initial)
   let route = $state(location.hash.slice(2))
   let error = $state('')
+  let update = $state.raw<(() => void) | null>(null)
+  watchUpdates(apply => { update = apply })
 
   const reload = async () => { events = await store.all() }
   async function add(e: NewEvent) {
@@ -34,6 +37,7 @@
   {:else if route === 'wiederholen'}<UnitView unit={null} {course} {store} {events} {add} />
   {:else if route === 'test'}<FinalTest {course} {events} {add} />
   {:else}
+    {#if update}<p class="update" role="status">Neue Version verfügbar <button onclick={update}>Jetzt laden</button></p>{/if}
     {#if route === 'fortschritt'}<Progress {course} {events} />
     {:else if route === 'nachschlagen'}<Lookup {course} {events} />
     {:else if route === 'einstellungen'}<Settings {store} {events} {add} {reload} />
@@ -50,5 +54,7 @@
   nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; justify-content: center; background: var(--bg); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
   nav a { flex: 0 1 10rem; min-width: 0; text-align: center; padding: 1rem .1rem; font-size: clamp(11px, 3.4vw, .9rem); color: var(--soft); text-decoration: none; }
   nav a[aria-current] { color: var(--ink); font-weight: 600; box-shadow: inset 0 3px var(--fill); }
+  .update { margin: 0; padding: .6rem 1.4rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 1px solid var(--line); }
+  .update button { min-height: 44px; font-weight: 600; text-decoration: underline; }
   .error { margin: 0; padding: .8rem 1.4rem; background: var(--bad-bg); color: var(--bad); }
 </style>

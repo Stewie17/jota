@@ -11,7 +11,7 @@
     "build": "npm run course && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "e2e": "node e2e/fixtures/make.ts && playwright test",
+    "e2e": "node e2e/fixtures/make.ts && node e2e/fixtures/build.ts && playwright test",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "sources": "node scripts/fetch-sources.ts",
     "course": "node scripts/build-course.ts",

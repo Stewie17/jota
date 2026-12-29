@@ -5,8 +5,8 @@ export const fixture = JSON.parse(readFileSync('e2e/fixtures/course.json', 'utf8
 type E = Record<string, unknown>
 let n = 0
 /** Lernstand vor dem Start der App eintragen. */
-export async function seed(page: Page, events: E[]) {
-  await page.goto('/')
+export async function seed(page: Page, events: E[], url = '/') {
+  await page.goto(url)
   await page.getByRole('navigation').waitFor()
   await page.evaluate(async list => {
     const db: IDBDatabase = await new Promise((ok, no) => { const r = indexedDB.open('jota'); r.onsuccess = () => ok(r.result); r.onerror = no })
