@@ -15,7 +15,8 @@
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "sources": "node scripts/fetch-sources.ts",
     "course": "node scripts/build-course.ts",
-    "review:export": "node scripts/review-export.ts"
+    "review:export": "node scripts/review-export.ts",
+    "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
     "@fontsource/gentium-plus": "^6.0.1",

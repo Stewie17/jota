@@ -42,6 +42,8 @@ Bis dahin zeigt die App „Noch nicht von einem Menschen gegengelesen“.
 
 ## Veröffentlichen
 
+Jota liegt unter https://stewie17.github.io/jota/. `npm run deploy` baut den gespeicherten Stand und lädt ihn dorthin (vorher `npm test` und `npm run e2e`).
+
 `dist/` ist eine reine Dateisammlung und läuft auf jedem Webspace mit https. Ohne https lässt sich Jota nicht installieren und nicht offline nutzen.
 
 ## Quellen und Rechte
