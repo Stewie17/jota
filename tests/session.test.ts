@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import type { Exercise, Unit } from '../src/lib/course.ts'
-import type { LearnEvent } from '../src/lib/scheduler.ts'
+import { planDay, type LearnEvent } from '../src/lib/scheduler.ts'
 import { nextStep, practiceQueue } from '../src/lib/session.ts'
 
 const words = ['a', 'b', 'c', 'd', 'e'].map(w => `word:${w}` as const)
@@ -40,4 +40,38 @@ test('Übungsfolge: neue Dinge zuerst dreimal am Stück, dann gemischt; jede gen
   expect(q).toHaveLength(8)
   expect(new Set(q)).toEqual(new Set(unit.exercises))
   expect(practiceQueue(unit)).toEqual(q)
+})
+
+const wrong = (item: string) => ev({ type: 'answer', item, rating: 'again', unit: 'u07' })
+const retry = (exercise: number, ok: boolean) => ev({ type: 'retry', unit: 'u07', exercise, ok })
+/** Alle Übungen in der Reihenfolge des Übens beantwortet, die genannten falsch. */
+const practiced = (...failed: number[]) =>
+  [part('discover'), ...practiceQueue(unit).map((e, i) => (failed.includes(i) ? wrong(e.item) : ans(e.item)))]
+
+test('Fehlerrunde: erst nach der letzten Übung, in der Reihenfolge der Fehler', () => {
+  expect(nextStep(unit, [], practiced(1, 5).slice(0, -1))).toEqual({ part: 'practice', index: 7 })
+  expect(nextStep(unit, [], practiced(1, 5))).toEqual({ part: 'retry', index: 1, left: 2 })
+})
+test('Fehlerrunde: Richtiges fällt weg, wieder Falsches kommt ans Ende, danach Lesen', () => {
+  const events = practiced(1, 5)
+  events.push(retry(1, false))
+  expect(nextStep(unit, [], events)).toEqual({ part: 'retry', index: 5, left: 2 })
+  events.push(retry(5, true))
+  expect(nextStep(unit, [], events)).toEqual({ part: 'retry', index: 1, left: 1 })
+  events.push(retry(1, true))
+  expect(nextStep(unit, [], events)).toEqual({ part: 'read', index: 0 })
+})
+test('Fehlerrunde: "Schwer" zählt nicht als Fehler, eine andere Einheit stört nicht', () => {
+  const events = practiced(2)
+  events.push(ev({ type: 'retry', unit: 'u06', exercise: 2, ok: true }))
+  expect(nextStep(unit, [], events)).toEqual({ part: 'retry', index: 2, left: 1 })
+  const hard = practiced().map(e => (e.type === 'answer' ? { ...e, rating: 'hard' as const } : e))
+  expect(nextStep(unit, [], hard)).toEqual({ part: 'read', index: 0 })
+})
+test('Fehlerrunde verschiebt die Wiederholung am nächsten Tag nicht', () => {
+  const events = practiced(3)
+  const tomorrow = new Date(+now + 86_400_000)
+  const before = planDay(events, [unit], tomorrow)
+  expect(before.reviews).toContain(practiceQueue(unit)[3].item)
+  expect(planDay([...events, retry(3, true)], [unit], tomorrow)).toEqual(before)
 })

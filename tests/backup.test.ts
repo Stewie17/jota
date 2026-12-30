@@ -69,3 +69,10 @@ test('backupDue', () => {
   expect(backupDue([first, saved], later(13))).toBe(false)
   expect(backupDue([first, saved], later(14))).toBe(true)
 })
+test('Sicherung mit Fehlerrunde wird angenommen, eine beschädigte abgelehnt', async () => {
+  const s = await filled()
+  await s.add({ type: 'retry', unit: 'u01', exercise: 0, ok: true })
+  const { json } = await exportBackup(s, now)
+  expect(read(json).file.events).toHaveLength(4)
+  expect(readBackup(json.replace('"ok":true', '"ok":"ja"')).ok).toBe(false)
+})

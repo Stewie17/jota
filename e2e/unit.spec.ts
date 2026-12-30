@@ -117,3 +117,35 @@ test('360 px: kein seitliches Scrollen', async ({ page }) => {
   await click(page, 'Zum Üben')
   for (let i = 0; i < 8; i++) { expect(await fits()).toBe(true); await solve(page) }
 })
+test('Fehlerrunde: falsche Aufgaben kommen am Ende des Übens wieder, bis sie richtig sind', async ({ page }) => {
+  await startU2(page)
+  const card = page.locator('[data-exercise] .card')
+  const first = await card.innerText()
+  await click(page, 'Lösung zeigen'); await click(page, 'Nicht gewusst')
+  await expect(page.getByText('Üben, 2 von 8')).toBeVisible()
+  for (let i = 0; i < 7; i++) await solve(page)
+  await expect(page.getByText('Noch einmal, 1 offen')).toBeVisible()
+  await expect(card).toHaveText(first)
+  await click(page, 'Lösung zeigen'); await click(page, 'Nicht gewusst')
+  await expect(page.getByRole('button', { name: 'Lösung zeigen' })).toBeVisible()
+  await page.reload()
+  await expect(page.getByText('Noch einmal, 1 offen')).toBeVisible()
+  await solve(page)
+  await expect(page.getByRole('button', { name: 'Übersetzung zeigen' })).toBeVisible()
+})
+test('Fehlerrunde: nach falscher Auswahl bleibt die Erklärung bis "Weiter" stehen', async ({ page }) => {
+  await startU2(page)
+  await until(page, 'form')
+  await click(page, 'Genitiv'); await click(page, 'Weiter')
+  for (let i = 0; i < 8; i++) {
+    if (await page.getByText('Noch einmal, 1 offen').count()) break
+    await solve(page)
+  }
+  await expect(page.getByText('Noch einmal, 1 offen')).toBeVisible()
+  await click(page, 'Genitiv')
+  await expect(page.getByText('Der Artikel verrät es.')).toBeVisible()
+  await click(page, 'Weiter')
+  await expect(page.locator('.option.wrong')).toHaveCount(0)
+  await click(page, 'Nominativ'); await click(page, 'Weiter')
+  await expect(page.getByRole('button', { name: 'Übersetzung zeigen' })).toBeVisible()
+})

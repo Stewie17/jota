@@ -16,6 +16,7 @@
   type View =
     | { part: 'review'; left: number; exercise: Exercise; key: number }
     | { part: 'practice'; index: number; exercise: Exercise; key: number }
+    | { part: 'retry'; index: number; left: number; exercise: Exercise; key: number }
     | { part: 'discover' | 'read' | 'finished' }
   let key = 0
   // Wird nur bei "Weiter" neu berechnet, damit die Rückmeldung nach dem Speichern stehen bleibt.
@@ -25,6 +26,7 @@
     const step = unit ? nextStep(unit, reviews, events) : reviews.length ? { part: 'review' as const, index: 0 } : 'finished'
     if (step === 'finished') return { part: 'finished' }
     if (step.part === 'review') return { part: 'review', left: reviews.length, exercise: exerciseFor(reviews[0], course, events), key: ++key }
+    if (step.part === 'retry') return { ...step, exercise: practiceQueue(unit!)[step.index], key: ++key }
     if (step.part === 'practice') return { part: 'practice', index: step.index, exercise: practiceQueue(unit!)[step.index], key: ++key }
     return { part: step.part }
   }
@@ -32,14 +34,15 @@
   let translated = $state(false)
   const advance = () => { view = compute(); translated = false; scrollTo(0, 0) }
   const done = async (part: 'discover' | 'read') => { await add({ type: 'partDone', unit: unit!.id, part }); advance() }
-  const save = (exercise: Exercise, practice: boolean) => (rating: Rating) =>
-    add({ type: 'answer', item: exercise.item, rating, ...(practice && { unit: unit!.id }) })
+  const save = (v: Extract<View, { exercise: Exercise }>) => (rating: Rating) =>
+    v.part === 'retry' ? add({ type: 'retry', unit: unit!.id, exercise: v.index, ok: rating !== 'again' })
+    : add({ type: 'answer', item: v.exercise.item, rating, ...(v.part === 'practice' && { unit: unit!.id }) })
 
   const total = $derived(unit?.exercises.length ?? 0)
   const label = $derived(
     view.part === 'review' ? `Wiederholen, noch ${view.left}` : view.part === 'discover' ? 'Entdecken'
-    : view.part === 'practice' ? `Üben, ${view.index + 1} von ${total}` : view.part === 'read' ? 'Lesen' : '')
-  const filled = $derived(view.part === 'practice' ? 1 + view.index : view.part === 'read' ? total + 1 : view.part === 'finished' ? total + 2 : 0)
+    : view.part === 'practice' ? `Üben, ${view.index + 1} von ${total}` : view.part === 'retry' ? `Noch einmal, ${view.left} offen` : view.part === 'read' ? 'Lesen' : '')
+  const filled = $derived(view.part === 'practice' ? 1 + view.index : view.part === 'retry' ? total : view.part === 'read' ? total + 1 : view.part === 'finished' ? total + 2 : 0)
   const stats = $derived(progress(events, course))
   const letters = $derived(unit?.newItems.filter(i => i.startsWith('letter:')).map(i => course.letters.find(l => l.id === i.slice(7))!) ?? [])
 </script>
@@ -47,8 +50,8 @@
 <header><a href="#/">Beenden</a><span>{label}</span></header>
 {#if unit}<div class="bar" aria-hidden="true">{#each { length: total + 2 }, i}<i class:on={i < filled}></i>{/each}</div>{/if}
 <main>
-  {#if view.part === 'review' || view.part === 'practice'}
-    {#key view.key}<ExerciseView exercise={view.exercise} {course} answer={save(view.exercise, view.part === 'practice')} next={advance} />{/key}
+  {#if view.part === 'review' || view.part === 'practice' || view.part === 'retry'}
+    {#key view.key}<ExerciseView exercise={view.exercise} {course} answer={save(view)} next={advance} />{/key}
   {:else if view.part === 'discover' && unit}
     <Discover {unit} {course} />
     <button class="main" onclick={() => done('discover')}>Zum Üben</button>

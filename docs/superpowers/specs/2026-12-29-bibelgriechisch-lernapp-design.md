@@ -94,7 +94,7 @@ Beispiele für frühe Verse: Joh 10,30 · Joh 17,16 · 1 Kor 3,23 · Gal 3,26.
 
 1. **Wiederholen (etwa 6 Min.):** fällige Wörter und Formen abrufen
 2. **Entdecken (etwa 5 Min.):** ein neues Thema an einem echten Vers, dazu neue Wörter
-3. **Üben (etwa 5 Min.):** Neues und Bekanntes gemischt
+3. **Üben (etwa 5 Min.):** Neues und Bekanntes gemischt; falsch Beantwortetes kommt am Ende noch einmal, bis es richtig war **[Nutzer, 30.12.2026]**
 4. **Lesen und Beobachten (etwa 4 Min.):** ein Vers oder Versteil, dann eine Beobachtungsfrage
 
 Regeln:
