@@ -1,5 +1,5 @@
 import type { Course, Exercise, ItemId, Part, Unit } from './course.ts'
-import { isUnitDone, sorted, type LearnEvent } from './scheduler.ts'
+import { isUnitDone, localDay, sorted, type LearnEvent } from './scheduler.ts'
 
 /** Drei Übungen am Stück zur Einführung, danach Abfragen und Versübungen im Wechsel. Immer dieselbe Reihenfolge. */
 export function practiceQueue(unit: Unit): Exercise[] {
@@ -23,7 +23,7 @@ function openMistakes(unit: Unit, events: LearnEvent[]): number[] {
     if (e.type === 'answer' && e.unit === unit.id) {
       if (e.rating === 'again') open.push(answered)
       answered++
-    } else if (e.type === 'retry' && e.unit === unit.id) {
+    } else if (e.type === 'retry' && 'unit' in e && e.unit === unit.id) {
       const at = open.indexOf(e.exercise)
       if (at < 0) continue
       open.splice(at, 1)
@@ -33,10 +33,31 @@ function openMistakes(unit: Unit, events: LearnEvent[]): number[] {
   return open.filter(i => i < unit.exercises.length)
 }
 
-/** Wo es weitergeht. Fällige Wiederholungen kommen immer zuerst; beantwortete fallen aus der Liste. */
-export function nextStep(unit: Unit, reviews: ItemId[], events: LearnEvent[]): { part: Part; index: number } | { part: 'retry'; index: number; left: number } | 'finished' {
-  if (isUnitDone(events, unit.id)) return 'finished'
+type Answer = Extract<LearnEvent, { type: 'answer' }>
+/** Heute falsch beantwortete Wiederholungen, die noch nicht richtig waren. Ältere sind ohnehin wieder fällig. */
+function openReviewMistakes(events: LearnEvent[], now: Date): Answer[] {
+  const open: Answer[] = []
+  for (const e of sorted(events)) {
+    if (localDay(new Date(e.at)) !== localDay(now)) continue
+    if (e.type === 'answer' && !e.unit && e.rating === 'again') open.push(e)
+    else if (e.type === 'retry' && 'item' in e) {
+      const at = open.findIndex(a => a.item === e.item)
+      if (at < 0) continue
+      const [a] = open.splice(at, 1)
+      if (!e.ok) open.push(a)
+    }
+  }
+  return open
+}
+
+type Step = { part: Part; index: number } | { part: 'retry'; index: number; left: number } | { part: 'reviewRetry'; failed: Answer; left: number }
+/** Wo es weitergeht. unit = null: nur Wiederholung. Fällige Wiederholungen kommen immer zuerst; beantwortete fallen aus der Liste. */
+export function nextStep(unit: Unit | null, reviews: ItemId[], events: LearnEvent[], now = new Date()): Step | 'finished' {
+  if (unit && isUnitDone(events, unit.id)) return 'finished'
   if (reviews.length) return { part: 'review', index: 0 }
+  const mistakes = openReviewMistakes(events, now)
+  if (mistakes.length) return { part: 'reviewRetry', failed: mistakes[0], left: mistakes.length }
+  if (!unit) return 'finished'
   if (!events.some(e => e.type === 'partDone' && e.unit === unit.id && e.part === 'discover')) return { part: 'discover', index: 0 }
   const answered = events.filter(e => e.type === 'answer' && e.unit === unit.id).length
   if (answered < unit.exercises.length) return { part: 'practice', index: answered }

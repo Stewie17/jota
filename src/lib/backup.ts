@@ -28,7 +28,7 @@ function isEvent(e: unknown): e is LearnEvent {
   if (!isObject(e) || typeof e.id !== 'string' || !e.id || typeof e.at !== 'string' || Number.isNaN(Date.parse(e.at))) return false
   switch (e.type) {
     case 'answer': return typeof e.item === 'string' && ['again', 'hard', 'good'].includes(e.rating as string)
-    case 'retry': return typeof e.unit === 'string' && Number.isInteger(e.exercise) && typeof e.ok === 'boolean'
+    case 'retry': return typeof e.ok === 'boolean' && (typeof e.item === 'string' || (typeof e.unit === 'string' && Number.isInteger(e.exercise)))
     case 'partDone': return typeof e.unit === 'string' && ['review', 'discover', 'practice', 'read'].includes(e.part as string)
     case 'finalTest': return typeof e.ref === 'string' && typeof e.understood === 'boolean'
     case 'backup': return true

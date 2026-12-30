@@ -75,3 +75,30 @@ test('Fehlerrunde verschiebt die Wiederholung am nächsten Tag nicht', () => {
   expect(before.reviews).toContain(practiceQueue(unit)[3].item)
   expect(planDay([...events, retry(3, true)], [unit], tomorrow)).toEqual(before)
 })
+
+const review = (item: string, rating = 'again') => ev({ type: 'answer', item, rating })
+const again = (item: string, ok: boolean) => ev({ type: 'retry', item, ok })
+
+test('Wiederholungen: Falsches kommt nach der letzten Wiederholung und vor der neuen Einheit noch einmal', () => {
+  const x = review('word:x'), y = review('word:y'), events = [x, review('word:z', 'good'), y]
+  expect(nextStep(unit, ['word:q'], events, now)).toEqual({ part: 'review', index: 0 })
+  expect(nextStep(unit, [], events, now)).toEqual({ part: 'reviewRetry', failed: x, left: 2 })
+  events.push(again('word:x', false))
+  expect(nextStep(unit, [], events, now)).toEqual({ part: 'reviewRetry', failed: y, left: 2 })
+  events.push(again('word:y', true))
+  expect(nextStep(unit, [], events, now)).toEqual({ part: 'reviewRetry', failed: x, left: 1 })
+  events.push(again('word:x', true))
+  expect(nextStep(unit, [], events, now)).toEqual({ part: 'discover', index: 0 })
+})
+test('Wiederholungen ohne neue Einheit: auch dort eine Fehlerrunde, danach fertig', () => {
+  const x = review('word:x')
+  expect(nextStep(null, [], [x], now)).toEqual({ part: 'reviewRetry', failed: x, left: 1 })
+  expect(nextStep(null, [], [x, again('word:x', true)], now)).toBe('finished')
+})
+test('Fehler von gestern gehören nicht mehr in die Fehlerrunde, sie sind heute ohnehin fällig', () => {
+  expect(nextStep(null, [], [review('word:x')], new Date(+now + 86_400_000))).toBe('finished')
+})
+test('Fehlerrunde der Wiederholungen verschiebt den nächsten Tag nicht', () => {
+  const events = [review('word:a')], tomorrow = new Date(+now + 86_400_000)
+  expect(planDay([...events, again('word:a', true)], [unit], tomorrow).reviews).toEqual(['word:a'])
+})

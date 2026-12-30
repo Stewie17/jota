@@ -5,6 +5,7 @@ export type Rating = 'again' | 'hard' | 'good'
 export type LearnEvent = { id: string; at: string } & (
   | { type: 'answer'; item: ItemId; rating: Rating; unit?: UnitId } // unit: Antwort aus dem Üben dieser Einheit
   | { type: 'retry'; unit: UnitId; exercise: number; ok: boolean } // Fehlerrunde: Stelle in practiceQueue; ändert keine Wiederholungstermine
+  | { type: 'retry'; item: ItemId; ok: boolean } // dasselbe nach den Wiederholungen des Tages
   | { type: 'partDone'; unit: UnitId; part: Part }
   | { type: 'finalTest'; ref: string; understood: boolean }
   | { type: 'backup' }
