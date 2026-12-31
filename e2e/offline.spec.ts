@@ -6,7 +6,8 @@ const ready = (page: Page) => page.evaluate(async () => { await navigator.servic
 const heading = (page: Page, name: string) => page.getByRole('heading', { name, exact: true })
 async function finishUnit(page: Page) {
   await click(page, 'Zum Üben')
-  await solve(page); await solve(page)
+  await solve(page); await solve(page) // Üben
+  await solve(page); await solve(page) // Lesen
   await click(page, 'Einheit abschließen')
   await expect(heading(page, 'Geschafft')).toBeVisible()
 }

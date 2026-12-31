@@ -8,6 +8,8 @@
   import ExerciseView from './ExerciseView.svelte'
   import PassageView from './PassageView.svelte'
   import QuestionView from './QuestionView.svelte'
+  import ReadWords from './ReadWords.svelte'
+  import Sounds from './Sounds.svelte'
   import { count } from './format.ts'
 
   // unit = null: nur Wiederholung
@@ -35,7 +37,9 @@
   }
   let view: View = $state.raw(compute())
   let translated = $state(false)
-  const advance = () => { view = compute(); translated = false; scrollTo(0, 0) }
+  let checked = $state(false) // Aussprache des Versteils ist aufgedeckt
+  let wordsRead = $state(false)
+  const advance = () => { view = compute(); translated = false; checked = false; scrollTo(0, 0) }
   const done = async (part: 'discover' | 'read') => { await add({ type: 'partDone', unit: unit!.id, part }); advance() }
   const save = (v: Extract<View, { exercise: Exercise }>) => (rating: Rating) =>
     v.part === 'retry' ? add({ type: 'retry', unit: unit!.id, exercise: v.index, ok: rating !== 'again' })
@@ -49,6 +53,8 @@
   const filled = $derived(view.part === 'practice' ? 1 + view.index : view.part === 'retry' ? total : view.part === 'read' ? total + 1 : view.part === 'finished' ? total + 2 : 0)
   const stats = $derived(progress(events, course))
   const letters = $derived(unit?.newItems.filter(i => i.startsWith('letter:')).map(i => course.letters.find(l => l.id === i.slice(7))!) ?? [])
+  const learned = $derived(new Set(unit ? course.units.slice(0, course.units.indexOf(unit) + 1).flatMap(u => u.newItems)
+    .filter(i => i.startsWith('letter:')).map(i => i.slice(7).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()) : []))
 </script>
 
 <header><a href="#/">Beenden</a><span>{label}</span></header>
@@ -63,18 +69,20 @@
     {#if unit.reading}
       <h2>Lies laut und überlege, was es heißt</h2>
       <PassageView passage={unit.reading} {course} colors={translated} tappable />
+      {#if checked}
+        <Sounds words={unit.reading.tokens.map(t => t.text)} />
+        {#if !translated}<p>Vergleiche Silbe für Silbe. Wo du anders gelesen hast, lies das Wort noch einmal, danach den ganzen Versteil.</p>{/if}
+      {:else}<button class="main" onclick={() => (checked = true)}>Aussprache prüfen</button>{/if}
       {#if translated}
         <p class="de">{unit.reading.de}</p>
         <p class="soft small">Ganzer Vers: {unit.reading.verseDe}<br />Elberfelder 1905</p>
         {#if unit.question}<QuestionView question={unit.question} noteKey={unit.reading.ref} {store} />{/if}
-      {:else}<button class="main" onclick={() => (translated = true)}>Übersetzung zeigen</button>{/if}
+      {:else}<button class={checked ? 'main' : 'second'} onclick={() => (translated = true)}>Übersetzung zeigen</button>{/if}
     {:else}
-      <h2>Lies diese Wörter aus dem Neuen Testament laut</h2>
-      <ul>{#each letters as l (l.id)}<li><span class="g" lang="grc">{l.word}</span>{#if translated}<span>{l.wordDe}</span>{/if}</li>{/each}</ul>
-      {#if !translated}<button class="second" onclick={() => (translated = true)}>Bedeutung zeigen</button>{/if}
-      {#if unit.question}<QuestionView question={unit.question} noteKey={unit.id} {store} />{/if}
+      <ReadWords {letters} {learned} bind:done={wordsRead} />
+      {#if wordsRead && unit.question}<QuestionView question={unit.question} noteKey={unit.id} {store} />{/if}
     {/if}
-    {#if translated || !unit.reading}<button class="main" onclick={() => done('read')}>Einheit abschließen</button>{/if}
+    {#if unit.reading ? translated : wordsRead}<button class="main" onclick={() => done('read')}>Einheit abschließen</button>{/if}
   {:else}
     <h1>Geschafft</h1>
     <p>{unit ? `Einheit ${Number(unit.id.slice(1))} ist abgeschlossen.` : 'Alle Wiederholungen für heute sind erledigt.'}</p>
@@ -86,5 +94,4 @@
 <style>
   .bar { display: flex; gap: 4px; padding: .9rem 1.4rem 0; } .bar i { flex: 1; height: 7px; border-radius: 4px; background: var(--line); } .bar i.on { background: var(--fill); }
   .de { font-weight: 600; font-size: 1.25rem; line-height: 1.35; }
-  ul { list-style: none; padding: 0; } li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-top: 1px solid var(--line); padding: .4rem 0; } li .g { font-size: 2rem; }
 </style>

@@ -3,6 +3,7 @@
   import type { Rating } from '../lib/scheduler.ts'
   import { markOf } from './format.ts'
   import PassageView from './PassageView.svelte'
+  import Spoken from './Spoken.svelte'
 
   let { exercise, course, answer, next }: { exercise: Exercise; course: Course; answer: (r: Rating) => Promise<void>; next: () => void } = $props()
   const CASES = ['Nominativ', 'Genitiv', 'Dativ', 'Akkusativ']
@@ -67,6 +68,7 @@
       <div aria-live="polite">
         {#if exercise.kind === 'recall'}
           <p class="solution">{word?.de.join(', ')}</p>
+          <p class="soft">Gesprochen: <Spoken word={id} /></p>
           {#if word?.hint}<p>{word.hint}</p>{/if}
         {:else}<p class="solution">{exercise.passage.de}</p>{/if}
       </div>

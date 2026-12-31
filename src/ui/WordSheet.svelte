@@ -1,6 +1,7 @@
 <script lang="ts">
   import { csvUrl, type Course, type Passage, type PassageToken } from '../lib/course.ts'
   import { count } from './format.ts'
+  import Spoken from './Spoken.svelte'
 
   let { token, passage, course, close }: { token: PassageToken; passage: Passage; course: Course; close: () => void } = $props()
   const word = $derived(course.words.find(w => w.lemma === token.lemma))
@@ -13,6 +14,7 @@
 <dialog bind:this={el} onclose={close} onclick={e => e.target === el && el.close()} aria-label="Wort">
   <div class="inner">
     <p class="g lemma" lang="grc">{token.lemma}</p>
+    <p class="soft">Gesprochen: <Spoken word={token.lemma} /></p>
     <h2>{meaning}</h2>
     {#if word?.hint}<p>{word.hint}</p>{/if}
     {#if word && passage.help[token.index]}<p>Hier: {passage.help[token.index]}</p>{/if}

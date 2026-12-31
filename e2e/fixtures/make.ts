@@ -6,7 +6,7 @@ import { loadElberfelder, loadNestle } from '../../scripts/lib/load.ts'
 const second = { source: 'Testkurs', date: '2026-12-29' }
 const john = { ref: 'John 10:30', from: 1, to: 6, de: 'Ich und der Vater sind eins.' }
 const l = (id: string, upper: string, name: string, sound: string) =>
-  ({ id, upper, name, sound, example: 'Beispiel', word: 'Ἀβραάμ', wordDe: 'Abraham', options: ['a', 'b', 'g', 'd'] })
+  ({ id, upper, name, sound, example: 'Beispiel', ...(id === 'β' ? { word: 'Ἄβελ', wordDe: 'Abel' } : { word: 'Ἀβραάμ', wordDe: 'Abraham' }), options: ['a', 'b', 'g', 'd'] })
 const course = assemble({
   letters: [l('α', 'Α', 'Alpha', 'a'), l('β', 'Β', 'Beta', 'b')],
   words: { check: { second }, words: [

@@ -31,6 +31,7 @@ export async function solve(page: Page) {
   const gone = () => page.waitForFunction(el => !el!.isConnected, old)
   const kind = await view.getAttribute('data-exercise')
   if (kind === 'recall' || kind === 'understand') { await show.click(); await click(page, 'Gewusst'); await gone(); return }
+  if (kind === 'read') { await click(page, 'Aussprache prüfen'); await click(page, 'Richtig gelesen'); await gone(); return }
   const answer = await view.getAttribute('data-answer')
   if (kind === 'refersTo') await view.locator(`[data-token="${answer}"]`).click()
   else await view.locator('.option').filter({ hasText: new RegExp(`^${answer!.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).click()

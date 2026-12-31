@@ -1,6 +1,7 @@
 # Jota: Einheiten 1 bis 26 zum Gegenlesen
 
 Danke fürs Gegenlesen! Bitte achte auf falsche oder missverständliche Bedeutungen, Übersetzungen und Grammatikerklärungen.
+Die Lautschrift folgt der deutschen Schulaussprache, betonte Silben stehen in Großbuchstaben. ō ist ein langes o, ä ist immer lang.
 Zu jeder Einheit ist Platz für Anmerkungen. Der griechische Text ist Nestle 1904.
 
 ## Einheit 1: Die ersten fünf Buchstaben
@@ -15,11 +16,11 @@ Am Ende dieser Einheit stehen echte Wörter aus dem Neuen Testament. Manche enth
 
 **Zeichen**
 
-- α (Alpha): klingt wie a, zum Beispiel in Apfel. Lesewort: Ἀβραάμ (Abraham)
-- β (Beta): klingt wie b, zum Beispiel in Ball. Lesewort: Ἄβελ (Abel)
-- γ (Gamma): klingt wie g, zum Beispiel in Garten. Lesewort: ἄγε (auf!)
-- δ (Delta): klingt wie d, zum Beispiel in Dach. Lesewort: Δαυεὶδ (David)
-- ε (Epsilon): klingt wie kurzes e, zum Beispiel in Bett. Lesewort: δέ (aber)
+- α (Alpha): klingt wie a, zum Beispiel in Apfel. Lesewort: Ἀβραάμ (Abraham), gesprochen: a-bra-AM
+- β (Beta): klingt wie b, zum Beispiel in Ball. Lesewort: Ἄβελ (Abel), gesprochen: A-bel
+- γ (Gamma): klingt wie g, zum Beispiel in Garten. Lesewort: ἄγε (auf!), gesprochen: A-ge
+- δ (Delta): klingt wie d, zum Beispiel in Dach. Lesewort: Δαυεὶδ (David), gesprochen: da-WID
+- ε (Epsilon): klingt wie kurzes e, zum Beispiel in Bett. Lesewort: δέ (aber), gesprochen: DE
 
 
 Anmerkungen:
@@ -37,11 +38,11 @@ Griechische Namen klingen oft vertraut. Lies laut, auch wenn es noch langsam geh
 
 **Zeichen**
 
-- ζ (Zeta): klingt wie z, zum Beispiel in Zeit. Lesewort: Ζεβεδαῖος (Zebedäus)
-- η (Eta): klingt wie langes ä, zum Beispiel in Käse. Lesewort: γῆ (Erde)
-- θ (Theta): klingt wie th, zum Beispiel in Theater. Lesewort: Θεός (Gott)
-- ι (Jota): klingt wie i, zum Beispiel in Igel. Lesewort: Ἰακώβ (Jakob)
-- κ (Kappa): klingt wie k, zum Beispiel in Katze. Lesewort: καί (und)
+- ζ (Zeta): klingt wie z, zum Beispiel in Zeit. Lesewort: Ζεβεδαῖος (Zebedäus), gesprochen: ze-be-DAI-os
+- η (Eta): klingt wie langes ä, zum Beispiel in Käse. Lesewort: γῆ (Erde), gesprochen: GÄ
+- θ (Theta): klingt wie th, zum Beispiel in Theater. Lesewort: Θεός (Gott), gesprochen: the-OS
+- ι (Jota): klingt wie i, zum Beispiel in Igel. Lesewort: Ἰακώβ (Jakob), gesprochen: i-a-KŌB
+- κ (Kappa): klingt wie k, zum Beispiel in Katze. Lesewort: καί (und), gesprochen: KAI
 
 
 Anmerkungen:
@@ -59,12 +60,12 @@ Mit diesen Buchstaben liest du schon λόγος, das Wort für „Wort“.
 
 **Zeichen**
 
-- λ (Lambda): klingt wie l, zum Beispiel in Licht. Lesewort: λέγει (er sagt)
-- μ (My): klingt wie m, zum Beispiel in Mond. Lesewort: Μαρία (Maria)
-- ν (Ny): klingt wie n, zum Beispiel in Nase. Lesewort: νόμος (Gesetz)
-- ξ (Xi): klingt wie x, zum Beispiel in Axt. Lesewort: δόξα (Herrlichkeit)
-- ο (Omikron): klingt wie kurzes o, zum Beispiel in Sonne. Lesewort: λόγος (Wort)
-- π (Pi): klingt wie p, zum Beispiel in Papier. Lesewort: ἀπό (von)
+- λ (Lambda): klingt wie l, zum Beispiel in Licht. Lesewort: λέγει (er sagt), gesprochen: LE-gei
+- μ (My): klingt wie m, zum Beispiel in Mond. Lesewort: Μαρία (Maria), gesprochen: ma-RI-a
+- ν (Ny): klingt wie n, zum Beispiel in Nase. Lesewort: νόμος (Gesetz), gesprochen: NO-mos
+- ξ (Xi): klingt wie x, zum Beispiel in Axt. Lesewort: δόξα (Herrlichkeit), gesprochen: DO-xa
+- ο (Omikron): klingt wie kurzes o, zum Beispiel in Sonne. Lesewort: λόγος (Wort), gesprochen: LO-gos
+- π (Pi): klingt wie p, zum Beispiel in Papier. Lesewort: ἀπό (von), gesprochen: a-PO
 
 
 Anmerkungen:
@@ -82,10 +83,10 @@ Der dritte falsche Freund: ρ sieht aus wie ein p, ist aber ein r.
 
 **Zeichen**
 
-- ρ (Rho): klingt wie r, zum Beispiel in Rose. Lesewort: πατήρ (Vater)
-- σ (Sigma, am Wortende ς): klingt wie s, zum Beispiel in Haus. Lesewort: κόσμος (Welt)
-- τ (Tau): klingt wie t, zum Beispiel in Tisch. Lesewort: τότε (dann)
-- υ (Ypsilon): klingt wie ü, zum Beispiel in Tür. Lesewort: κύριος (Herr)
+- ρ (Rho): klingt wie r, zum Beispiel in Rose. Lesewort: πατήρ (Vater), gesprochen: pa-TÄR
+- σ (Sigma, am Wortende ς): klingt wie s, zum Beispiel in Haus. Lesewort: κόσμος (Welt), gesprochen: KOS-mos
+- τ (Tau): klingt wie t, zum Beispiel in Tisch. Lesewort: τότε (dann), gesprochen: TO-te
+- υ (Ypsilon): klingt wie ü, zum Beispiel in Tür. Lesewort: κύριος (Herr), gesprochen: KÜ-ri-os
 
 
 Anmerkungen:
@@ -103,16 +104,16 @@ Noch eine kleine Regel: Vor γ, κ, ξ und χ klingt γ wie ng. ἄγγελος 
 
 **Zeichen**
 
-- φ (Phi): klingt wie f, zum Beispiel in Feuer. Lesewort: Φίλιππος (Philippus)
-- χ (Chi): klingt wie ch, zum Beispiel in Bach. Lesewort: Χριστός (Christus)
-- ψ (Psi): klingt wie ps, zum Beispiel in Gips. Lesewort: ψυχή (Seele)
-- ω (Omega): klingt wie langes o, zum Beispiel in Ofen. Lesewort: ἐγώ (ich)
-- αι (Alpha-Jota): klingt wie ai, zum Beispiel in Kaiser. Lesewort: καί (und)
-- ει (Epsilon-Jota): klingt wie ei, zum Beispiel in Eis. Lesewort: ἔχει (er hat)
-- οι (Omikron-Jota): klingt wie eu, zum Beispiel in Beute. Lesewort: οὗτοι (diese)
-- αυ (Alpha-Ypsilon): klingt wie au, zum Beispiel in Baum. Lesewort: αὐτός (er, selbst)
-- ευ (Epsilon-Ypsilon): klingt wie eu, zum Beispiel in Eule. Lesewort: πνεῦμα (Geist)
-- ου (Omikron-Ypsilon): klingt wie u, zum Beispiel in Hut. Lesewort: οὐ (nicht)
+- φ (Phi): klingt wie f, zum Beispiel in Feuer. Lesewort: Φίλιππος (Philippus), gesprochen: FI-lip-pos
+- χ (Chi): klingt wie ch, zum Beispiel in Bach. Lesewort: Χριστός (Christus), gesprochen: chris-TOS
+- ψ (Psi): klingt wie ps, zum Beispiel in Gips. Lesewort: ψυχή (Seele), gesprochen: psü-CHÄ
+- ω (Omega): klingt wie langes o, zum Beispiel in Ofen. Lesewort: ἐγώ (ich), gesprochen: e-GŌ
+- αι (Alpha-Jota): klingt wie ai, zum Beispiel in Kaiser. Lesewort: καί (und), gesprochen: KAI
+- ει (Epsilon-Jota): klingt wie ei, zum Beispiel in Eis. Lesewort: ἔχει (er hat), gesprochen: E-chei
+- οι (Omikron-Jota): klingt wie eu, zum Beispiel in Beute. Lesewort: οὗτοι (diese), gesprochen: HU-teu
+- αυ (Alpha-Ypsilon): klingt wie au, zum Beispiel in Baum. Lesewort: αὐτός (er, selbst), gesprochen: au-TOS
+- ευ (Epsilon-Ypsilon): klingt wie eu, zum Beispiel in Eule. Lesewort: πνεῦμα (Geist), gesprochen: PNEU-ma
+- ου (Omikron-Ypsilon): klingt wie u, zum Beispiel in Hut. Lesewort: οὐ (nicht), gesprochen: u
 
 
 Anmerkungen:
@@ -132,14 +133,14 @@ Punkt und Komma sind wie bei uns. Der Punkt in halber Höhe (·) entspricht unse
 
 **Zeichen**
 
-- ἁ (rauer Hauch): klingt wie ha, zum Beispiel in Hase. Lesewort: ἅγιος (heilig)
-- ἀ (weicher Hauch): klingt wie a, zum Beispiel in Ast. Lesewort: ἀδελφός (Bruder)
-- Γ (großes Gamma): klingt wie g, zum Beispiel in Garten. Lesewort: Γαλιλαία (Galiläa)
-- Δ (großes Delta): klingt wie d, zum Beispiel in Dach. Lesewort: Δαμασκός (Damaskus)
-- Λ (großes Lambda): klingt wie l, zum Beispiel in Licht. Lesewort: Λουκᾶς (Lukas)
-- Ρ (großes Rho): klingt wie r, zum Beispiel in Rose. Lesewort: Ῥώμη (Rom)
-- Σ (großes Sigma): klingt wie s, zum Beispiel in Haus. Lesewort: Σίμων (Simon)
-- Ω (großes Omega): klingt wie langes o, zum Beispiel in Ofen. Lesewort: Ὦ (o! (Anrede))
+- ἁ (rauer Hauch): klingt wie ha, zum Beispiel in Hase. Lesewort: ἅγιος (heilig), gesprochen: HA-gi-os
+- ἀ (weicher Hauch): klingt wie a, zum Beispiel in Ast. Lesewort: ἀδελφός (Bruder), gesprochen: a-del-FOS
+- Γ (großes Gamma): klingt wie g, zum Beispiel in Garten. Lesewort: Γαλιλαία (Galiläa), gesprochen: ga-li-LAI-a
+- Δ (großes Delta): klingt wie d, zum Beispiel in Dach. Lesewort: Δαμασκός (Damaskus), gesprochen: da-mas-KOS
+- Λ (großes Lambda): klingt wie l, zum Beispiel in Licht. Lesewort: Λουκᾶς (Lukas), gesprochen: lu-KAS
+- Ρ (großes Rho): klingt wie r, zum Beispiel in Rose. Lesewort: Ῥώμη (Rom), gesprochen: RŌ-mä
+- Σ (großes Sigma): klingt wie s, zum Beispiel in Haus. Lesewort: Σίμων (Simon), gesprochen: SI-mōn
+- Ω (großes Omega): klingt wie langes o, zum Beispiel in Ofen. Lesewort: Ὦ (o! (Anrede)), gesprochen: Ō
 
 
 Anmerkungen:
@@ -160,11 +161,11 @@ Vor Namen und vor θεός steht oft ein Artikel, den man im Deutschen weglässt
 
 **Neue Wörter**
 
-- ὁ: der, die, das. Artikel: ὁ männlich, ἡ weiblich, τό sächlich
-- θεός: Gott
-- λόγος: Wort, Rede, Botschaft
-- κύριος: Herr
-- καί: und, auch. Doppelt gesetzt (καί … καί): sowohl … als auch
+- ὁ (ho): der, die, das. Artikel: ὁ männlich, ἡ weiblich, τό sächlich
+- θεός (the-OS): Gott
+- λόγος (LO-gos): Wort, Rede, Botschaft
+- κύριος (KÜ-ri-os): Herr
+- καί (KAI): und, auch. Doppelt gesetzt (καί … καί): sowohl … als auch
 
 **Übungen**
 
@@ -185,6 +186,7 @@ Vor Namen und vor θεός steht oft ein Artikel, den man im Deutschen weglässt
 
 **Lesen:** καὶ Θεὸς ἦν ὁ Λόγος. (Johannes 1,1)
   Übersetzung: und Gott war das Wort (Hilfe: ἦν = war)
+  Gesprochen: KAI the-OS ÄN ho LO-gos
 
 **Frage ohne feste Lösung:** Vor Λόγος steht der Artikel ὁ, vor Θεὸς steht keiner. Was könnte das bedeuten?
 
@@ -211,11 +213,11 @@ Bei „sein“ stehen beide Seiten im Nominativ: οὗτός ἐστιν ὁ Χ�
 
 **Neue Wörter**
 
-- εἰμί: sein. ἐστίν: er ist, εἰσίν: sie sind
-- οὗτος: dieser. Weiblich αὕτη, sächlich τοῦτο
-- υἱός: Sohn
-- ἄνθρωπος: Mensch
-- οὐ: nicht. Vor Vokalen οὐκ, vor einem h-Laut οὐχ
+- εἰμί (ei-MI): sein. ἐστίν: er ist, εἰσίν: sie sind
+- οὗτος (HU-tos): dieser. Weiblich αὕτη, sächlich τοῦτο
+- υἱός (hüi-OS): Sohn
+- ἄνθρωπος (AN-thrō-pos): Mensch
+- οὐ (u): nicht. Vor Vokalen οὐκ, vor einem h-Laut οὐχ
 
 **Übungen**
 
@@ -236,6 +238,7 @@ Bei „sein“ stehen beide Seiten im Nominativ: οὗτός ἐστιν ὁ Χ�
 
 **Lesen:** Οὐχὶ υἱός ἐστιν Ἰωσὴφ οὗτος; (Lukas 4,22)
   Übersetzung: Ist dieser nicht Josefs Sohn? (Hilfe: Οὐχὶ = nicht (betontes οὐ))
+  Gesprochen: u-CHI hüi-OS es-tin i-ō-SÄF HU-tos
 
 **Frage:** Eine Frage mit οὐ oder οὐχί rechnet mit einer bestimmten Antwort. Welche passt zu diesem Satz?
 Auswahl: Ja, das ist er / Nein, das ist er nicht. Lösung: Ja, das ist er. Wie bei „Ist er nicht …?“ im Deutschen erwartet der Fragende ein Ja. Die Leute kennen Josefs Familie.
@@ -259,11 +262,11 @@ Das Geschlecht eines Wortes ist oft anders als im Deutschen: τὸ πνεῦμα
 
 **Neue Wörter**
 
-- βασιλεία: Königreich, Königsherrschaft
-- ἁμαρτία: Sünde
-- ἔργον: Werk, Tat
-- πνεῦμα: Geist, Wind, Hauch
-- δέ: aber, und. Steht nie an erster Stelle
+- βασιλεία (ba-si-LEI-a): Königreich, Königsherrschaft
+- ἁμαρτία (ha-mar-TI-a): Sünde
+- ἔργον (ER-gon): Werk, Tat
+- πνεῦμα (PNEU-ma): Geist, Wind, Hauch
+- δέ (DE): aber, und. Steht nie an erster Stelle
 
 **Übungen**
 
@@ -284,6 +287,7 @@ Das Geschlecht eines Wortes ist oft anders als im Deutschen: τὸ πνεῦμα
 
 **Lesen:** καὶ ἡ ἁμαρτία ἐστὶν ἡ ἀνομία. (1. Johannes 3,4)
   Übersetzung: und die Sünde ist die Gesetzlosigkeit (Hilfe: ἀνομία = Gesetzlosigkeit)
+  Gesprochen: KAI hä ha-mar-TI-a es-TIN hä a-no-MI-a
 
 **Frage:** Beide Nomen haben hier einen Artikel: ἡ ἁμαρτία und ἡ ἀνομία. Was macht der Satz damit?
 Auswahl: Er setzt beides gleich / Er zählt zwei verschiedene Dinge auf. Lösung: Er setzt beides gleich. ἐστίν verbindet zwei Nominative. Haben beide den Artikel, werden sie meist als dasselbe hingestellt: Sünde ist Gesetzlosigkeit.
@@ -307,11 +311,11 @@ Die Mehrzahl heißt ἡμεῖς (wir) und ὑμεῖς (ihr). „Eins“ hat dr
 
 **Neue Wörter**
 
-- ἐγώ: ich. Mehrzahl ἡμεῖς: wir
-- σύ: du. Mehrzahl ὑμεῖς: ihr
-- εἷς: ein, einer. Weiblich μία, sächlich ἕν
-- πατήρ: Vater
-- ὅτι: dass, weil, denn. Kann auch wörtliche Rede einleiten, dann unübersetzt
+- ἐγώ (e-GŌ): ich. Mehrzahl ἡμεῖς: wir
+- σύ (SÜ): du. Mehrzahl ὑμεῖς: ihr
+- εἷς (HEIS): ein, einer. Weiblich μία, sächlich ἕν
+- πατήρ (pa-TÄR): Vater
+- ὅτι (HO-ti): dass, weil, denn. Kann auch wörtliche Rede einleiten, dann unübersetzt
 
 **Übungen**
 
@@ -331,6 +335,7 @@ Die Mehrzahl heißt ἡμεῖς (wir) und ὑμεῖς (ihr). „Eins“ hat dr
 
 **Lesen:** ἐγὼ καὶ ὁ Πατὴρ ἕν ἐσμεν. (Johannes 10,30)
   Übersetzung: Ich und der Vater sind eins.
+  Gesprochen: e-GŌ KAI ho pa-TÄR HEN es-men
 
 **Frage ohne feste Lösung:** ἕν ist sächlich: „eins“. Männlich wäre εἷς: „einer“. Was sagt der Satz damit, und was lässt er offen?
 
@@ -357,11 +362,11 @@ Deshalb darf die Reihenfolge wechseln. In ἠγάπησεν ὁ Θεὸς τὸ�
 
 **Neue Wörter**
 
-- νόμος: Gesetz. Oft das Gesetz des Mose
-- κόσμος: Welt
-- ἄγγελος: Engel, Bote
-- ἔχω: haben
-- γάρ: denn. Steht nie an erster Stelle
+- νόμος (NO-mos): Gesetz. Oft das Gesetz des Mose
+- κόσμος (KOS-mos): Welt
+- ἄγγελος (ANG-ge-los): Engel, Bote
+- ἔχω (E-chō): haben
+- γάρ (GAR): denn. Steht nie an erster Stelle
 
 **Übungen**
 
@@ -382,6 +387,7 @@ Deshalb darf die Reihenfolge wechseln. In ἠγάπησεν ὁ Θεὸς τὸ�
 
 **Lesen:** οὗτος καὶ τὸν Πατέρα καὶ τὸν Υἱὸν ἔχει. (2. Johannes 1,9)
   Übersetzung: dieser hat sowohl den Vater als auch den Sohn (Hilfe: ἔχει = er hat)
+  Gesprochen: HU-tos KAI TON pa-TE-ra KAI TON hüi-ON E-chei
 
 **Frage:** Hier steht zweimal καί: καὶ τὸν Πατέρα καὶ τὸν Υἱόν. Was bewirkt das?
 Auswahl: sowohl … als auch: Beide gehören zusammen / entweder … oder: Eines von beiden. Lösung: sowohl … als auch: Beide gehören zusammen. καί … καί heißt „sowohl … als auch“. Beide Artikel stehen im Akkusativ, beide hängen an „er hat“.
@@ -405,11 +411,11 @@ Vor einem Vokal verliert ἀλλά oft seinen letzten Buchstaben und wird zu ἀ
 
 **Neue Wörter**
 
-- δόξα: Herrlichkeit, Ehre
-- γῆ: Erde, Land
-- ὄνομα: Name
-- λαμβάνω: nehmen, empfangen
-- ἀλλά: aber, sondern
+- δόξα (DO-xa): Herrlichkeit, Ehre
+- γῆ (GÄ): Erde, Land
+- ὄνομα (O-no-ma): Name
+- λαμβάνω (lam-BA-nō): nehmen, empfangen
+- ἀλλά (al-LA): aber, sondern
 
 **Übungen**
 
@@ -430,6 +436,7 @@ Vor einem Vokal verliert ἀλλά oft seinen letzten Buchstaben und wird zu ἀ
 
 **Lesen:** ἐγὼ δὲ οὐ ζητῶ τὴν δόξαν μου· (Johannes 8,50)
   Übersetzung: Ich aber suche nicht meine Ehre (Hilfe: ζητῶ = ich suche; μου = mein, von mir)
+  Gesprochen: e-GŌ DE u zä-TŌ TÄN DO-xan mu
 
 **Frage:** ζητῶ heißt schon „ich suche“. Warum steht wohl noch ἐγώ davor?
 Auswahl: Es betont das Ich: ich jedenfalls nicht / Ohne ἐγώ wüsste man nicht, wer spricht. Lösung: Es betont das Ich: ich jedenfalls nicht. Die Person steckt schon im Verb. Ein zusätzliches ἐγώ hebt hervor oder stellt gegenüber, hier: Ich suche nicht meine Ehre, ein anderer sucht sie.
@@ -453,11 +460,11 @@ Die häufigsten Endungen sind -ου und -ης oder -ας: τοῦ οὐρανο�
 
 **Neue Wörter**
 
-- αὐτός: er, selbst, derselbe. αὐτοῦ: von ihm, sein. Nach einem Artikel: derselbe
-- οὐρανός: Himmel
-- ἀδελφός: Bruder
-- μαθητής: Jünger, Schüler
-- ὡς: wie, als
+- αὐτός (au-TOS): er, selbst, derselbe. αὐτοῦ: von ihm, sein. Nach einem Artikel: derselbe
+- οὐρανός (u-ra-NOS): Himmel
+- ἀδελφός (a-del-FOS): Bruder
+- μαθητής (ma-thä-TÄS): Jünger, Schüler
+- ὡς (hōs): wie, als
 
 **Übungen**
 
@@ -478,6 +485,7 @@ Die häufigsten Endungen sind -ου und -ης oder -ας: τοῦ οὐρανο�
 
 **Lesen:** ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ Θεοῦ. (1. Korinther 3,23)
   Übersetzung: ihr aber gehört Christus, Christus aber gehört Gott
+  Gesprochen: hü-MEIS DE chris-TU chris-TOS DE the-U
 
 **Frage ohne feste Lösung:** In diesem Vers steht kein einziges Verb. Was verbindet die Wörter, und was heißt „jemandes sein“ hier?
 
@@ -504,11 +512,11 @@ Eine Besonderheit: Ist das Subjekt sächlich und steht in der Mehrzahl, folgt da
 
 **Neue Wörter**
 
-- πᾶς: jeder, ganz, alle. Mehrzahl πάντες: alle, πάντα: alles
-- ἅγιος: heilig. Mehrzahl οἱ ἅγιοι: die Heiligen
-- ὄχλος: Volksmenge
-- ἔθνος: Volk, Nation. Mehrzahl τὰ ἔθνη oft: die Heiden, die nichtjüdischen Völker
-- ἤ: oder, als. Nach einer Steigerung: als
+- πᾶς (PAS): jeder, ganz, alle. Mehrzahl πάντες: alle, πάντα: alles
+- ἅγιος (HA-gi-os): heilig. Mehrzahl οἱ ἅγιοι: die Heiligen
+- ὄχλος (O-chlos): Volksmenge
+- ἔθνος (ETH-nos): Volk, Nation. Mehrzahl τὰ ἔθνη oft: die Heiden, die nichtjüdischen Völker
+- ἤ (Ä): oder, als. Nach einer Steigerung: als
 
 **Übungen**
 
@@ -531,6 +539,7 @@ Eine Besonderheit: Ist das Subjekt sächlich und steht in der Mehrzahl, folgt da
 
 **Lesen:** ταῦτα γὰρ πάντα τὰ ἔθνη τοῦ κόσμου ἐπιζητοῦσιν· (Lukas 12,30)
   Übersetzung: denn nach all dem streben die Völker der Welt (Hilfe: ἐπιζητοῦσιν = sie streben nach)
+  Gesprochen: TAU-ta GAR PAN-ta TA ETH-nä TU KOS-mu e-pi-zä-TU-sin
 
 **Frage:** Wozu gehört der Genitiv τοῦ κόσμου?
 Auswahl: zu τὰ ἔθνη: die Völker der Welt / zu ταῦτα πάντα: all dies der Welt. Lösung: zu τὰ ἔθνη: die Völker der Welt. Ein Genitiv steht meist direkt bei dem Wort, das er näher bestimmt. ταῦτα πάντα ist hier das, wonach sie streben.
@@ -554,11 +563,11 @@ Wer handelt, steckt im Verb. λέγει allein kann „er sagt“, „sie sagt�
 
 **Neue Wörter**
 
-- λέγω: sagen, nennen
-- ποιέω: tun, machen
-- ἀκούω: hören
-- πιστεύω: glauben, vertrauen
-- οὖν: nun, also. Steht nie an erster Stelle
+- λέγω (LE-gō): sagen, nennen
+- ποιέω (peu-E-ō): tun, machen
+- ἀκούω (a-KU-ō): hören
+- πιστεύω (pis-TEU-ō): glauben, vertrauen
+- οὖν (UN): nun, also. Steht nie an erster Stelle
 
 **Übungen**
 
@@ -581,6 +590,7 @@ Wer handelt, steckt im Verb. λέγει allein kann „er sagt“, „sie sagt�
 
 **Lesen:** Πᾶς οὖν ὅστις ἀκούει μου τοὺς λόγους τούτους καὶ ποιεῖ αὐτούς, (Matthäus 7,24)
   Übersetzung: Jeder nun, der diese meine Worte hört und sie tut (Hilfe: ὅστις = der, wer auch immer)
+  Gesprochen: PAS UN HOS-tis a-KU-ei mu TUS LO-gus TU-tus KAI peu-EI au-TUS
 
 **Frage:** Welche zwei Verben beschreiben „jeden“ in diesem Vers?
 Auswahl: ἀκούει und ποιεῖ / λόγους und αὐτούς. Lösung: ἀκούει und ποιεῖ. Hören und Tun stehen gleich gebaut nebeneinander, verbunden mit καί. Im weiteren Gleichnis liegt genau darin der Unterschied zwischen den beiden Hausbauern (Vers 26).
@@ -604,11 +614,11 @@ Griechisch hat zwei häufige Wörter für „wissen, kennen“: οἶδα und γ
 
 **Neue Wörter**
 
-- λαλέω: reden, sprechen
-- γινώσκω: erkennen, kennen, wissen
-- γράφω: schreiben
-- εὑρίσκω: finden
-- οἶδα: wissen, kennen. Form der Vergangenheit, Bedeutung Gegenwart
+- λαλέω (la-LE-ō): reden, sprechen
+- γινώσκω (gi-NŌS-kō): erkennen, kennen, wissen
+- γράφω (GRA-fō): schreiben
+- εὑρίσκω (heu-RIS-kō): finden
+- οἶδα (EU-da): wissen, kennen. Form der Vergangenheit, Bedeutung Gegenwart
 
 **Übungen**
 
@@ -629,6 +639,7 @@ Griechisch hat zwei häufige Wörter für „wissen, kennen“: οἶδα und γ
 
 **Lesen:** ὁ κόσμος οὐ γινώσκει ἡμᾶς, (1. Johannes 3,1)
   Übersetzung: die Welt erkennt uns nicht
+  Gesprochen: ho KOS-mos u gi-NŌS-kei hä-MAS
 
 **Frage:** Wer erkennt hier wen nicht?
 Auswahl: Die Welt erkennt uns nicht / Wir erkennen die Welt nicht. Lösung: Die Welt erkennt uns nicht. ὁ κόσμος steht im Nominativ und ist das Subjekt. ἡμᾶς ist Akkusativ: uns. Der Vers nennt als Grund: „weil sie ihn nicht erkannt hat“.
@@ -652,11 +663,11 @@ Dein bestes Erkennungszeichen in der Einzahl ist das kleine Jota unter dem Vokal
 
 **Neue Wörter**
 
-- δίδωμι: geben
-- ἀνήρ: Mann, Ehemann
-- γυνή: Frau, Ehefrau
-- χείρ: Hand
-- τότε: dann, damals
+- δίδωμι (DI-dō-mi): geben
+- ἀνήρ (a-NÄR): Mann, Ehemann
+- γυνή (gü-NÄ): Frau, Ehefrau
+- χείρ (CHEIR): Hand
+- τότε (TO-te): dann, damals
 
 **Übungen**
 
@@ -679,6 +690,7 @@ Dein bestes Erkennungszeichen in der Einzahl ist das kleine Jota unter dem Vokal
 
 **Lesen:** ὡς τῷ Κυρίῳ καὶ οὐκ ἀνθρώποις, (Epheser 6,7)
   Übersetzung: wie für den Herrn und nicht für Menschen
+  Gesprochen: hōs TŌ kü-RI-ō KAI uk an-THRŌ-peus
 
 **Frage:** Zwei Dative stehen sich gegenüber: τῷ Κυρίῳ und ἀνθρώποις. Was drückt der Vers aus?
 Auswahl: für wen der Dienst geschieht / wer den Dienst befiehlt. Lösung: für wen der Dienst geschieht. Der Dativ nennt hier den, dem der Dienst gilt. Der Vers beginnt mit „dient mit gutem Willen“.
@@ -702,11 +714,11 @@ Achte auf die Hauchzeichen: ἐν heißt „in“, ἕν heißt „eins“.
 
 **Neue Wörter**
 
-- ἐν: in, an, durch. Immer mit Dativ
-- καρδία: Herz
-- ἡμέρα: Tag
-- χάρις: Gnade, Dank
-- καθώς: so wie, gleichwie
+- ἐν (en): in, an, durch. Immer mit Dativ
+- καρδία (kar-DI-a): Herz
+- ἡμέρα (hä-ME-ra): Tag
+- χάρις (CHA-ris): Gnade, Dank
+- καθώς (ka-THŌS): so wie, gleichwie
 
 **Übungen**
 
@@ -729,6 +741,7 @@ Achte auf die Hauchzeichen: ἐν heißt „in“, ἕν heißt „eins“.
 
 **Lesen:** ἐγὼ ἐν αὐτοῖς καὶ σὺ ἐν ἐμοί, (Johannes 17,23)
   Übersetzung: ich in ihnen und du in mir
+  Gesprochen: e-GŌ en au-TEUS KAI SÜ en e-MEU
 
 **Frage ohne feste Lösung:** Zweimal steht hier ἐν: Eine Person ist „in“ einer anderen. Was könnte ἐν an dieser Stelle meinen?
 
@@ -755,11 +768,11 @@ Nach ἐκ (aus) und ἀπό (von) steht immer der Genitiv: ἐκ τοῦ κόσ
 
 **Neue Wörter**
 
-- ἐκ: aus, von. Immer mit Genitiv. Vor Vokalen ἐξ
-- ἀπό: von, von … weg. Immer mit Genitiv. Vor Vokalen ἀπ’ oder ἀφ’
-- πίστις: Glaube, Vertrauen, Treue
-- πόλις: Stadt
-- ἐκεῖνος: jener
+- ἐκ (ek): aus, von. Immer mit Genitiv. Vor Vokalen ἐξ
+- ἀπό (a-PO): von, von … weg. Immer mit Genitiv. Vor Vokalen ἀπ’ oder ἀφ’
+- πίστις (PIS-tis): Glaube, Vertrauen, Treue
+- πόλις (PO-lis): Stadt
+- ἐκεῖνος (e-KEI-nos): jener
 
 **Übungen**
 
@@ -782,6 +795,7 @@ Nach ἐκ (aus) und ἀπό (von) steht immer der Genitiv: ἐκ τοῦ κόσ
 
 **Lesen:** ἐκ τοῦ κόσμου οὐκ εἰσὶν καθὼς ἐγὼ οὐκ εἰμὶ ἐκ τοῦ κόσμου. (Johannes 17,16)
   Übersetzung: Aus der Welt sind sie nicht, so wie ich nicht aus der Welt bin.
+  Gesprochen: ek TU KOS-mu uk ei-SIN ka-THŌS e-GŌ uk ei-MI ek TU KOS-mu
 
 **Frage:** ἐκ τοῦ κόσμου steht am Anfang und am Ende des Verses. Was bewirkt diese Anordnung?
 Auswahl: Sie rahmt und betont, worum es geht: die Herkunft / Sie zeigt, dass zwei verschiedene Welten gemeint sind. Lösung: Sie rahmt und betont, worum es geht: die Herkunft. Griechisch kann Wichtiges an den Anfang oder ans Ende stellen. Dieselben Wörter umschließen hier den Vergleich „so wie ich“.
@@ -805,11 +819,11 @@ Zusammengesetzte Verben kannst du oft erschließen: εἰς + ἔρχομαι he
 
 **Neue Wörter**
 
-- εἰς: in … hinein, nach, zu. Immer mit Akkusativ
-- πρός: zu, hin zu, bei. Fast immer mit Akkusativ
-- ἔρχομαι: kommen, gehen
-- εἰσέρχομαι: hineingehen, hineinkommen
-- ἐξέρχομαι: hinausgehen, herauskommen
+- εἰς (eis): in … hinein, nach, zu. Immer mit Akkusativ
+- πρός (PROS): zu, hin zu, bei. Fast immer mit Akkusativ
+- ἔρχομαι (ER-cho-mai): kommen, gehen
+- εἰσέρχομαι (ei-SER-cho-mai): hineingehen, hineinkommen
+- ἐξέρχομαι (e-XER-cho-mai): hinausgehen, herauskommen
 
 **Übungen**
 
@@ -832,6 +846,7 @@ Zusammengesetzte Verben kannst du oft erschließen: εἰς + ἔρχομαι he
 
 **Lesen:** ἔρχεται Ἀνδρέας καὶ Φίλιππος καὶ λέγουσιν τῷ Ἰησοῦ. (Johannes 12,22)
   Übersetzung: Andreas und Philippus kommen und sagen es Jesus.
+  Gesprochen: ER-che-tai an-DRE-as KAI FI-lip-pos KAI LE-gu-sin TŌ i-ä-SU
 
 **Frage:** Das erste Verb, ἔρχεται, steht in der Einzahl, das zweite, λέγουσιν, in der Mehrzahl. Woran liegt das?
 Auswahl: Das erste Verb richtet sich nach dem ersten Namen, das zweite nach beiden / Nur Andreas kommt, Philippus bleibt zurück. Lösung: Das erste Verb richtet sich nach dem ersten Namen, das zweite nach beiden. Steht das Verb vor mehreren Personen, kann es sich nach der ersten richten. Danach fasst λέγουσιν beide zusammen.
@@ -855,11 +870,11 @@ Manche Präpositionen stehen mit Genitiv oder mit Akkusativ, und mit dem Fall we
 
 **Neue Wörter**
 
-- διά: durch, wegen. Mit Genitiv: durch. Mit Akkusativ: wegen
-- μετά: mit, nach. Mit Genitiv: mit. Mit Akkusativ: nach
-- κατά: gemäß, gegen. Mit Akkusativ: gemäß, nach. Mit Genitiv: gegen
-- περί: über, betreffend, um … herum. Mit Genitiv: über, betreffend. Mit Akkusativ: um … herum
-- ὑπό: von, unter. Mit Genitiv: von. Mit Akkusativ: unter
+- διά (di-A): durch, wegen. Mit Genitiv: durch. Mit Akkusativ: wegen
+- μετά (me-TA): mit, nach. Mit Genitiv: mit. Mit Akkusativ: nach
+- κατά (ka-TA): gemäß, gegen. Mit Akkusativ: gemäß, nach. Mit Genitiv: gegen
+- περί (pe-RI): über, betreffend, um … herum. Mit Genitiv: über, betreffend. Mit Akkusativ: um … herum
+- ὑπό (hü-PO): von, unter. Mit Genitiv: von. Mit Akkusativ: unter
 
 **Übungen**
 
@@ -882,6 +897,7 @@ Manche Präpositionen stehen mit Genitiv oder mit Akkusativ, und mit dem Fall we
 
 **Lesen:** Πάντες γὰρ υἱοὶ Θεοῦ ἐστε διὰ τῆς πίστεως ἐν Χριστῷ Ἰησοῦ· (Galater 3,26)
   Übersetzung: Denn ihr alle seid Söhne Gottes durch den Glauben in Christus Jesus.
+  Gesprochen: PAN-tes GAR hüi-EU the-U es-te di-A TÄS PIS-te-ōs en chris-TŌ i-ä-SU
 
 **Frage ohne feste Lösung:** Wozu gehört ἐν Χριστῷ Ἰησοῦ: zu „Glauben“ oder zu „ihr seid Söhne Gottes“?
 
@@ -908,11 +924,11 @@ Anmerkungen:
 
 **Neue Wörter**
 
-- ἐπί: auf, an, bei, über. Mit Genitiv und Dativ: auf, an, bei, mit Dativ auch gegen. Mit Akkusativ: auf … hin, über, gegen
-- παρά: von … her, bei, neben. Mit Genitiv: von … her. Mit Dativ: bei. Mit Akkusativ: neben, entlang
-- μέγας: groß. Steigerung μείζων: größer
-- πολύς: viel. Mehrzahl πολλοί: viele
-- πρῶτος: erster
+- ἐπί (e-PI): auf, an, bei, über. Mit Genitiv und Dativ: auf, an, bei, mit Dativ auch gegen. Mit Akkusativ: auf … hin, über, gegen
+- παρά (pa-RA): von … her, bei, neben. Mit Genitiv: von … her. Mit Dativ: bei. Mit Akkusativ: neben, entlang
+- μέγας (ME-gas): groß. Steigerung μείζων: größer
+- πολύς (po-LÜS): viel. Mehrzahl πολλοί: viele
+- πρῶτος (PRŌ-tos): erster
 
 **Übungen**
 
@@ -935,6 +951,7 @@ Anmerkungen:
 
 **Lesen:** ὅτι ὁ Πατὴρ μείζων μού ἐστιν. (Johannes 14,28)
   Übersetzung: denn der Vater ist größer als ich
+  Gesprochen: HO-ti ho pa-TÄR MEI-zōn MU es-tin
 
 **Frage ohne feste Lösung:** In Johannes 10,30 hast du gelesen: „Ich und der Vater sind eins.“ Wie passt dieser Satz dazu?
 
@@ -961,11 +978,11 @@ Das griechische Fragezeichen sieht aus wie unser Strichpunkt.
 
 **Neue Wörter**
 
-- τίς: wer?, was?, welcher?. Trägt immer einen Akzent auf dem Jota
-- τὶς: jemand, etwas, ein gewisser. Meist ohne eigenen Akzent
-- εἰ: wenn, ob
-- ἀποκρίνομαι: antworten
-- οὐδείς: niemand, keiner. Sächlich οὐδέν: nichts
+- τίς (TIS): wer?, was?, welcher?. Trägt immer einen Akzent auf dem Jota
+- τὶς (TIS): jemand, etwas, ein gewisser. Meist ohne eigenen Akzent
+- εἰ (ei): wenn, ob
+- ἀποκρίνομαι (a-po-KRI-no-mai): antworten
+- οὐδείς (u-DEIS): niemand, keiner. Sächlich οὐδέν: nichts
 
 **Übungen**
 
@@ -988,6 +1005,7 @@ Das griechische Fragezeichen sieht aus wie unser Strichpunkt.
 
 **Lesen:** οὐδεὶς ἔρχεται πρὸς τὸν Πατέρα εἰ μὴ δι’ ἐμοῦ. (Johannes 14,6)
   Übersetzung: Niemand kommt zum Vater außer durch mich. (Hilfe: μὴ = nicht; εἰ μή: außer)
+  Gesprochen: u-DEIS ER-che-tai PROS TON pa-TE-ra ei MÄ di e-MU
 
 **Frage:** εἰ μή heißt wörtlich „wenn nicht“, also „außer“. διά steht hier mit Genitiv. Was heißt δι’ ἐμοῦ?
 Auswahl: durch mich / wegen mir. Lösung: durch mich. ἐμοῦ ist Genitiv, also „durch“. Mit Akkusativ (δι’ ἐμέ) hieße es „meinetwegen“.
@@ -1011,11 +1029,11 @@ Geschlecht und Zahl richten sich nach dem Wort, auf das sich der Nebensatz bezie
 
 **Neue Wörter**
 
-- ὅς: der, welcher, wer. Leitet einen Nebensatz ein
-- ἑαυτοῦ: seiner selbst, sich. Hat keinen Nominativ
-- θέλω: wollen
-- δύναμαι: können
-- ἐσθίω: essen
+- ὅς (HOS): der, welcher, wer. Leitet einen Nebensatz ein
+- ἑαυτοῦ (he-au-TU): seiner selbst, sich. Hat keinen Nominativ
+- θέλω (THE-lō): wollen
+- δύναμαι (DÜ-na-mai): können
+- ἐσθίω (es-THI-ō): essen
 
 **Übungen**
 
@@ -1038,6 +1056,7 @@ Geschlecht und Zahl richten sich nach dem Wort, auf das sich der Nebensatz bezie
 
 **Lesen:** χάριτι δὲ Θεοῦ εἰμι ὅ εἰμι, (1. Korinther 15,10)
   Übersetzung: Durch Gottes Gnade aber bin ich, was ich bin
+  Gesprochen: CHA-ri-ti DE the-U ei-mi HO ei-mi
 
 **Frage:** χάριτι ist Dativ ohne Präposition. Was drückt er hier aus?
 Auswahl: wodurch etwas geschieht: durch Gnade / wem etwas gegeben wird: der Gnade. Lösung: wodurch etwas geschieht: durch Gnade. Der Dativ kann auch das Mittel oder den Grund nennen. χάριτι steht betont ganz vorn: Gnade ist der Grund, warum Paulus ist, was er ist.
@@ -1061,11 +1080,11 @@ Verneint wird dort mit μή statt mit οὐ: ἵνα μή, „damit nicht“. Ei
 
 **Neue Wörter**
 
-- μή: nicht. Vor allem außerhalb einfacher Aussagen, εἰ μή: außer
-- ἵνα: damit, dass
-- ἐάν: wenn, falls
-- ἄν: unübersetzt: macht eine Aussage allgemein oder nur gedacht
-- ὁράω: sehen
+- μή (MÄ): nicht. Vor allem außerhalb einfacher Aussagen, εἰ μή: außer
+- ἵνα (HI-na): damit, dass
+- ἐάν (e-AN): wenn, falls
+- ἄν (AN): unübersetzt: macht eine Aussage allgemein oder nur gedacht
+- ὁράω (ho-RA-ō): sehen
 
 **Übungen**
 
@@ -1088,6 +1107,7 @@ Verneint wird dort mit μή statt mit οὐ: ἵνα μή, „damit nicht“. Ei
 
 **Lesen:** μὴ σὺ μείζων εἶ τοῦ πατρὸς ἡμῶν Ἰακώβ, (Johannes 4,12)
   Übersetzung: Bist du etwa größer als unser Vater Jakob?
+  Gesprochen: MÄ SÜ MEI-zōn EI TU pa-TROS hä-MŌN i-a-KŌB
 
 **Frage:** Die Frage beginnt mit μή. Welche Antwort erwartet die Frau?
 Auswahl: Nein, bestimmt nicht / Ja, natürlich. Lösung: Nein, bestimmt nicht. μή in einer Frage rechnet mit „nein“, οὐ mit „ja“. Gerade deshalb ist der Satz im Zusammenhang spannend: Der Leser weiß schon mehr als sie.
@@ -1111,11 +1131,11 @@ Einige kleine Wörter ordnen Sätze: μέν … δέ stellt zwei Dinge gegenübe
 
 **Neue Wörter**
 
-- γίνομαι: werden, geschehen, entstehen
-- οὕτω: so. Im Neuen Testament fast immer οὕτως
-- τέ: und. Steht hinter seinem Wort
-- μέν: zwar. Oft mit δέ: zwar … aber, die einen … die anderen
-- ἄλλος: anderer
+- γίνομαι (GI-no-mai): werden, geschehen, entstehen
+- οὕτω (HU-tō): so. Im Neuen Testament fast immer οὕτως
+- τέ (TE): und. Steht hinter seinem Wort
+- μέν (MEN): zwar. Oft mit δέ: zwar … aber, die einen … die anderen
+- ἄλλος (AL-los): anderer
 
 **Übungen**
 
@@ -1141,6 +1161,7 @@ Einige kleine Wörter ordnen Sätze: μέν … δέ stellt zwei Dinge gegenübe
 
 **Lesen:** Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· (Matthäus 6,9)
   Übersetzung: Unser Vater, der in den Himmeln
+  Gesprochen: PA-ter hä-MŌN ho en TEUS u-ra-NEUS
 
 **Frage:** Πάτερ ist weder Nominativ noch einer der anderen Fälle, die du kennst. Wozu dient diese Form?
 Auswahl: Sie redet jemanden an / Sie zeigt den Besitz an. Lösung: Sie redet jemanden an. Das ist der Vokativ, der Fall der Anrede. Du hast ihn schon gesehen: Κύριε, „Herr!“. So beginnt das Vaterunser mit genau dem Wort πατήρ aus Einheit 10.

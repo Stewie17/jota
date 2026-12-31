@@ -176,6 +176,8 @@ Freie deutsche Wortbedeutungen wurden nicht gefunden. Deshalb:
 ### Aussprache
 **[Vorschlag]** Die im deutschen Unterricht übliche Schulaussprache (erasmisch), beschrieben mit deutschen Beispielwörtern. Die erste Version enthält keinen Ton, weil Computerstimmen für Griechisch meist neugriechisch sprechen. Eigene Aufnahmen können später dazukommen.
 
+**[Nutzer, 31.12.2026]** Beim Lesen gibt es eine Lesekontrolle: erst laut lesen, dann die Lautschrift Silbe für Silbe unter dem griechischen Wort vergleichen. Die Lautschrift entsteht nach festen Regeln aus dem griechischen Text (`src/lib/sound.ts`).
+
 ## 8. Technik
 
 **[Vorschlag]**
